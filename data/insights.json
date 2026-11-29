@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T13:28:00.888902+00:00",
+  "updated_at": "2026-11-29T22:42:47.789612+00:00",
   "trending": [
     {
       "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
@@ -18,39 +18,63 @@
       "published": "2026-11-28T14:00:00+00:00"
     },
     {
-      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-      "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under",
-      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-11-29T21:29:31+00:00"
+    },
+    {
+      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI lab",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-11-28T18:46:09+00:00"
+      "published": "2026-11-29T19:04:31+00:00"
     },
     {
-      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
-      "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged ",
-      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-11-29T12:37:38+00:00"
-    },
-    {
-      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "title": "Why I can't sell you a €1 email inbox",
       "summary": "Comments",
-      "url": "https://danilafe.com/blog/verifiable_language/",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-11-29T11:37:24+00:00"
+      "published": "2026-11-29T18:35:02+00:00"
     },
     {
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "title": "Have You Tried Using Your Agent?",
       "summary": "Comments",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-11-29T10:46:31+00:00"
+      "published": "2026-11-29T18:04:50+00:00"
     }
   ],
   "ai_breakthroughs": [
+    {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-11-29T21:29:31+00:00"
+    },
+    {
+      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI lab",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-11-29T19:04:31+00:00"
+    },
+    {
+      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+      "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"comple",
+      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-11-29T14:00:22+00:00"
+    },
     {
       "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
       "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged ",
@@ -74,30 +98,6 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-11-29T10:14:12+00:00"
-    },
-    {
-      "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
-      "summary": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there. The article",
-      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-11-29T09:35:23+00:00"
-    },
-    {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-11-28T20:45:00+00:00"
-    },
-    {
-      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-      "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under",
-      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-11-28T18:46:09+00:00"
     }
   ],
   "technology_releases": [
@@ -108,22 +108,6 @@
       "source": "The Verge",
       "category": "Emerging",
       "published": "2026-11-28T18:54:58+00:00"
-    },
-    {
-      "title": "Yooka-Laylee’s free upgrade is skipping Xbox",
-      "summary": "Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update on PlayStation 5, Switch 2, and PC on December 15th. Unfortunately for Xbox owners, the developer says it \"can't",
-      "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-11-27T23:30:32+00:00"
-    },
-    {
-      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-      "summary": "Comments",
-      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-26T18:25:21+00:00"
     },
     {
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
@@ -148,6 +132,22 @@
       "source": "Microsoft Power BI",
       "category": "Analytics",
       "published": "2026-11-24T17:00:00+00:00"
+    },
+    {
+      "title": "Power BI November 2026 Feature Summary",
+      "summary": "If you haven’t already, read Arun Ulag’s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. ________________________________ Welcome t",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-November-2026-Feature-Summary/ba-p/5414287",
+      "source": "Microsoft Power BI",
+      "category": "Analytics",
+      "published": "2026-11-23T20:38:13+00:00"
+    },
+    {
+      "title": "On-demand billing for Fabric Data Warehouse (Preview)",
+      "summary": "Only pay for what you consume Many warehouse workloads are highly variable. In some cases, a few peak periods demand significant compute, while the rest of the month usage is much lower. Shared capacity is a great fit for steady, ",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-demand-billing-for-Fabric-Data-Warehouse-Preview/ba-p/5376329",
+      "source": "Microsoft Fabric",
+      "category": "Analytics",
+      "published": "2026-11-23T19:30:00+00:00"
     }
   ]
 }
