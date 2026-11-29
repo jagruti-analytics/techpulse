@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T16:55:45.257353+00:00",
+  "updated_at": "2026-11-29T01:21:17.109982+00:00",
   "trending": [
     {
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -8,6 +8,14 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-11-28T14:00:00+00:00"
+    },
+    {
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-11-28T18:46:09+00:00"
     },
     {
       "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
@@ -26,14 +34,6 @@
       "published": "2026-11-28T10:48:18+00:00"
     },
     {
-      "title": "Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?",
-      "summary": "More than 40 projects are working to bring a leaked Xbox build of GTA 6 to PC through reverse engineering just days after its $3.79 billion record console launch. AI coding agents like Claude Code are speeding up the process so mu",
-      "url": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-11-27T15:37:47+00:00"
-    },
-    {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
       "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was p",
       "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
@@ -42,15 +42,39 @@
       "published": "2026-11-28T08:08:11+00:00"
     },
     {
-      "title": "Silently degrading the model's capabilities IS sabotage",
+      "title": "PocketBase has moved off GitHub",
       "summary": "Comments",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-11-28T15:55:54+00:00"
+      "published": "2026-11-28T22:12:15+00:00"
     }
   ],
   "ai_breakthroughs": [
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-11-28T20:45:00+00:00"
+    },
+    {
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-11-28T18:46:09+00:00"
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-11-28T17:46:47+00:00"
+    },
     {
       "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
       "summary": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying t",
@@ -74,33 +98,17 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-11-28T11:12:30+00:00"
-    },
-    {
-      "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
-      "summary": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skills in simulation. Google Deepmind, Meta, and MIT r",
-      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-11-28T10:48:18+00:00"
-    },
-    {
-      "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
-      "summary": "OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple's own lawsuit from the summer. Just two years ago, the two companies teamed up to bring",
-      "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-11-27T19:38:37+00:00"
-    },
-    {
-      "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
-      "summary": "OpenAI's data agent in ChatGPT Work still isn't accurate enough. Under the codename \"Athena,\" the company is building a semantic layer that gives agents standardized definitions for business metrics. The tool could also put OpenAI",
-      "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-11-27T16:05:23+00:00"
     }
   ],
   "technology_releases": [
+    {
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-11-28T18:54:58+00:00"
+    },
     {
       "title": "Yooka-Laylee’s free upgrade is skipping Xbox",
       "summary": "Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update on PlayStation 5, Switch 2, and PC on December 15th. Unfortunately for Xbox owners, the developer says it \"can't",
@@ -110,12 +118,12 @@
       "published": "2026-11-27T23:30:32+00:00"
     },
     {
-      "title": "Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?",
-      "summary": "More than 40 projects are working to bring a leaked Xbox build of GTA 6 to PC through reverse engineering just days after its $3.79 billion record console launch. AI coding agents like Claude Code are speeding up the process so mu",
-      "url": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-11-27T15:37:47+00:00"
+      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+      "summary": "Comments",
+      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-26T18:25:21+00:00"
     },
     {
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
@@ -140,14 +148,6 @@
       "source": "Microsoft Power BI",
       "category": "Analytics",
       "published": "2026-11-24T17:00:00+00:00"
-    },
-    {
-      "title": "Power BI November 2026 Feature Summary",
-      "summary": "If you haven’t already, read Arun Ulag’s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. ________________________________ Welcome t",
-      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-November-2026-Feature-Summary/ba-p/5414287",
-      "source": "Microsoft Power BI",
-      "category": "Analytics",
-      "published": "2026-11-23T20:38:13+00:00"
     }
   ]
 }
