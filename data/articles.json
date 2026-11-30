@@ -1,7 +1,111 @@
 {
-  "updated_at": "2026-11-29T22:42:47.789612+00:00",
+  "updated_at": "2026-11-30T08:34:18.314377+00:00",
   "ranking_method": "freshness + topic matching + source signal; not verified popularity",
   "articles": [
+    {
+      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+      "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "source": "Wired Security",
+      "category": "Security",
+      "published": "2026-11-30T08:00:00+00:00"
+    },
+    {
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The",
+      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-11-30T05:46:07+00:00"
+    },
+    {
+      "title": "Emulator for Symbolics XL-1200 Lisp machine",
+      "summary": "Comments",
+      "url": "https://unya.github.io/xl1200-emu/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-30T04:17:15+00:00"
+    },
+    {
+      "title": "Sudoku's Hidden Rule",
+      "summary": "Comments",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-30T03:49:48+00:00"
+    },
+    {
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "summary": "Comments",
+      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-30T01:40:11+00:00"
+    },
+    {
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "summary": "Comments",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-30T00:53:27+00:00"
+    },
+    {
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "summary": "Comments",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-29T23:42:42+00:00"
+    },
+    {
+      "title": "Claude and I found a dwarf planet candidate",
+      "summary": "Comments",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-29T23:39:37+00:00"
+    },
+    {
+      "title": "Porting Old Llamasoft Games to iOS",
+      "summary": "Comments",
+      "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-29T23:37:49+00:00"
+    },
+    {
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "summary": "Comments",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-29T23:36:54+00:00"
+    },
+    {
+      "title": "Self-hosted software development factory",
+      "summary": "Comments",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-29T23:36:19+00:00"
+    },
+    {
+      "title": "Post-quantum encryption adoption",
+      "summary": "Comments",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-29T23:31:48+00:00"
+    },
+    {
+      "title": "Banned from Google?",
+      "summary": "Comments",
+      "url": "https://bannedfromgoogle.com/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-29T23:02:27+00:00"
+    },
     {
       "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
       "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
@@ -9,22 +113,6 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-11-29T21:54:57+00:00"
-    },
-    {
-      "title": "The End of Robot Learning and the Last Research Agenda",
-      "summary": "Comments",
-      "url": "https://vedder.io/misc/end_of_robot_learning.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-29T21:48:10+00:00"
-    },
-    {
-      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-      "summary": "Comments",
-      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-29T21:46:02+00:00"
     },
     {
       "title": "Jensen Huang scheduled to testify before Congress this week",
@@ -43,22 +131,6 @@
       "published": "2026-11-29T21:29:31+00:00"
     },
     {
-      "title": "I Fucking Hate Snaps",
-      "summary": "Comments",
-      "url": "https://ifuckinghatesnaps.com/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-29T20:53:05+00:00"
-    },
-    {
-      "title": "How the US Economy Works – an interactive map",
-      "summary": "Comments",
-      "url": "https://economy.fogpier.com/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-29T20:16:21+00:00"
-    },
-    {
       "title": "RuneScape breached, dev says change your password ASAP",
       "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwor",
       "url": "https://www.theverge.com/tech/1045947/runescape-breach",
@@ -75,6 +147,14 @@
       "published": "2026-11-29T20:00:00+00:00"
     },
     {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "summary": "Comments",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-29T19:54:02+00:00"
+    },
+    {
       "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
       "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI lab",
       "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
@@ -89,22 +169,6 @@
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-11-29T18:35:02+00:00"
-    },
-    {
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "summary": "Comments",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-29T18:28:11+00:00"
-    },
-    {
-      "title": "Have You Tried Using Your Agent?",
-      "summary": "Comments",
-      "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-29T18:04:50+00:00"
     },
     {
       "title": "Underrated reasons to be thankful VI",
@@ -163,36 +227,12 @@
       "published": "2026-11-29T17:02:54+00:00"
     },
     {
-      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
-      "summary": "Comments",
-      "url": "https://bbenchoff.com/pages/Salesforce.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-29T16:32:52+00:00"
-    },
-    {
-      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-      "summary": "Comments",
-      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-29T16:24:27+00:00"
-    },
-    {
       "title": "Iran reportedly used Starlink in war with US",
       "summary": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\" CEO Elon Musk, and",
       "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
       "source": "The Verge",
       "category": "Emerging",
       "published": "2026-11-29T16:07:29+00:00"
-    },
-    {
-      "title": "A portable SCTP userland stack",
-      "summary": "Comments",
-      "url": "https://github.com/sctplab/usrsctp",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-29T15:51:41+00:00"
     },
     {
       "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
@@ -211,28 +251,12 @@
       "published": "2026-11-29T14:50:36+00:00"
     },
     {
-      "title": "I Like Working on Hard Problems",
-      "summary": "Comments",
-      "url": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-29T14:43:03+00:00"
-    },
-    {
       "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
       "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"comple",
       "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-11-29T14:00:22+00:00"
-    },
-    {
-      "title": "Your family should have a shared two-factor authentication code",
-      "summary": "Comments",
-      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-29T13:02:00+00:00"
     },
     {
       "title": "The AO3 outage that threw the fanfic world into chaos",
@@ -259,14 +283,6 @@
       "published": "2026-11-29T12:37:38+00:00"
     },
     {
-      "title": "So you want to build a mainstream formally verifiable language",
-      "summary": "Comments",
-      "url": "https://danilafe.com/blog/verifiable_language/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-29T11:37:24+00:00"
-    },
-    {
       "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
       "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI age",
       "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
@@ -283,14 +299,6 @@
       "published": "2026-11-29T11:00:00+00:00"
     },
     {
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "summary": "Comments",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-29T10:46:31+00:00"
-    },
-    {
       "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
       "summary": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary alo",
       "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
@@ -305,30 +313,6 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-11-29T09:35:23+00:00"
-    },
-    {
-      "title": "Get a Cable Modem Go to Jail (1999)",
-      "summary": "Comments",
-      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-29T08:37:49+00:00"
-    },
-    {
-      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "summary": "Comments",
-      "url": "https://arxiv.org/abs/2609.37693",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-29T06:58:25+00:00"
-    },
-    {
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "summary": "Comments",
-      "url": "https://www.attentionshoppers.net/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-29T02:24:23+00:00"
     },
     {
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -379,14 +363,6 @@
       "published": "2026-11-28T17:15:00+00:00"
     },
     {
-      "title": "An exhaustive review of design tool hover areas",
-      "summary": "Comments",
-      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-28T14:49:00+00:00"
-    },
-    {
       "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
       "summary": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying t",
       "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
@@ -419,12 +395,28 @@
       "published": "2026-11-28T13:42:00+00:00"
     },
     {
+      "title": "Why MySQL OR is slower than IN",
+      "summary": "Comments",
+      "url": "https://www.percona.com/blog/why-mysql-or-is-slower-than-in/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-28T12:21:31+00:00"
+    },
+    {
       "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
       "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct a",
       "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-11-28T11:12:30+00:00"
+    },
+    {
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "summary": "Comments",
+      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-28T09:42:09+00:00"
     },
     {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
@@ -435,12 +427,44 @@
       "published": "2026-11-28T08:08:11+00:00"
     },
     {
-      "title": "A Completely Useless Instruction?",
+      "title": "So, how fast is numerical computation in Lean?",
       "summary": "Comments",
-      "url": "https://www.os2museum.com/wp/a-completely-useless-instruction/",
+      "url": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-11-27T18:36:01+00:00"
+      "published": "2026-11-28T07:28:36+00:00"
+    },
+    {
+      "title": "Historic Great Lakes Bulker Departs for Boneyard",
+      "summary": "Comments",
+      "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-28T01:08:30+00:00"
+    },
+    {
+      "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+      "summary": "Comments",
+      "url": "https://hyperties.org/machine/games/zork/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-28T00:25:06+00:00"
+    },
+    {
+      "title": "So, I rewrote my game in C3",
+      "summary": "Comments",
+      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-27T20:29:30+00:00"
+    },
+    {
+      "title": "How to Brew Solar Powered Coffee",
+      "summary": "Comments",
+      "url": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-27T17:07:31+00:00"
     },
     {
       "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
@@ -465,14 +489,6 @@
       "source": "MIT Technology Review",
       "category": "Emerging",
       "published": "2026-11-27T13:00:00+00:00"
-    },
-    {
-      "title": "Marmot, an Alternative Go Compiler",
-      "summary": "Comments",
-      "url": "https://marmot.gaurav.zip/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-27T12:18:04+00:00"
     },
     {
       "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
@@ -657,22 +673,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-11-26T06:44:46+00:00"
-    },
-    {
-      "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
-      "summary": "Comments",
-      "url": "https://akkartik.name/post/straumli",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-26T06:08:18+00:00"
-    },
-    {
-      "title": "Study explains why radiation-triggered failures occur in electronics",
-      "summary": "Comments",
-      "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-26T05:14:09+00:00"
     },
     {
       "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
@@ -939,6 +939,14 @@
       "published": "2026-11-24T22:27:52+00:00"
     },
     {
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "summary": "Comments",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-24T21:49:50+00:00"
+    },
+    {
       "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
       "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
       "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
@@ -1195,6 +1203,14 @@
       "published": "2026-11-23T19:30:00+00:00"
     },
     {
+      "title": "Mass Destruction of Weapons",
+      "summary": "Comments",
+      "url": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-23T19:17:04+00:00"
+    },
+    {
       "title": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
       "summary": "Microsoft is introducing a new way to consume Fabric called on-demand billing . This includes a new F0 SKU , enabling customers to get started with zero upfront commitment, as well as a hybrid option that pairs any traditional F S",
       "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585",
@@ -1241,14 +1257,6 @@
       "source": "Microsoft Fabric",
       "category": "Analytics",
       "published": "2026-11-23T15:19:07+00:00"
-    },
-    {
-      "title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-      "summary": "A stolen key. A trusted message. A routine update. None of these looks like the start of a major security problem. That's partly why they work. Attackers don't always need to break down a door. Sometimes they just use one that's a",
-      "url": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-11-23T15:10:48+00:00"
     },
     {
       "title": "Learn How 5G NTN Architecture, Mobility, and Testing Shape 6G",
@@ -2201,14 +2209,6 @@
       "source": "Hugging Face",
       "category": "AI",
       "published": "2026-11-09T12:34:29+00:00"
-    },
-    {
-      "title": "DHS Has Used This Controversial Investigative Tool 185,000 Times Since Trump Took Office",
-      "summary": "Homeland Security Investigations estimates that it has sent out more administrative subpoenas since January 2025 than it did in more than six and a half years between 2016 and mid-August 2022.",
-      "url": "https://www.wired.com/story/dhs-has-used-this-controversial-investigative-tool-185000-times-since-trump-took-office/",
-      "source": "Wired Security",
-      "category": "Security",
-      "published": "2026-11-09T10:00:00+00:00"
     },
     {
       "title": "Beyond code generation: A developer’s guide to agentic engineering",
