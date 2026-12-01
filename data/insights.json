@@ -1,106 +1,138 @@
 {
-  "updated_at": "2026-12-01T02:21:22.128658+00:00",
+  "updated_at": "2026-12-01T22:44:59.767306+00:00",
   "trending": [
     {
-      "title": "Databricks Ventures invests in Empirical Security to bring exploitation prediction to the security lakehouse",
-      "summary": "We are excited to welcome Empirical Security to the Databricks Ventures portfolio...",
-      "url": "https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security",
+      "title": "cellcentric gets more teams building dashboards with Databricks AI/BI",
+      "summary": "cellcentric develops, manufactures and sells hydrogen fuel cell systems for heavy-duty,...",
+      "url": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
       "source": "Databricks",
       "category": "Analytics",
-      "published": "2026-11-30T16:30:00+00:00"
+      "published": "2026-12-01T20:05:44+00:00"
     },
     {
-      "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
-      "summary": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give t",
-      "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+      "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+      "summary": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the",
+      "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-11-30T14:55:18+00:00"
+      "published": "2026-12-01T19:57:20+00:00"
     },
     {
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "source": "TechCrunch AI",
+      "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+      "summary": "Nvidia announced the Nemotron 4 model family at GTC, designed for long-running code and knowledge agents. The multimodal models are supposed to deliver up to five times higher throughput while staying fast even as context windows ",
+      "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-11-30T20:09:28+00:00"
+      "published": "2026-12-01T17:08:05+00:00"
     },
     {
-      "title": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
-      "summary": "Microsoft is introducing a new way to consume Fabric called on-demand billing . This includes a new F0 SKU , enabling customers to get started with zero upfront commitment, as well as a hybrid option that pairs any traditional F S",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585",
-      "source": "Microsoft Fabric",
+      "title": "Make your agents experts with Databricks Marketplace skills",
+      "summary": "Agents are only as good as what they know. Today's models can write code and query...",
+      "url": "https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills",
+      "source": "Databricks",
       "category": "Analytics",
-      "published": "2026-11-30T18:06:36+00:00"
+      "published": "2026-12-01T17:06:00+00:00"
     },
     {
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
-      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "source": "GitHub Blog",
-      "category": "Development",
-      "published": "2026-11-30T17:30:00+00:00"
-    },
-    {
-      "title": "Publish and consume Business Events with Eventstream (Generally Available)",
-      "summary": "Streaming data tells you what happened. A Business Event captures why it matters: a station is full, inventory needs replenishment, or a deal requires approval. With Business Events, teams can turn operational data into reusable s",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Publish-and-consume-Business-Events-with-Eventstream-Generally/ba-p/5410767",
-      "source": "Microsoft Fabric",
+      "title": "Aurasell runs millisecond AI sales agents with Lakehouse//RT",
+      "summary": "Every sales organization wants AI agents that find the right buyers, write the right...",
+      "url": "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert",
+      "source": "Databricks",
       "category": "Analytics",
-      "published": "2026-11-30T17:00:00+00:00"
+      "published": "2026-12-01T16:00:00+00:00"
+    },
+    {
+      "title": "Securing Coding Agents with OpenShell and Databricks Lakewatch",
+      "summary": "1. Start with the developer's taskA developer asks a coding agent to update a data...",
+      "url": "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-01T12:30:00+00:00"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-11-30T21:17:40+00:00"
+      "published": "2026-12-01T21:21:29+00:00"
     },
     {
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-11-30T20:09:28+00:00"
-    },
-    {
-      "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
-      "summary": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds. Sam Altman, Greg Brockman, and OpenAI say they would ",
-      "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+      "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+      "summary": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal ",
+      "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-11-30T19:38:08+00:00"
+      "published": "2026-12-01T21:12:55+00:00"
     },
     {
-      "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
-      "summary": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers f",
-      "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+      "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
+      "summary": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show impression share, clicks, and CTR",
+      "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-11-30T19:10:31+00:00"
+      "published": "2026-12-01T20:36:00+00:00"
     },
     {
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "source": "TechCrunch AI",
+      "title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
+      "summary": "Amazon is pitching its new open-weight model, Ergo, as a US answer to China's leading open models, such as Kimi K3.1 Pro. According to Amazon, Ergo leads US open-weight models on coding benchmarks such as DeepSWE (74.2 percent) an",
+      "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-11-30T17:00:00+00:00"
+      "published": "2026-12-01T20:34:41+00:00"
     },
     {
-      "title": "Google backtracks on controversial AI training policy",
-      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+      "summary": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the",
+      "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-01T19:57:20+00:00"
+    },
+    {
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-11-30T16:44:41+00:00"
+      "published": "2026-12-01T18:59:25+00:00"
     }
   ],
   "technology_releases": [
+    {
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-01T21:31:12+00:00"
+    },
+    {
+      "title": "Android’s December update can tap to share Google Photos and turn ASL into text",
+      "summary": "When Google announced the Pixel 11 series in August, it also introduced a new accessibility feature called sign-to-text that uses the phone's camera to translate American Sign Language into text in real time as an alternative to t",
+      "url": "https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-01T19:00:00+00:00"
+    },
+    {
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A",
+      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-01T16:50:26+00:00"
+    },
+    {
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-01T15:56:55+00:00"
+    },
     {
       "title": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
       "summary": "Microsoft is introducing a new way to consume Fabric called on-demand billing . This includes a new F0 SKU , enabling customers to get started with zero upfront commitment, as well as a hybrid option that pairs any traditional F S",
@@ -116,38 +148,6 @@
       "source": "Microsoft Fabric",
       "category": "Analytics",
       "published": "2026-11-30T17:00:00+00:00"
-    },
-    {
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "summary": "",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "source": "Hugging Face",
-      "category": "AI",
-      "published": "2026-11-30T16:17:39+00:00"
-    },
-    {
-      "title": "Roc version 0.1.0, eight years in the making",
-      "summary": "Comments",
-      "url": "https://rtfeldman.com/roc-0.1.0",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-30T12:15:41+00:00"
-    },
-    {
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool follow",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-11-30T12:04:14+00:00"
-    },
-    {
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "source": "Hugging Face",
-      "category": "AI",
-      "published": "2026-11-26T11:37:17+00:00"
     }
   ]
 }
