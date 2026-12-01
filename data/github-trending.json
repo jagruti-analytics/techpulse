@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T08:34:18.964095+00:00",
+  "updated_at": "2026-12-01T02:21:22.681411+00:00",
   "method": "GitHub search: repositories created in last 21 days, sorted by total stars",
   "repositories": [
     {
@@ -7,7 +7,7 @@
       "description": "An attempt at running GTA VI on PC",
       "url": "https://github.com/Marvisak/VIctory",
       "language": "Rust",
-      "stars": 14487,
+      "stars": 14618,
       "created_at": "2026-11-23T21:47:25Z"
     },
     {
@@ -15,7 +15,7 @@
       "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
       "url": "https://github.com/erkamyaman/rust-anything",
       "language": "Rust",
-      "stars": 11747,
+      "stars": 12086,
       "created_at": "2026-11-16T12:10:36Z"
     },
     {
@@ -23,23 +23,15 @@
       "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water witho",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
       "language": "Rust",
-      "stars": 9944,
+      "stars": 10957,
       "created_at": "2026-11-25T23:35:29Z"
-    },
-    {
-      "name": "huami1314/GestaltX",
-      "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
-      "url": "https://github.com/huami1314/GestaltX",
-      "language": "Swift",
-      "stars": 9155,
-      "created_at": "2026-11-09T05:15:48Z"
     },
     {
       "name": "xcl-dev/xcl",
       "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
       "url": "https://github.com/xcl-dev/xcl",
       "language": "Rust",
-      "stars": 8895,
+      "stars": 8932,
       "created_at": "2026-11-20T20:03:21Z"
     },
     {
@@ -47,7 +39,7 @@
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "url": "https://github.com/4lwayz/portwatch-vi",
       "language": "JavaScript",
-      "stars": 7772,
+      "stars": 7946,
       "created_at": "2026-11-21T23:16:41Z"
     },
     {
@@ -55,7 +47,7 @@
       "description": "ung220z-tool \u662f\u4e00\u4e2a\u9488\u5bf9 UNG220Z\uff0c\u53e6\u542b\u4e2d\u5174/\u70fd\u706b/\u534e\u4e3a/\u4e5d\u8054\u591a\u5382\u5546\u9002\u914d\u3001\u56fa\u4ef6\u6307\u7eb9\u8bc6\u522b\u4e0e\u5206\u5bb6\u65cf\u6392\u969c\u5efa\u8bae\u7684\u4e00\u952e\u51ed\u636e\u63d0\u53d6\u5de5\u5177\uff0c\u4ec5\u9650\u5728\u4f60\u81ea\u5df1\u7684\u8bbe\u5907\u4e0a\u7528\u4e8e\u627e\u56de\u5fd8\u8bb0\u7684\u7ba1\u7406\u5bc6\u7801\u3001\u8fc1\u79fb\u5bbd\u5e26\u914d\u7f6e\u6216\u5b89\u5168\u81ea\u67e5\u3002",
       "url": "https://github.com/Hut-hzf/ung220z-tool",
       "language": "Python",
-      "stars": 6274,
+      "stars": 6381,
       "created_at": "2026-11-15T11:16:46Z"
     },
     {
@@ -63,39 +55,47 @@
       "description": "MR Office \u2014 the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint f",
       "url": "https://github.com/XinaTian/MROffice",
       "language": "TypeScript",
-      "stars": 5940,
+      "stars": 6126,
       "created_at": "2026-11-10T17:54:07Z"
-    },
-    {
-      "name": "deepseek-ai/chat-demo",
-      "description": "Chat Demo",
-      "url": "https://github.com/deepseek-ai/chat-demo",
-      "language": "TypeScript",
-      "stars": 5567,
-      "created_at": "2026-11-12T08:08:19Z"
     },
     {
       "name": "simplexai-labs/linger",
       "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech\u2019s grip on AI by bringing powerful local AI to everyday computers through efficient model\u2013harness co-design, so everyone can ru",
       "url": "https://github.com/simplexai-labs/linger",
       "language": "TypeScript",
-      "stars": 5481,
+      "stars": 5611,
       "created_at": "2026-11-10T03:50:38Z"
+    },
+    {
+      "name": "deepseek-ai/chat-demo",
+      "description": "Chat Demo",
+      "url": "https://github.com/deepseek-ai/chat-demo",
+      "language": "TypeScript",
+      "stars": 5578,
+      "created_at": "2026-11-12T08:08:19Z"
     },
     {
       "name": "EL4CTEO/fast-anything",
       "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
       "url": "https://github.com/EL4CTEO/fast-anything",
       "language": "Rust",
-      "stars": 4997,
+      "stars": 5130,
       "created_at": "2026-11-21T14:40:27Z"
+    },
+    {
+      "name": "pithings/unkernel",
+      "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+      "url": "https://github.com/pithings/unkernel",
+      "language": "TypeScript",
+      "stars": 4958,
+      "created_at": "2026-11-12T22:06:00Z"
     },
     {
       "name": "AFK-surf/xnulinux",
       "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
       "url": "https://github.com/AFK-surf/xnulinux",
       "language": "C",
-      "stars": 4789,
+      "stars": 4868,
       "created_at": "2026-11-20T10:18:31Z"
     }
   ]
