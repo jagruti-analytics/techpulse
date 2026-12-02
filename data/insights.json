@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-01T22:44:59.767306+00:00",
+  "updated_at": "2026-12-02T21:39:23.146317+00:00",
   "trending": [
+    {
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "summary": "Comments",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-02T20:28:54+00:00"
+    },
+    {
+      "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+      "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome a",
+      "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-02T20:37:49+00:00"
+    },
+    {
+      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+      "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up u",
+      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-02T19:43:05+00:00"
+    },
+    {
+      "title": "Scaling oncology data extraction with Databricks",
+      "summary": "In early 2025, Flatiron Health bet the future of its flagship Panoramic research...",
+      "url": "https://www.databricks.com/blog/scaling-oncology-data-extraction-databricks",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-02T14:35:00+00:00"
+    },
     {
       "title": "cellcentric gets more teams building dashboards with Databricks AI/BI",
       "summary": "cellcentric develops, manufactures and sells hydrogen fuel cell systems for heavy-duty,...",
@@ -8,146 +48,106 @@
       "source": "Databricks",
       "category": "Analytics",
       "published": "2026-12-01T20:05:44+00:00"
-    },
-    {
-      "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
-      "summary": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the",
-      "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-01T19:57:20+00:00"
-    },
-    {
-      "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
-      "summary": "Nvidia announced the Nemotron 4 model family at GTC, designed for long-running code and knowledge agents. The multimodal models are supposed to deliver up to five times higher throughput while staying fast even as context windows ",
-      "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-01T17:08:05+00:00"
-    },
-    {
-      "title": "Make your agents experts with Databricks Marketplace skills",
-      "summary": "Agents are only as good as what they know. Today's models can write code and query...",
-      "url": "https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-01T17:06:00+00:00"
-    },
-    {
-      "title": "Aurasell runs millisecond AI sales agents with Lakehouse//RT",
-      "summary": "Every sales organization wants AI agents that find the right buyers, write the right...",
-      "url": "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-01T16:00:00+00:00"
-    },
-    {
-      "title": "Securing Coding Agents with OpenShell and Databricks Lakewatch",
-      "summary": "1. Start with the developer's taskA developer asks a coding agent to update a data...",
-      "url": "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-01T12:30:00+00:00"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-01T21:21:29+00:00"
+      "published": "2026-12-02T20:46:53+00:00"
     },
     {
-      "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
-      "summary": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal ",
-      "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+      "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+      "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome a",
+      "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-01T21:12:55+00:00"
+      "published": "2026-12-02T20:37:49+00:00"
     },
     {
-      "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
-      "summary": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show impression share, clicks, and CTR",
-      "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+      "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up u",
+      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-01T20:36:00+00:00"
+      "published": "2026-12-02T19:43:05+00:00"
     },
     {
-      "title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
-      "summary": "Amazon is pitching its new open-weight model, Ergo, as a US answer to China's leading open models, such as Kimi K3.1 Pro. According to Amazon, Ergo leads US open-weight models on coding benchmarks such as DeepSWE (74.2 percent) an",
-      "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-01T20:34:41+00:00"
-    },
-    {
-      "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
-      "summary": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the",
-      "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-01T19:57:20+00:00"
-    },
-    {
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-01T18:59:25+00:00"
+      "published": "2026-12-02T19:29:16+00:00"
+    },
+    {
+      "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+      "summary": "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas whi",
+      "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-02T18:09:49+00:00"
+    },
+    {
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-02T17:02:00+00:00"
     }
   ],
   "technology_releases": [
     {
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-01T21:31:12+00:00"
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "summary": "Comments",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-02T20:28:54+00:00"
     },
     {
-      "title": "Android’s December update can tap to share Google Photos and turn ASL into text",
-      "summary": "When Google announced the Pixel 11 series in August, it also introduced a new accessibility feature called sign-to-text that uses the phone's camera to translate American Sign Language into text in real time as an alternative to t",
-      "url": "https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl",
+      "title": "Mastodon launches a big update with pop-out composer and a visual refresh",
+      "summary": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads. The composer, which previously lived in Mastodon's s",
+      "url": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
       "source": "The Verge",
       "category": "Emerging",
-      "published": "2026-12-01T19:00:00+00:00"
+      "published": "2026-12-02T17:42:27+00:00"
     },
     {
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A",
-      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-01T16:50:26+00:00"
+      "title": "Fortnite is now available on Linux through Proton",
+      "summary": "Comments",
+      "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-02T17:42:25+00:00"
     },
     {
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
       "summary": "",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
       "source": "Hugging Face",
       "category": "AI",
-      "published": "2026-12-01T15:56:55+00:00"
+      "published": "2026-12-02T15:59:23+00:00"
     },
     {
-      "title": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
-      "summary": "Microsoft is introducing a new way to consume Fabric called on-demand billing . This includes a new F0 SKU , enabling customers to get started with zero upfront commitment, as well as a hybrid option that pairs any traditional F S",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585",
-      "source": "Microsoft Fabric",
-      "category": "Analytics",
-      "published": "2026-11-30T18:06:36+00:00"
+      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "summary": "Comments",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-02T15:41:51+00:00"
     },
     {
-      "title": "Publish and consume Business Events with Eventstream (Generally Available)",
-      "summary": "Streaming data tells you what happened. A Business Event captures why it matters: a station is full, inventory needs replenishment, or a deal requires approval. With Business Events, teams can turn operational data into reusable s",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Publish-and-consume-Business-Events-with-Eventstream-Generally/ba-p/5410767",
-      "source": "Microsoft Fabric",
-      "category": "Analytics",
-      "published": "2026-11-30T17:00:00+00:00"
+      "title": "The Kindle Scribe will clean up your handwriting with a new update",
+      "summary": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, note-taking upgrades that will appeal to those with sloppy handwriti",
+      "url": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-02T14:00:00+00:00"
     }
   ]
 }
