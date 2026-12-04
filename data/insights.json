@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T01:09:50.804558+00:00",
+  "updated_at": "2026-12-04T13:54:12.268219+00:00",
   "trending": [
     {
       "title": "Beyond the semantic model: composable metrics for AI agents",
@@ -8,6 +8,14 @@
       "source": "Databricks",
       "category": "Analytics",
       "published": "2026-12-03T21:17:56+00:00"
+    },
+    {
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The co",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-04T11:36:14+00:00"
     },
     {
       "title": "How OpenAlex went from week-long batches to daily releases on Databricks",
@@ -34,23 +42,55 @@
       "published": "2026-12-03T19:53:21+00:00"
     },
     {
-      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-      "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older fronti",
-      "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-03T19:21:05+00:00"
-    },
-    {
-      "title": "My AI shopping agent failed me on Black Friday",
-      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for ",
-      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-03T17:42:52+00:00"
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "summary": "Comments",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-04T13:35:38+00:00"
     }
   ],
   "ai_breakthroughs": [
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-04T13:00:00+00:00"
+    },
+    {
+      "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+      "summary": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations.",
+      "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-04T11:38:39+00:00"
+    },
+    {
+      "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
+      "summary": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-20",
+      "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-04T11:27:36+00:00"
+    },
+    {
+      "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+      "summary": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The articl",
+      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-04T11:23:35+00:00"
+    },
+    {
+      "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+      "summary": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smarte",
+      "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-04T10:17:36+00:00"
+    },
     {
       "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
       "summary": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments. In an open letter to his former colleagues",
@@ -58,49 +98,17 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-03T20:52:29+00:00"
-    },
-    {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-03T19:59:55+00:00"
-    },
-    {
-      "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
-      "summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relie",
-      "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-03T19:53:21+00:00"
-    },
-    {
-      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-      "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older fronti",
-      "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-03T19:21:05+00:00"
-    },
-    {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "2026-12-03T18:00:00+00:00"
-    },
-    {
-      "title": "The latest AI news we announced in November 2026",
-      "summary": "Here are Google’s latest AI updates from November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "2026-12-03T17:00:00+00:00"
     }
   ],
   "technology_releases": [
+    {
+      "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+      "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed ",
+      "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-04T12:21:26+00:00"
+    },
     {
       "title": "Upgrade existing SQL analytics endpoints with the new metadata sync upgrade APIs (Preview)",
       "summary": "You can now upgrade existing SQL analytics endpoints to new metadata sync. New metadata sync is generally available, and new SQL analytics endpoints already use it by default. With the upgrade path, the endpoints behind your exist",
@@ -140,14 +148,6 @@
       "source": "Google AI",
       "category": "AI",
       "published": "2026-12-03T17:00:00+00:00"
-    },
-    {
-      "title": "Efficient column updates: add and update columns 10x faster",
-      "summary": "Data scientists and researchers want to experiment with new data and models as quickly as possible. However...",
-      "url": "https://www.databricks.com/blog/efficient-column-updates-add-and-update-columns-10x-faster",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-03T14:54:50+00:00"
     }
   ]
 }
