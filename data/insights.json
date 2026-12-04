@@ -1,153 +1,153 @@
 {
-  "updated_at": "2026-12-02T21:39:23.146317+00:00",
+  "updated_at": "2026-12-04T01:09:50.804558+00:00",
   "trending": [
     {
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "summary": "Comments",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T20:28:54+00:00"
-    },
-    {
-      "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-      "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome a",
-      "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-02T20:37:49+00:00"
-    },
-    {
-      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-      "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up u",
-      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-02T19:43:05+00:00"
-    },
-    {
-      "title": "Scaling oncology data extraction with Databricks",
-      "summary": "In early 2025, Flatiron Health bet the future of its flagship Panoramic research...",
-      "url": "https://www.databricks.com/blog/scaling-oncology-data-extraction-databricks",
+      "title": "Beyond the semantic model: composable metrics for AI agents",
+      "summary": "Traditional semantic models bring together the tables, relationships, and metrics...",
+      "url": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
       "source": "Databricks",
       "category": "Analytics",
-      "published": "2026-12-02T17:00:00+00:00"
+      "published": "2026-12-03T21:17:56+00:00"
     },
     {
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-02T14:35:00+00:00"
-    },
-    {
-      "title": "cellcentric gets more teams building dashboards with Databricks AI/BI",
-      "summary": "cellcentric develops, manufactures and sells hydrogen fuel cell systems for heavy-duty,...",
-      "url": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
+      "title": "How OpenAlex went from week-long batches to daily releases on Databricks",
+      "summary": "OpenAlex is a non-profit that develops a free and open catalog of the world's research...",
+      "url": "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks",
       "source": "Databricks",
       "category": "Analytics",
-      "published": "2026-12-01T20:05:44+00:00"
+      "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "One attempt isn't enough: Letting coding agents try again changes the leaderboard",
+      "summary": "Coding agents have become a massive productivity multiplier for software engineering. At Databricks...",
+      "url": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+      "summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relie",
+      "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-03T19:53:21+00:00"
+    },
+    {
+      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+      "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older fronti",
+      "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-03T19:21:05+00:00"
+    },
+    {
+      "title": "My AI shopping agent failed me on Black Friday",
+      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for ",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-03T17:42:52+00:00"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-02T20:46:53+00:00"
-    },
-    {
-      "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-      "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome a",
-      "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+      "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
+      "summary": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments. In an open letter to his former colleagues",
+      "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-02T20:37:49+00:00"
+      "published": "2026-12-03T20:52:29+00:00"
     },
     {
-      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-      "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up u",
-      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-02T19:43:05+00:00"
-    },
-    {
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-02T19:29:16+00:00"
+      "published": "2026-12-03T19:59:55+00:00"
     },
     {
-      "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
-      "summary": "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas whi",
-      "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+      "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+      "summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relie",
+      "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-02T18:09:49+00:00"
+      "published": "2026-12-03T19:53:21+00:00"
     },
     {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "source": "TechCrunch AI",
+      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+      "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older fronti",
+      "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-02T17:02:00+00:00"
+      "published": "2026-12-03T19:21:05+00:00"
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI",
+      "category": "AI",
+      "published": "2026-12-03T18:00:00+00:00"
+    },
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "summary": "Here are Google’s latest AI updates from November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "Google AI",
+      "category": "AI",
+      "published": "2026-12-03T17:00:00+00:00"
     }
   ],
   "technology_releases": [
     {
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "summary": "Comments",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T20:28:54+00:00"
+      "title": "Upgrade existing SQL analytics endpoints with the new metadata sync upgrade APIs (Preview)",
+      "summary": "You can now upgrade existing SQL analytics endpoints to new metadata sync. New metadata sync is generally available, and new SQL analytics endpoints already use it by default. With the upgrade path, the endpoints behind your exist",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Upgrade-existing-SQL-analytics-endpoints-with-the-new-metadata/ba-p/5446936",
+      "source": "Microsoft Fabric",
+      "category": "Analytics",
+      "published": "2026-12-03T18:00:00+00:00"
     },
     {
-      "title": "Mastodon launches a big update with pop-out composer and a visual refresh",
-      "summary": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads. The composer, which previously lived in Mastodon's s",
-      "url": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-02T17:42:27+00:00"
-    },
-    {
-      "title": "Fortnite is now available on Linux through Proton",
-      "summary": "Comments",
-      "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T17:42:25+00:00"
-    },
-    {
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "summary": "",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "source": "Hugging Face",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI",
       "category": "AI",
-      "published": "2026-12-02T15:59:23+00:00"
+      "published": "2026-12-03T18:00:00+00:00"
     },
     {
-      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "title": "Rex is now available to everyone",
       "summary": "Comments",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-02T15:41:51+00:00"
+      "published": "2026-12-03T17:20:53+00:00"
     },
     {
-      "title": "The Kindle Scribe will clean up your handwriting with a new update",
-      "summary": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, note-taking upgrades that will appeal to those with sloppy handwriti",
-      "url": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-02T14:00:00+00:00"
+      "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
+      "summary": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
+      "source": "Microsoft Fabric",
+      "category": "Analytics",
+      "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "summary": "Here are Google’s latest AI updates from November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "Google AI",
+      "category": "AI",
+      "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "Efficient column updates: add and update columns 10x faster",
+      "summary": "Data scientists and researchers want to experiment with new data and models as quickly as possible. However...",
+      "url": "https://www.databricks.com/blog/efficient-column-updates-add-and-update-columns-10x-faster",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-03T14:54:50+00:00"
     }
   ]
 }

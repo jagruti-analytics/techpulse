@@ -1,38 +1,774 @@
 {
-  "updated_at": "2026-12-02T21:39:23.146317+00:00",
+  "updated_at": "2026-12-04T01:09:50.804558+00:00",
   "ranking_method": "freshness + topic matching + source signal; not verified popularity",
   "articles": [
     {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
       "summary": "Comments",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "url": "https://drawsolve.com/blog/building-with-ai",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-02T21:26:00+00:00"
+      "published": "2026-12-04T00:55:48+00:00"
     },
     {
-      "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-04T00:35:52+00:00"
+    },
+    {
+      "title": "The post-quantum right answers for December 2026",
       "summary": "Comments",
-      "url": "https://therightsmonster.org/",
+      "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-02T20:55:39+00:00"
+      "published": "2026-12-04T00:33:40+00:00"
+    },
+    {
+      "title": "Personal Finance in Claude",
+      "summary": "Comments",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-04T00:23:05+00:00"
+    },
+    {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-04T00:14:12+00:00"
+    },
+    {
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in",
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-04T00:06:25+00:00"
+    },
+    {
+      "title": "Reaching for the right tool: A practitioner's guide to ad-tech data collaboration",
+      "summary": "Every data collaboration conversation gets to clean rooms sooner or later, in executive...",
+      "url": "https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-03T23:47:00+00:00"
+    },
+    {
+      "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
+      "summary": "Comments",
+      "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T23:44:49+00:00"
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply c",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-03T23:15:00+00:00"
+    },
+    {
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are ne",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-03T22:59:14+00:00"
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-03T22:22:38+00:00"
+    },
+    {
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with f",
+      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-03T21:47:18+00:00"
+    },
+    {
+      "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
+      "summary": "Comments",
+      "url": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T21:45:42+00:00"
+    },
+    {
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+      "summary": "Comments",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T21:41:18+00:00"
+    },
+    {
+      "title": "Congress to Jensen: Seriously?",
+      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the ",
+      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-03T21:36:56+00:00"
+    },
+    {
+      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+      "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. Gillett, w",
+      "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-03T21:33:10+00:00"
+    },
+    {
+      "title": "Honeypots that hack the hacking agent back",
+      "summary": "Comments",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T21:20:34+00:00"
+    },
+    {
+      "title": "Beyond the semantic model: composable metrics for AI agents",
+      "summary": "Traditional semantic models bring together the tables, relationships, and metrics...",
+      "url": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-03T21:17:56+00:00"
+    },
+    {
+      "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
+      "summary": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments. In an open letter to his former colleagues",
+      "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-03T20:52:29+00:00"
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "summary": "Comments",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T20:30:54+00:00"
+    },
+    {
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "summary": "Comments",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T20:15:19+00:00"
+    },
+    {
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-03T19:59:55+00:00"
+    },
+    {
+      "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+      "summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relie",
+      "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-03T19:53:21+00:00"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-03T19:52:11+00:00"
+    },
+    {
+      "title": "NixOS 26.11",
+      "summary": "Comments",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T19:24:34+00:00"
+    },
+    {
+      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+      "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older fronti",
+      "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-03T19:21:05+00:00"
+    },
+    {
+      "title": "Build end-to-end ML workflows with Genie Code",
+      "summary": "Building a machine learning model is only one part of putting ML into production....",
+      "url": "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-03T19:20:07+00:00"
+    },
+    {
+      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+      "summary": "Don’t panic. But if you work in tech, you’ll need to accelerate the transition to post-quantum—or rather, “post-AI”—encryption.",
+      "url": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+      "source": "Wired Security",
+      "category": "Security",
+      "published": "2026-12-03T19:07:46+00:00"
+    },
+    {
+      "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
+      "summary": "“I found a new passion in engineering and learned a lot of new things,” said a participant at this year’s IEEE TryEngineering Summer Institutes . Designed for high school students ages 14 to 17, the nine-day residential program at",
+      "url": "https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership",
+      "source": "IEEE Spectrum",
+      "category": "Emerging",
+      "published": "2026-12-03T19:00:01+00:00"
+    },
+    {
+      "title": "Flux 3.1 Image",
+      "summary": "Comments",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T18:30:20+00:00"
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "summary": "Comments",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T18:29:02+00:00"
+    },
+    {
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, ",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-03T18:23:43+00:00"
+    },
+    {
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on,",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-03T18:00:00+00:00"
+    },
+    {
+      "title": "Upgrade existing SQL analytics endpoints with the new metadata sync upgrade APIs (Preview)",
+      "summary": "You can now upgrade existing SQL analytics endpoints to new metadata sync. New metadata sync is generally available, and new SQL analytics endpoints already use it by default. With the upgrade path, the endpoints behind your exist",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Upgrade-existing-SQL-analytics-endpoints-with-the-new-metadata/ba-p/5446936",
+      "source": "Microsoft Fabric",
+      "category": "Analytics",
+      "published": "2026-12-03T18:00:00+00:00"
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI",
+      "category": "AI",
+      "published": "2026-12-03T18:00:00+00:00"
+    },
+    {
+      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are ",
+      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-03T17:45:35+00:00"
+    },
+    {
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one req",
+      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-03T17:43:10+00:00"
+    },
+    {
+      "title": "My AI shopping agent failed me on Black Friday",
+      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for ",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-03T17:42:52+00:00"
+    },
+    {
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-03T17:36:34+00:00"
+    },
+    {
+      "title": "Prelude 9B open European model",
+      "summary": "Comments",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T17:32:51+00:00"
+    },
+    {
+      "title": "LinkedIn still has a ton of AI posts",
+      "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-03T17:30:05+00:00"
+    },
+    {
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The camp",
+      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-03T17:24:41+00:00"
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "summary": "Comments",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T17:20:53+00:00"
+    },
+    {
+      "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+      "summary": "Comments",
+      "url": "https://arktype.io/docs/blog/3.0",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T17:15:40+00:00"
+    },
+    {
+      "title": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
+      "summary": "Activision is revealing the new studio that will create the next flagship installment in the Halo franchise. Methodical Games is now joining Activision as a dedicated Halo studio, after originally being founded in 2022 to build mu",
+      "url": "https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-03T17:05:00+00:00"
+    },
+    {
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and As",
+      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-03T17:04:49+00:00"
+    },
+    {
+      "title": "How OpenAlex went from week-long batches to daily releases on Databricks",
+      "summary": "OpenAlex is a non-profit that develops a free and open catalog of the world's research...",
+      "url": "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
+      "summary": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
+      "source": "Microsoft Fabric",
+      "category": "Analytics",
+      "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "summary": "Here are Google’s latest AI updates from November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "Google AI",
+      "category": "AI",
+      "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told law",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-03T16:40:08+00:00"
+    },
+    {
+      "title": "Laravel for COBOL",
+      "summary": "Comments",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T16:37:44+00:00"
+    },
+    {
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-03T16:27:49+00:00"
+    },
+    {
+      "title": "How Far Behind Are Open-Weight Models?",
+      "summary": "Comments",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T16:22:57+00:00"
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-03T15:55:32+00:00"
+    },
+    {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "summary": "Comments",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T15:52:34+00:00"
+    },
+    {
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-03T15:48:02+00:00"
+    },
+    {
+      "title": "Fingerprinting Chess Players by Their Move Timings",
+      "summary": "Comments",
+      "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T15:40:53+00:00"
+    },
+    {
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-03T15:17:42+00:00"
+    },
+    {
+      "title": "Efficient column updates: add and update columns 10x faster",
+      "summary": "Data scientists and researchers want to experiment with new data and models as quickly as possible. However...",
+      "url": "https://www.databricks.com/blog/efficient-column-updates-add-and-update-columns-10x-faster",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-03T14:54:50+00:00"
+    },
+    {
+      "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+      "summary": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudfla",
+      "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-03T14:21:39+00:00"
+    },
+    {
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-03T14:20:33+00:00"
+    },
+    {
+      "title": "Leading AI models are becoming increasingly difficult to monitor",
+      "summary": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested ",
+      "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-03T14:15:24+00:00"
+    },
+    {
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "summary": "Comments",
+      "url": "https://github.com/giovantenne/nixorium",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T14:15:12+00:00"
+    },
+    {
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in E",
+      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-03T14:13:09+00:00"
+    },
+    {
+      "title": "Mistral Crash Dynamics, aka Crashtral",
+      "summary": "Comments",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T14:02:25+00:00"
+    },
+    {
+      "title": "Mistral AI applies language model architecture to vehicle crash physics",
+      "summary": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws simila",
+      "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-03T14:00:08+00:00"
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed ma",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source": "MIT Technology Review",
+      "category": "Emerging",
+      "published": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more ",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "source": "MIT Technology Review",
+      "category": "Emerging",
+      "published": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "title": "One attempt isn't enough: Letting coding agents try again changes the leaderboard",
+      "summary": "Coding agents have become a massive productivity multiplier for software engineering. At Databricks...",
+      "url": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "source": "Google AI",
+      "category": "AI",
+      "published": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "title": "What Could Object Pascal Look Like in 2030?",
+      "summary": "Comments",
+      "url": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T13:50:02+00:00"
+    },
+    {
+      "title": "A data-driven approach to AI governance",
+      "summary": "AI is now a resource every company has to manage, much like compute or energy. The...",
+      "url": "https://www.databricks.com/blog/data-driven-approach-ai-governance",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-03T13:42:40+00:00"
+    },
+    {
+      "title": "Transferring Human Thoughts into Qwen",
+      "summary": "Comments",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T13:20:42+00:00"
+    },
+    {
+      "title": "All software sucks (2007)",
+      "summary": "Comments",
+      "url": "https://harmful.cat-v.org/software/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T13:16:56+00:00"
+    },
+    {
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a b",
+      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "source": "MIT Technology Review",
+      "category": "Emerging",
+      "published": "2026-12-03T13:10:00+00:00"
+    },
+    {
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up acces",
+      "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-03T12:34:55+00:00"
+    },
+    {
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "summary": "Comments",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T12:26:38+00:00"
+    },
+    {
+      "title": "Patches Take Weeks, Here's What to Do Until Then",
+      "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increas",
+      "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-03T12:03:32+00:00"
+    },
+    {
+      "title": "How we measure alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-03T12:00:00+00:00"
+    },
+    {
+      "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+      "summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
+      "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+      "source": "Wired Security",
+      "category": "Security",
+      "published": "2026-12-03T12:00:00+00:00"
+    },
+    {
+      "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
+      "summary": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning cryptography. The agencies see no immediate threat but are ",
+      "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-03T10:02:11+00:00"
+    },
+    {
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBullet",
+      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-03T09:33:45+00:00"
+    },
+    {
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2",
+      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-03T08:56:46+00:00"
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-03T08:00:00+00:00"
+    },
+    {
+      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+      "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately d",
+      "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-03T07:03:36+00:00"
+    },
+    {
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-13",
+      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-03T06:44:42+00:00"
+    },
+    {
+      "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+      "summary": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attribut",
+      "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-03T05:44:47+00:00"
+    },
+    {
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "summary": "",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-03T05:01:31+00:00"
+    },
+    {
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-03T02:10:36+00:00"
+    },
+    {
+      "title": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
+      "summary": "Federal agents targeted residents by race, tear-gassed children, built face-recognition dossiers on protesters, and violated nearly 100 court orders in a month, Minnesota’s Truth Council found.",
+      "url": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/",
+      "source": "Wired Security",
+      "category": "Security",
+      "published": "2026-12-02T21:48:35+00:00"
+    },
+    {
+      "title": "Incremental rewind with Spark Declarative Pipelines",
+      "summary": "In data engineering, as in life, mistakes are inevitable. They can come from a variety...",
+      "url": "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-02T21:40:00+00:00"
+    },
+    {
+      "title": "How we ship terabyte LLM models 50x faster",
+      "summary": "Databricks Unity Gateway provides capacity for frontier LLMs such as Kimi, GLM, and...",
+      "url": "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-02T21:35:28+00:00"
+    },
+    {
+      "title": "Launching S3 Wormhole",
+      "summary": "Comments",
+      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-02T21:15:08+00:00"
+    },
+    {
+      "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+      "summary": "Comments",
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-02T21:04:24+00:00"
     },
     {
       "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
       "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-02T20:46:53+00:00"
-    },
-    {
-      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
-      "summary": "Comments",
-      "url": "https://guitarist.tools",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T20:40:38+00:00"
     },
     {
       "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
@@ -43,17 +779,17 @@
       "published": "2026-12-02T20:37:49+00:00"
     },
     {
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "summary": "Comments",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T20:28:54+00:00"
-    },
-    {
       "title": "The demand for frontier intelligence",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-02T20:00:00+00:00"
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-02T20:00:00+00:00"
@@ -67,22 +803,6 @@
       "published": "2026-12-02T19:43:05+00:00"
     },
     {
-      "title": "A counterexample to the invariant subspace problem [pdf]",
-      "summary": "Comments",
-      "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T19:42:49+00:00"
-    },
-    {
-      "title": "OpenSSH Post-Quantum Cryptography",
-      "summary": "Comments",
-      "url": "https://www.openssh.org/pq.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T19:42:32+00:00"
-    },
-    {
       "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
       "summary": "The startup is doubling down on its drone business while shedding nearly 30 percent of its workforce, following a round of voluntary buyouts earlier this year.",
       "url": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
@@ -92,67 +812,11 @@
     },
     {
       "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
       "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-02T19:29:16+00:00"
-    },
-    {
-      "title": "What to Make of the NSA Advisory",
-      "summary": "Comments",
-      "url": "https://words.filippo.io/nsa-advisory/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T19:24:41+00:00"
-    },
-    {
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" optio",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-02T19:01:43+00:00"
-    },
-    {
-      "title": "Truss: A programming language optimized for agent-written software",
-      "summary": "Comments",
-      "url": "https://github.com/finiteloop/truss",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T18:51:35+00:00"
-    },
-    {
-      "title": "NPM crossed 1T monthly downloads in September",
-      "summary": "Comments",
-      "url": "https://jonchurch.com/npm-global-trend/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T18:45:29+00:00"
-    },
-    {
-      "title": "Zig gets improved float parser/formatter",
-      "summary": "Comments",
-      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T18:42:21+00:00"
-    },
-    {
-      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "summary": "Comments",
-      "url": "https://8e9f.github.io/amber_eye/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T18:38:35+00:00"
-    },
-    {
-      "title": "A Counterexample to the Invariant Subspace Problem on ℓ²",
-      "summary": "Comments",
-      "url": "https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T18:35:01+00:00"
     },
     {
       "title": "How do you build securely when AI is writing more of the code?",
@@ -163,22 +827,6 @@
       "published": "2026-12-02T18:30:34+00:00"
     },
     {
-      "title": "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
-      "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating",
-      "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-02T18:23:07+00:00"
-    },
-    {
-      "title": "AI Adoption Is an Org Design Problem",
-      "summary": "Comments",
-      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T18:22:32+00:00"
-    },
-    {
       "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
       "summary": "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas whi",
       "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
@@ -187,68 +835,12 @@
       "published": "2026-12-02T18:09:49+00:00"
     },
     {
-      "title": "The end of freelance web development",
-      "summary": "Comments",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T18:00:41+00:00"
-    },
-    {
-      "title": "Subminute CI",
-      "summary": "Comments",
-      "url": "https://engineering.moab.com/posts/subminute-ci/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T17:54:06+00:00"
-    },
-    {
       "title": "They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway",
       "summary": "A WIRED investigation found that Homeland Security hired dozens of former law enforcement officers with histories of misconduct—some long before the Trump administration’s recent surge in recruits.",
       "url": "https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/",
       "source": "Wired Security",
       "category": "Security",
       "published": "2026-12-02T17:52:13+00:00"
-    },
-    {
-      "title": "How I Made a RISC-V CPU in Minecraft",
-      "summary": "Comments",
-      "url": "https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T17:49:36+00:00"
-    },
-    {
-      "title": "Twitch’s CEO is stepping down",
-      "summary": "Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't name a successor, but Clancy says he'll remain CEO until a new one takes over and will also stick around to s",
-      "url": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-02T17:47:21+00:00"
-    },
-    {
-      "title": "Mastodon launches a big update with pop-out composer and a visual refresh",
-      "summary": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads. The composer, which previously lived in Mastodon's s",
-      "url": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-02T17:42:27+00:00"
-    },
-    {
-      "title": "Fortnite is now available on Linux through Proton",
-      "summary": "Comments",
-      "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T17:42:25+00:00"
-    },
-    {
-      "title": "Apple honors Warren Buffett on their homepage",
-      "summary": "Comments",
-      "url": "https://www.apple.com",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T17:21:17+00:00"
     },
     {
       "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
@@ -299,76 +891,12 @@
       "published": "2026-12-02T16:00:00+00:00"
     },
     {
-      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include ",
-      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-02T16:00:00+00:00"
-    },
-    {
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "summary": "",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "source": "Hugging Face",
-      "category": "AI",
-      "published": "2026-12-02T15:59:23+00:00"
-    },
-    {
-      "title": "The latest deals on iPads have erased their price increases",
-      "summary": "Cyber Monday is a thing of the past, but some very good deals have stuck around. The latest 13-inch iPad Pro, the 11-inch iPad Air, and even the new 8-inch iPad Mini are selling at either their lowest prices yet, or the lowest we’",
-      "url": "https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-02T15:55:28+00:00"
-    },
-    {
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "summary": "Comments",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T15:52:27+00:00"
-    },
-    {
-      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-      "summary": "Comments",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T15:41:51+00:00"
-    },
-    {
-      "title": "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
-      "summary": "Algoriddim's djay Pro 6 adds a host of new AI-powered features that can do everything, even basically DJ for you. TrackSense analyzes all your songs, whether they're stored locally or streamed from Apple Music or Spotify, and can ",
-      "url": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-02T15:40:16+00:00"
-    },
-    {
-      "title": "Epic Games brings Fortnite to Linux, but not SteamOS",
-      "summary": "After releasing a preview of its new Epic Games Launcher in October, the company announced today that the Windows version of Fortnite can now be installed and played on Linux using Valve's Proton compatibility later. Epic says tha",
-      "url": "https://www.theverge.com/tech/1048679/epic-games-fortnite-linux-proton-anti-cheat",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-02T15:38:48+00:00"
-    },
-    {
       "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
       "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yest",
       "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-02T15:30:43+00:00"
-    },
-    {
-      "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
-      "summary": "Comments",
-      "url": "https://pryzmera.com/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T15:27:15+00:00"
     },
     {
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
@@ -387,14 +915,6 @@
       "published": "2026-12-02T14:57:04+00:00"
     },
     {
-      "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
-      "summary": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet",
-      "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-02T14:43:22+00:00"
-    },
-    {
       "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
       "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
       "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
@@ -408,14 +928,6 @@
       "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-02T14:00:00+00:00"
-    },
-    {
-      "title": "The Kindle Scribe will clean up your handwriting with a new update",
-      "summary": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, note-taking upgrades that will appeal to those with sloppy handwriti",
-      "url": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
-      "source": "The Verge",
-      "category": "Emerging",
       "published": "2026-12-02T14:00:00+00:00"
     },
     {
@@ -443,78 +955,6 @@
       "published": "2026-12-02T13:01:50+00:00"
     },
     {
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-02T13:00:00+00:00"
-    },
-    {
-      "title": "Motional goes driverless in Las Vegas",
-      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-02T13:00:00+00:00"
-    },
-    {
-      "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
-      "summary": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 millio",
-      "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-02T12:59:04+00:00"
-    },
-    {
-      "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
-      "summary": "Meta started selling the $299 Muse Charm in December, a palm-sized AI gadget with an OLED display and 5G that relies on its Muse AI agent. In a review, it ordered food and booked appointments, though it offers little beyond the sm",
-      "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-02T12:43:38+00:00"
-    },
-    {
-      "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
-      "summary": "A South Korean Claude user threatened in a chat to bomb Anthropic's headquarters, triggering FBI involvement and a police response with a tactical unit. The threat turned out to be a bad joke typed into a chat. A similar case had ",
-      "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-02T12:42:42+00:00"
-    },
-    {
-      "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
-      "summary": "AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028. With an added SRAM chip, Amazon's Ergo model is expected to reach up to 2,200 tokens per ",
-      "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-02T12:41:00+00:00"
-    },
-    {
-      "title": "Don't Trust People Who Talk Like This",
-      "summary": "Comments",
-      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T12:37:23+00:00"
-    },
-    {
-      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-      "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows ",
-      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-02T12:27:57+00:00"
-    },
-    {
-      "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
-      "summary": "Comments",
-      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T12:00:58+00:00"
-    },
-    {
       "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
       "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rare",
       "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
@@ -539,12 +979,12 @@
       "published": "2026-12-02T09:26:17+00:00"
     },
     {
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-      "summary": "Comments",
-      "url": "https://deepmind.google/models/gemma/cellgemma/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T08:41:23+00:00"
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-02T08:00:00+00:00"
     },
     {
       "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
@@ -555,6 +995,30 @@
       "published": "2026-12-02T06:22:12+00:00"
     },
     {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-02T01:05:00+00:00"
+    },
+    {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-02T00:00:00+00:00"
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-02T00:00:00+00:00"
+    },
+    {
       "title": "Bringing dots to more people in ChatGPT",
       "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
@@ -563,84 +1027,12 @@
       "published": "2026-12-02T00:00:00+00:00"
     },
     {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch AI",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "summary": "",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "source": "Hugging Face",
       "category": "AI",
-      "published": "2026-12-01T23:45:58+00:00"
-    },
-    {
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-01T23:25:16+00:00"
-    },
-    {
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-01T21:31:12+00:00"
-    },
-    {
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-01T21:21:29+00:00"
-    },
-    {
-      "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
-      "summary": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal ",
-      "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-01T21:12:55+00:00"
-    },
-    {
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-01T20:50:04+00:00"
-    },
-    {
-      "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
-      "summary": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show impression share, clicks, and CTR",
-      "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-01T20:36:00+00:00"
-    },
-    {
-      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-01T20:16:23+00:00"
-    },
-    {
-      "title": "Meta’s Muse Charm is officially on sale",
-      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
-      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-01T20:11:18+00:00"
-    },
-    {
-      "title": "cellcentric gets more teams building dashboards with Databricks AI/BI",
-      "summary": "cellcentric develops, manufactures and sells hydrogen fuel cell systems for heavy-duty,...",
-      "url": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-01T20:05:44+00:00"
+      "published": "2026-12-02T00:00:00+00:00"
     },
     {
       "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
@@ -651,60 +1043,12 @@
       "published": "2026-12-01T19:00:01+00:00"
     },
     {
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-01T18:59:25+00:00"
-    },
-    {
       "title": "AWS builds for more ambitious agents",
       "summary": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
       "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
       "source": "AWS News",
       "category": "Cloud",
       "published": "2026-12-01T17:52:24+00:00"
-    },
-    {
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-01T17:45:00+00:00"
-    },
-    {
-      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-01T17:15:52+00:00"
-    },
-    {
-      "title": "Make your agents experts with Databricks Marketplace skills",
-      "summary": "Agents are only as good as what they know. Today's models can write code and query...",
-      "url": "https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-01T17:06:00+00:00"
-    },
-    {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "summary": "",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-12-01T17:01:46+00:00"
-    },
-    {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-12-01T16:58:29+00:00"
     },
     {
       "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
@@ -737,30 +1081,6 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-01T16:30:00+00:00"
-    },
-    {
-      "title": "Ask HN: Who is hiring? (December 2026)",
-      "summary": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50716606",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-01T16:01:40+00:00"
-    },
-    {
-      "title": "Ask HN: Who wants to be hired? (December 2026)",
-      "summary": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50716605",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-01T16:01:40+00:00"
-    },
-    {
-      "title": "Aurasell runs millisecond AI sales agents with Lakehouse//RT",
-      "summary": "Every sales organization wants AI agents that find the right buyers, write the right...",
-      "url": "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-01T16:00:00+00:00"
     },
     {
       "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
@@ -827,14 +1147,6 @@
       "published": "2026-12-01T12:36:27+00:00"
     },
     {
-      "title": "Securing Coding Agents with OpenShell and Databricks Lakewatch",
-      "summary": "1. Start with the developer's taskA developer asks a coding agent to update a data...",
-      "url": "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-01T12:30:00+00:00"
-    },
-    {
       "title": "Raising the stakes for enterprise networks with AI modernization",
       "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conduct",
       "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
@@ -851,20 +1163,20 @@
       "published": "2026-12-01T11:33:30+00:00"
     },
     {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation a",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "source": "MIT Technology Review",
-      "category": "Emerging",
-      "published": "2026-12-01T10:25:16+00:00"
-    },
-    {
       "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
       "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published ",
       "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-01T10:23:27+00:00"
+    },
+    {
+      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "summary": "Comments",
+      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-01T10:17:41+00:00"
     },
     {
       "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
@@ -923,14 +1235,6 @@
       "published": "2026-12-01T03:30:48+00:00"
     },
     {
-      "title": "Databricks wins five 2026 AWS Partner of the Year awards",
-      "summary": "Databricks, the Data and AI company, has been named a winner in five categories of...",
-      "url": "https://www.databricks.com/blog/databricks-wins-five-2026-aws-partner-year-awards",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-01T03:00:00+00:00"
-    },
-    {
       "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
       "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The ",
       "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
@@ -947,28 +1251,12 @@
       "published": "2026-11-30T22:15:02+00:00"
     },
     {
-      "title": "John V. Blankenbaker, the maker of the Kenbak-1 computer, has died",
+      "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
       "summary": "Comments",
-      "url": "https://www.kenbak.com/johnblankenbaker",
+      "url": "https://playground.archlang.uk/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-11-30T22:01:06+00:00"
-    },
-    {
-      "title": "Show HN: Fork-point – Practice a language by rewinding to your first mistake",
-      "summary": "Comments",
-      "url": "https://github.com/hiAndrewQuinn/fork-point",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-30T19:30:37+00:00"
-    },
-    {
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician ",
-      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "source": "MIT Technology Review",
-      "category": "Emerging",
-      "published": "2026-11-30T18:19:07+00:00"
+      "published": "2026-11-30T21:08:14+00:00"
     },
     {
       "title": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
@@ -1011,6 +1299,14 @@
       "published": "2026-11-30T17:30:00+00:00"
     },
     {
+      "title": "This Lady Is Hitting Every Shop in NYC (2024)",
+      "summary": "Comments",
+      "url": "https://annekadet.substack.com/p/locavore",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-11-30T17:24:14+00:00"
+    },
+    {
       "title": "Publish and consume Business Events with Eventstream (Generally Available)",
       "summary": "Streaming data tells you what happened. A Business Event captures why it matters: a station is full, inventory needs replenishment, or a deal requires approval. With Business Events, teams can turn operational data into reusable s",
       "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Publish-and-consume-Business-Events-with-Eventstream-Generally/ba-p/5410767",
@@ -1027,36 +1323,12 @@
       "published": "2026-11-30T17:00:00+00:00"
     },
     {
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "source": "MIT Technology Review",
-      "category": "Emerging",
-      "published": "2026-11-30T16:40:30+00:00"
-    },
-    {
       "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
       "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box q",
       "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-11-30T16:38:52+00:00"
-    },
-    {
-      "title": "Databricks Ventures invests in Empirical Security to bring exploitation prediction to the security lakehouse",
-      "summary": "We are excited to welcome Empirical Security to the Databricks Ventures portfolio...",
-      "url": "https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-11-30T16:30:00+00:00"
-    },
-    {
-      "title": "Getting to Go: The Journey of Go's Garbage Collector",
-      "summary": "Comments",
-      "url": "https://go.dev/blog/ismmkeynote",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-11-30T16:14:14+00:00"
     },
     {
       "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
@@ -1073,14 +1345,6 @@
       "source": "GitHub Blog",
       "category": "Development",
       "published": "2026-11-30T16:00:00+00:00"
-    },
-    {
-      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way in",
-      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-11-30T15:16:38+00:00"
     },
     {
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
@@ -1107,52 +1371,12 @@
       "published": "2026-11-30T13:56:10+00:00"
     },
     {
-      "title": "Retention, context, trust: turning observability data into business impact",
-      "summary": "It's 2:00 AM and your checkout service is giving errors. Your observability tool...",
-      "url": "https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-11-30T13:30:00+00:00"
-    },
-    {
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintai",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-11-30T12:23:02+00:00"
-    },
-    {
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool follow",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-11-30T12:04:14+00:00"
-    },
-    {
       "title": "Edge AI in wonderland",
       "summary": "",
       "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
       "source": "Hugging Face",
       "category": "AI",
       "published": "2026-11-30T11:16:32+00:00"
-    },
-    {
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In loca",
-      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-11-30T10:43:14+00:00"
-    },
-    {
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment ",
-      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-11-30T08:51:11+00:00"
     },
     {
       "title": "Netomi unlocks the agentic web for the enterprise",
@@ -1169,22 +1393,6 @@
       "source": "Wired Security",
       "category": "Security",
       "published": "2026-11-30T08:00:00+00:00"
-    },
-    {
-      "title": "Diagnosing serverless job performance: A practitioner's guide to query performance insights",
-      "summary": "When a job slows down, you have many places to start investigating and no obvious...",
-      "url": "https://www.databricks.com/blog/diagnosing-serverless-job-performance-practitioners-guide-query-performance-insights",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-11-30T07:22:16+00:00"
-    },
-    {
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The",
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-11-30T05:46:07+00:00"
     },
     {
       "title": "People must remain in control of the future",
@@ -1227,20 +1435,12 @@
       "published": "2026-11-28T14:00:01+00:00"
     },
     {
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was p",
-      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-11-28T08:08:11+00:00"
-    },
-    {
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. ",
-      "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-11-27T16:36:11+00:00"
+      "title": "Evaluating agents entirely on the Hub",
+      "summary": "",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-28T00:00:00+00:00"
     },
     {
       "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
@@ -1251,52 +1451,12 @@
       "published": "2026-11-27T14:00:01+00:00"
     },
     {
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, beg",
-      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-11-27T11:49:34+00:00"
-    },
-    {
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one",
-      "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-11-27T10:32:18+00:00"
-    },
-    {
       "title": "The British Government is Turning Everyone Into a Prepper",
       "summary": "Forget guns and underground bunkers. Britain’s burgeoning survivalist movement is more worried about backup power, baby formula, and making friends with the neighbors.",
       "url": "https://www.wired.com/story/the-british-government-is-turning-everyone-into-a-prepper/",
       "source": "Wired Security",
       "category": "Security",
       "published": "2026-11-27T10:00:00+00:00"
-    },
-    {
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious f",
-      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-11-27T09:29:30+00:00"
-    },
-    {
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks tar",
-      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-11-27T06:04:20+00:00"
-    },
-    {
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a",
-      "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-11-27T05:48:20+00:00"
     },
     {
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
@@ -1313,14 +1473,6 @@
       "source": "IEEE Spectrum",
       "category": "Emerging",
       "published": "2026-11-26T14:00:02+00:00"
-    },
-    {
-      "title": "Rethinking read replicas for the lakebase architecture",
-      "summary": "The idea behind read replicas makes sense: when your app gets busy, you add a couple...",
-      "url": "https://www.databricks.com/blog/rethinking-read-replicas-lakebase-architecture",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-11-26T13:45:08+00:00"
     },
     {
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
@@ -1427,14 +1579,6 @@
       "published": "2026-11-24T15:39:59+00:00"
     },
     {
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-11-24T13:07:53+00:00"
-    },
-    {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
@@ -1459,9 +1603,9 @@
       "published": "2026-11-24T11:00:00+00:00"
     },
     {
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-11-24T00:00:00+00:00"
@@ -1475,9 +1619,9 @@
       "published": "2026-11-24T00:00:00+00:00"
     },
     {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "title": "How Intentful uses dots to make more time for growth",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-11-24T00:00:00+00:00"
@@ -1529,14 +1673,6 @@
       "source": "Google AI",
       "category": "AI",
       "published": "2026-11-23T17:00:00+00:00"
-    },
-    {
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-11-23T16:59:40+00:00"
     },
     {
       "title": "Scalar User-defined functions (UDFs) in Microsoft Fabric Data Warehouse (Generally Available)",
@@ -1731,6 +1867,22 @@
       "published": "2026-11-19T08:00:00+00:00"
     },
     {
+      "title": "Get started with Daybreak Blue",
+      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-11-19T00:00:00+00:00"
+    },
+    {
+      "title": "Deploying Daybreak Red",
+      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-11-19T00:00:00+00:00"
+    },
+    {
       "title": "Explore the Codex Security Plugin",
       "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
       "url": "https://openai.com/business/learn/codex-security-plugin-demo",
@@ -1745,38 +1897,6 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-11-19T00:00:00+00:00"
-    },
-    {
-      "title": "Deploying Daybreak Red",
-      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-11-19T00:00:00+00:00"
-    },
-    {
-      "title": "Get started with Daybreak Blue",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-11-19T00:00:00+00:00"
-    },
-    {
-      "title": "Introducing Gemini 4 Neon",
-      "summary": "",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-11-18T21:35:43+00:00"
-    },
-    {
-      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "summary": "",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-11-18T21:35:43+00:00"
     },
     {
       "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
@@ -1819,14 +1939,6 @@
       "published": "2026-11-18T18:37:24+00:00"
     },
     {
-      "title": "Genie 4 is now available",
-      "summary": "",
-      "url": "https://deepmind.google/blog/genie-4-is-now-available/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-11-18T18:13:42+00:00"
-    },
-    {
       "title": "Bringing trusted Fabric IQ context to wherever people and agents work",
       "summary": "If you haven’t already, read Arun Ulag’s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. Over the past year, AI has moved from answ",
       "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bringing-trusted-Fabric-IQ-context-to-wherever-people-and-agents/ba-p/5423049",
@@ -1867,17 +1979,17 @@
       "published": "2026-11-18T10:00:00+00:00"
     },
     {
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
+      "title": "Research acceleration: The jagged frontier",
+      "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-11-18T08:00:00+00:00"
     },
     {
-      "title": "Research acceleration: The jagged frontier",
-      "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+      "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
+      "url": "https://openai.com/business/customer-stories/sumitomo-life",
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-11-18T08:00:00+00:00"
@@ -1889,30 +2001,6 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-11-18T08:00:00+00:00"
-    },
-    {
-      "title": "Managing frontier AI risk: From training to deployment",
-      "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-      "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-11-18T06:00:00+00:00"
-    },
-    {
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-11-18T00:00:00+00:00"
-    },
-    {
-      "title": "Advancing chip design with OpenAI models",
-      "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-11-18T00:00:00+00:00"
     },
     {
       "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
@@ -2003,14 +2091,6 @@
       "published": "2026-11-17T18:20:40+00:00"
     },
     {
-      "title": "Introducing GPT-6.2 Astra and Sol",
-      "summary": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-11-17T17:45:00+00:00"
-    },
-    {
       "title": "Four Continents, Four New AWS Heroes: Closing Out 2026",
       "summary": "As AWS re:Invent is around the corner, we’re proud to recognize a new group of AWS Heroes. Every Hero finds their own way to give back, whether through sharing what they know, bringing people together, or building tools that help ",
       "url": "https://aws.amazon.com/blogs/aws/four-continents-four-new-aws-heroes-closing-out-2026/",
@@ -2041,38 +2121,6 @@
       "source": "IEEE Spectrum",
       "category": "Emerging",
       "published": "2026-11-17T11:00:04+00:00"
-    },
-    {
-      "title": "Introducing ChatGPT for Sales",
-      "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-11-17T08:00:00+00:00"
-    },
-    {
-      "title": "Strengthening NATO and allied cyber defenses with AI",
-      "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
-      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-11-17T00:00:00+00:00"
-    },
-    {
-      "title": "Astra for Law leads in legal intelligence",
-      "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-      "url": "https://openai.com/index/astra-law-6-2",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-11-17T00:00:00+00:00"
-    },
-    {
-      "title": "Introducing OpenAI for Chile",
-      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-11-17T00:00:00+00:00"
     },
     {
       "title": "The Bank Outage May Have Nothing to Do With Your Bank",
@@ -2147,28 +2195,12 @@
       "published": "2026-11-14T13:00:00+00:00"
     },
     {
-      "title": "Microsoft 365 Crawls Back to Life After a 24-Hour Outage",
-      "summary": "The company says a bad update—not a cyberattack or AI—caused its servers around the world to crash.",
-      "url": "https://www.wired.com/story/microsoft-365-crawls-back-to-life-after-a-24-hour-outage/",
-      "source": "Wired Security",
-      "category": "Security",
-      "published": "2026-11-13T19:08:57+00:00"
-    },
-    {
       "title": "How Microcredentials Can Help Engineers Build Trustworthy AI",
       "summary": "Engineering teams are moving at breakneck speed to integrate artificial intelligence, but they are running into a formidable new barrier: compliance issues. Translating high-level AI ethics , governance , and auditing into daily o",
       "url": "https://spectrum.ieee.org/microcredentials-trustworthy-ai",
       "source": "IEEE Spectrum",
       "category": "Emerging",
       "published": "2026-11-13T19:00:03+00:00"
-    },
-    {
-      "title": "The Microsoft Outage Is a Warning for the World",
-      "summary": "Countless businesses, schools, hospitals, and governments have found out the hard way what it means to rely on a single company’s systems to get things done. And next time could be even worse.",
-      "url": "https://www.wired.com/story/the-microsoft-outage-is-a-warning-for-the-world/",
-      "source": "Wired Security",
-      "category": "Security",
-      "published": "2026-11-13T17:15:54+00:00"
     },
     {
       "title": "Engineer Overhead Lines to Withstand Ice, Wind and FreezingRain",
@@ -2187,28 +2219,12 @@
       "published": "2026-11-13T00:20:16+00:00"
     },
     {
-      "title": "Major Microsoft Outlook Outage Leaves People With Email Jobs Unable to Email",
-      "summary": "Microsoft says its systems are experiencing “elevated loads” as the company races to end an outage impacting its business and enterprise customers.",
-      "url": "https://www.wired.com/story/major-microsoft-outlook-outage-hits-365-customers-north-america/",
-      "source": "Wired Security",
-      "category": "Security",
-      "published": "2026-11-12T20:01:33+00:00"
-    },
-    {
       "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
       "summary": "",
       "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
       "source": "Hugging Face",
       "category": "AI",
       "published": "2026-11-12T19:07:35+00:00"
-    },
-    {
-      "title": "Introducing Gemini 4 Hydrogen",
-      "summary": "",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-11-12T18:00:50+00:00"
     },
     {
       "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
@@ -2259,14 +2275,6 @@
       "published": "2026-11-11T16:00:00+00:00"
     },
     {
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-11-11T15:00:15+00:00"
-    },
-    {
       "title": "The Dynamo-Electric Principle: 160 Years of Powering Industry",
       "summary": "This article is brought to you by Innomotics . In the annals of industrial history, few innovations have demonstrated such remarkable staying power as the dynamo-electric principle. Discovered by Werner von Siemens in 1866, this g",
       "url": "https://spectrum.ieee.org/innomotics-electric-motors-drive-systems",
@@ -2315,14 +2323,6 @@
       "published": "2026-11-10T19:00:00+00:00"
     },
     {
-      "title": "Gemini 4 Carbon is now available",
-      "summary": "",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-11-10T16:03:47+00:00"
-    },
-    {
       "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
       "summary": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
       "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
@@ -2337,22 +2337,6 @@
       "source": "Google AI",
       "category": "AI",
       "published": "2026-11-10T13:00:00+00:00"
-    },
-    {
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-11-10T12:02:28+00:00"
-    },
-    {
-      "title": "Opening the datasets behind our AI weather models",
-      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-11-10T11:13:04+00:00"
     },
     {
       "title": "Catch Electronics Shock and Drop Failures Before Hardware Is Built",
@@ -2379,14 +2363,6 @@
       "published": "2026-11-10T00:00:00+00:00"
     },
     {
-      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-      "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-11-09T19:51:47+00:00"
-    },
-    {
       "title": "Announcing the retirement of R and Python visuals in Power BI",
       "summary": "The built-in R and Python visuals in Power BI will retire in May 2027 . What changes This retirement applies only to R and Python visuals in interactive Power BI reports. Python scripts used in Power Query to populate tables are n",
       "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Announcing-the-retirement-of-R-and-Python-visuals-in-Power-BI/ba-p/5400748",
@@ -2403,28 +2379,12 @@
       "published": "2026-11-09T17:55:26+00:00"
     },
     {
-      "title": "Unifying SQL Pools: Upcoming changes to UI and APIs",
-      "summary": "SQL pools are Fabric Data Warehouse’s built-in workload management capability. They help administrators organize workloads and control how compute resources are allocated across them. SQL pool configurations are represented differ",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Unifying-SQL-Pools-Upcoming-changes-to-UI-and-APIs/ba-p/5397390",
-      "source": "Microsoft Fabric",
-      "category": "Analytics",
-      "published": "2026-11-09T17:00:00+00:00"
-    },
-    {
       "title": "AI Agents Are Testing the Limits of Zero-Trust Security",
       "summary": "This article is brought to you by Queen’s University Belfast . Several teams around the globe are leveraging AI by creating a task force of agents managed by an orchestrator and creating applications to support risk assessment, cl",
       "url": "https://spectrum.ieee.org/zero-trust-agentic-ai-architecture",
       "source": "IEEE Spectrum",
       "category": "Emerging",
       "published": "2026-11-09T16:25:06+00:00"
-    },
-    {
-      "title": "A Leader in Data Integration—six years running",
-      "summary": "Microsoft is a Leader in the 2026 Gartner® Magic Quadrant™ for Data Integration Tools For the sixth consecutive year, Microsoft has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Data Integration Tools—and this year,",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/A-Leader-in-Data-Integration-six-years-running/ba-p/5400776",
-      "source": "Microsoft Fabric",
-      "category": "Analytics",
-      "published": "2026-11-09T15:58:55+00:00"
     },
     {
       "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
@@ -2459,27 +2419,19 @@
       "published": "2026-11-05T22:00:00+00:00"
     },
     {
-      "title": "IEEE Program Schools Preuniversity Educators On Tech Topics",
-      "summary": "Now in their third year, the IEEE TryEngineering educator sessions continue to empower preuniversity teachers with specialized professional development programs on engineering topics and classroom-tested lessons. This year’s sessi",
-      "url": "https://spectrum.ieee.org/ieee-preuniversity",
-      "source": "IEEE Spectrum",
-      "category": "Emerging",
-      "published": "2026-11-05T19:00:02+00:00"
-    },
-    {
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "summary": "",
-      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-11-05T17:05:16+00:00"
-    },
-    {
       "title": "Power Query Corner: Finding and connecting to data in the new experience (Preview)",
       "summary": "About this series This is the first in a six-part Power Query Corner series exploring the new Power Query experience. Each post takes a closer look at a different part of the experience, including what’s changing, why it matters, ",
       "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-Query-Corner-Finding-and-connecting-to-data-in-the-new/ba-p/5382053",
       "source": "Microsoft Power BI",
       "category": "Analytics",
+      "published": "2026-11-05T17:00:00+00:00"
+    },
+    {
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "summary": "Gemini Omni 1.2 Flash brings native 15-second video generation and editing, stronger consistency, and 30% lower pricing.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+      "source": "Google AI",
+      "category": "AI",
       "published": "2026-11-05T17:00:00+00:00"
     },
     {
@@ -2507,14 +2459,6 @@
       "published": "2026-11-04T17:50:10+00:00"
     },
     {
-      "title": "Agentic cheminformatics with Google Antigravity",
-      "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
-      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-11-03T17:01:49+00:00"
-    },
-    {
       "title": "Palette: teaching a small model to build decks in your design language",
       "summary": "",
       "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
@@ -2539,14 +2483,6 @@
       "published": "2026-11-03T00:00:00+00:00"
     },
     {
-      "title": "The latest AI news we announced in October 2026",
-      "summary": "Here are Google’s latest AI updates from October 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "2026-11-02T17:45:00+00:00"
-    },
-    {
       "title": "AWS Weekly Roundup: GPT-6.1 Terra on Bedrock, Step Functions as agent tools, and more (November 2, 2026)",
       "summary": "The agentic launches that stayed with me last week had nothing to do with how capable a model is. They were about reach. AWS Step Functions, which already orchestrates over 220 AWS services, can now be handed to an agent as a tool",
       "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026/",
@@ -2555,68 +2491,12 @@
       "published": "2026-11-02T16:45:48+00:00"
     },
     {
-      "title": "Speeding up planning decisions with AI",
-      "summary": "Google DeepMind and UK government work together to reduce planning assessment times",
-      "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-10-30T14:18:30+00:00"
-    },
-    {
-      "title": "Granite Switch 4.1.1 — Update models like you update software",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
-      "source": "Hugging Face",
-      "category": "AI",
-      "published": "2026-10-29T13:37:07+00:00"
-    },
-    {
-      "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
-      "summary": "",
-      "url": "https://huggingface.co/blog/announcing-project-protostar",
-      "source": "Hugging Face",
-      "category": "AI",
-      "published": "2026-10-29T00:00:00+00:00"
-    },
-    {
-      "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
-      "summary": "",
-      "url": "https://huggingface.co/blog/mistral-large4",
-      "source": "Hugging Face",
-      "category": "AI",
-      "published": "2026-10-29T00:00:00+00:00"
-    },
-    {
-      "title": "Gemini 4 Carbon: Our next frontier model",
-      "summary": "",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-10-28T17:00:58+00:00"
-    },
-    {
-      "title": "Genie 4: A new generation of world simulation",
-      "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
-      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-10-27T16:01:38+00:00"
-    },
-    {
       "title": "Microsoft & Snowflake’s Commitment to Apache Ossie",
       "summary": "If you haven't already, check out FabCon and SQLCon 2026 in Barcelona: Building the data foundation for Microsoft Copilot and Agents for a complete look at all of our FabCon Europe announcements across Fabric and Microsoft Databas",
       "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Microsoft-Snowflake-s-Commitment-to-Apache-Ossie/ba-p/5369534",
       "source": "Microsoft Power BI",
       "category": "Analytics",
       "published": "2026-10-26T18:44:50+00:00"
-    },
-    {
-      "title": "Our newest AI Quest: Mapping the human brain",
-      "summary": "Learn AI literacy via Google’s latest AI Quests lesson on neuroscience, “Polar Peaks.”",
-      "url": "https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "2026-10-26T16:00:00+00:00"
     },
     {
       "title": "AWS Weekly Roundup: Amazon Polly Generative engine, TorchNeuron for Trainium, and more (October 26, 2026)",
@@ -2633,22 +2513,6 @@
       "source": "AWS News",
       "category": "Cloud",
       "published": "2026-10-22T20:33:10+00:00"
-    },
-    {
-      "title": "Beyond tree cover: mapping the world’s forest types",
-      "summary": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
-      "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-10-22T14:30:24+00:00"
-    },
-    {
-      "title": "Southeast Asia’s digital economy to hit $368 billion",
-      "summary": "Widespread AI adoption is propelling Southeast Asia's digital economy to a projected $368 billion in 2026 and $1 trillion by 2035.",
-      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "2026-10-21T04:00:00+00:00"
     },
     {
       "title": "Introducing Amazon ECS Gateway: A fully-managed ingress solution for ECS services",
@@ -2691,52 +2555,12 @@
       "published": "2026-10-15T17:00:00+00:00"
     },
     {
-      "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
-      "summary": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
-      "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-10-15T16:08:03+00:00"
-    },
-    {
       "title": "Amazon S3 is now available on the Vercel Marketplace and v0 by Vercel",
       "summary": "Amazon Simple Storage Service (Amazon S3), including Amazon S3 Tables and Amazon S3 Vectors, is natively available on the Vercel Marketplace and v0 by Vercel.",
       "url": "https://aws.amazon.com/blogs/aws/amazon-s3-vercel-marketplace-v0/",
       "source": "AWS News",
       "category": "Cloud",
       "published": "2026-10-14T19:30:48+00:00"
-    },
-    {
-      "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
-      "summary": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
-      "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-10-14T02:00:14+00:00"
-    },
-    {
-      "title": "Developing Gemini 4 Argon responsibly and safely",
-      "summary": "",
-      "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-10-13T19:43:07+00:00"
-    },
-    {
-      "title": "Gemini 4 Argon for Robotics",
-      "summary": "",
-      "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-10-13T16:01:58+00:00"
-    },
-    {
-      "title": "Gemini 4 Argon: Built to solve your hardest problems",
-      "summary": "",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-10-13T16:01:52+00:00"
     },
     {
       "title": "AWS Weekly Roundup: Prime Day 2026 by the numbers, Claude Haiku 5.5, Amazon Nova 2.5 Sonic, and more (October 13, 2026)",
@@ -2755,36 +2579,12 @@
       "published": "2026-10-12T22:34:47+00:00"
     },
     {
-      "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
-      "summary": "",
-      "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-10-06T19:57:04+00:00"
-    },
-    {
       "title": "All the numbers: Amazon Prime Day 2026 powered by AWS",
       "summary": "Amazon Prime Day 2026 was exclusively for Prime members and ran June 23–26, 2026 with millions of deals across more than 35 categories. As part of our annual tradition of sharing how AWS powered Prime Day (2016, 2017, 2019, 2020, ",
       "url": "https://aws.amazon.com/blogs/aws/all-the-numbers-amazon-prime-day-2026-powered-by-aws/",
       "source": "AWS News",
       "category": "Cloud",
       "published": "2026-10-06T16:09:36+00:00"
-    },
-    {
-      "title": "Gemini 4 Argon: our next era of frontier intelligence",
-      "summary": "",
-      "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-09-30T20:01:45+00:00"
-    },
-    {
-      "title": "Introducing SynthID Bio",
-      "summary": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
-      "url": "https://deepmind.google/blog/introducing-synthid-bio/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-09-30T15:03:07+00:00"
     },
     {
       "title": "Power BI’s next chapter: The evolution of business intelligence",
@@ -2795,44 +2595,12 @@
       "published": "2026-09-29T06:30:00+00:00"
     },
     {
-      "title": "Introducing Gemini 3.8 Live with Live Avatar",
-      "summary": "",
-      "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-09-24T16:20:39+00:00"
-    },
-    {
-      "title": "Advancing Private AI Compute with secure, server-side memory",
-      "summary": "Introducing private, server-side memory to Private AI Compute for personal AI.",
-      "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-09-23T16:00:57+00:00"
-    },
-    {
-      "title": "Gemini 3.8 text-to-speech says hello",
-      "summary": "",
-      "url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-09-23T15:25:14+00:00"
-    },
-    {
       "title": "Manage semantic model settings in context with the default settings pane (Preview)",
       "summary": "The semantic model settings pane is becoming the default way to configure semantic models in the Power BI service. The pane opens alongside your workspace, so you can review and change settings without leaving the current page. It",
       "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Manage-semantic-model-settings-in-context-with-the-default/ba-p/5366792",
       "source": "Microsoft Power BI",
       "category": "Analytics",
       "published": "2026-09-17T16:00:00+00:00"
-    },
-    {
-      "title": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
-      "summary": "",
-      "url": "https://deepmind.google/blog/introducing-gemini-3-8-live-and-3-8-live-extended-thinking/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-09-15T17:05:57+00:00"
     },
     {
       "title": "Power BI Q&A retirement reminder: February 2027 timeline update",
@@ -2843,44 +2611,12 @@
       "published": "2026-09-10T16:00:00+00:00"
     },
     {
-      "title": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
-      "summary": "AlphaGenome Atlas maps the molecular effects of 9 billion single-letter DNA variants across the human genome.",
-      "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-09-08T14:00:15+00:00"
-    },
-    {
-      "title": "Introducing WeatherNext 3, our most advanced and accurate global weather AI model",
-      "summary": "",
-      "url": "https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-09-03T15:02:08+00:00"
-    },
-    {
       "title": "Modern Power BI architecture choices for reporting on Azure Databricks: A performance benchmark for Power BI storage modes",
       "summary": "Many enterprise Power BI semantic models use Azure Databricks as a data source. When building these models, developers and architects face an early and consequential decision: which storage mode to use. Cost, security, and ease of",
       "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Modern-Power-BI-architecture-choices-for-reporting-on-Azure/ba-p/5364286",
       "source": "Microsoft Power BI",
       "category": "Analytics",
       "published": "2026-09-03T11:30:43+00:00"
-    },
-    {
-      "title": "Proactive cyber defense for governments and enterprises",
-      "summary": "",
-      "url": "https://deepmind.google/blog/proactive-cyber-defense-for-governments-and-enterprises/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-09-02T16:24:24+00:00"
-    },
-    {
-      "title": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber",
-      "summary": "",
-      "url": "https://deepmind.google/blog/introducing-gemini-3-8-flash-and-38-flash-cyber/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-09-02T16:18:31+00:00"
     },
     {
       "title": "Power BI sample reports, refreshed with modern visual defaults",

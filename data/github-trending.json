@@ -1,29 +1,21 @@
 {
-  "updated_at": "2026-12-02T21:39:24.333003+00:00",
+  "updated_at": "2026-12-04T01:09:51.465971+00:00",
   "method": "GitHub search: repositories created in last 21 days, sorted by total stars",
   "repositories": [
     {
       "name": "erkamyaman/rust-anything",
-      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
       "url": "https://github.com/erkamyaman/rust-anything",
       "language": "Rust",
-      "stars": 13072,
+      "stars": 13485,
       "created_at": "2026-11-16T12:10:36Z"
-    },
-    {
-      "name": "xcl-dev/xcl",
-      "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
-      "url": "https://github.com/xcl-dev/xcl",
-      "language": "Rust",
-      "stars": 9047,
-      "created_at": "2026-11-20T20:03:21Z"
     },
     {
       "name": "4lwayz/portwatch-vi",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "url": "https://github.com/4lwayz/portwatch-vi",
       "language": "JavaScript",
-      "stars": 8167,
+      "stars": 8362,
       "created_at": "2026-11-21T23:16:41Z"
     },
     {
@@ -31,63 +23,47 @@
       "description": "ung220z-tool \u662f\u4e00\u4e2a\u9488\u5bf9 UNG220Z\uff0c\u53e6\u542b\u4e2d\u5174/\u70fd\u706b/\u534e\u4e3a/\u4e5d\u8054\u591a\u5382\u5546\u9002\u914d\u3001\u56fa\u4ef6\u6307\u7eb9\u8bc6\u522b\u4e0e\u5206\u5bb6\u65cf\u6392\u969c\u5efa\u8bae\u7684\u4e00\u952e\u51ed\u636e\u63d0\u53d6\u5de5\u5177\uff0c\u4ec5\u9650\u5728\u4f60\u81ea\u5df1\u7684\u8bbe\u5907\u4e0a\u7528\u4e8e\u627e\u56de\u5fd8\u8bb0\u7684\u7ba1\u7406\u5bc6\u7801\u3001\u8fc1\u79fb\u5bbd\u5e26\u914d\u7f6e\u6216\u5b89\u5168\u81ea\u67e5\u3002",
       "url": "https://github.com/Hut-hzf/ung220z-tool",
       "language": "Python",
-      "stars": 6623,
+      "stars": 7137,
       "created_at": "2026-11-15T11:16:46Z"
-    },
-    {
-      "name": "pithings/unkernel",
-      "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
-      "url": "https://github.com/pithings/unkernel",
-      "language": "TypeScript",
-      "stars": 5800,
-      "created_at": "2026-11-12T22:06:00Z"
-    },
-    {
-      "name": "deepseek-ai/chat-demo",
-      "description": "Chat Demo",
-      "url": "https://github.com/deepseek-ai/chat-demo",
-      "language": "TypeScript",
-      "stars": 5610,
-      "created_at": "2026-11-12T08:08:19Z"
     },
     {
       "name": "QuixiAI/nvdriver",
       "description": "",
       "url": "https://github.com/QuixiAI/nvdriver",
       "language": "Rust",
-      "stars": 5545,
+      "stars": 6330,
       "created_at": "2026-11-27T20:42:34Z"
+    },
+    {
+      "name": "krisgfx9/Wireless-Device-Battery-Monitor",
+      "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious",
+      "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+      "language": "C++",
+      "stars": 6169,
+      "created_at": "2026-11-16T19:28:29Z"
     },
     {
       "name": "EL4CTEO/fast-anything",
       "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
       "url": "https://github.com/EL4CTEO/fast-anything",
       "language": "Rust",
-      "stars": 5534,
+      "stars": 5843,
       "created_at": "2026-11-21T14:40:27Z"
     },
     {
-      "name": "ProjectLeonida/mandy",
-      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-      "url": "https://github.com/ProjectLeonida/mandy",
-      "language": "Python",
-      "stars": 5140,
-      "created_at": "2026-11-23T23:54:39Z"
-    },
-    {
-      "name": "Eynnzerr/TelemetryCleaner",
-      "description": "\u57fa\u4e8e Shizuku \u514d Root \u6e05\u9664\u56fd\u4ea7\u5b89\u5353 SystemHelper\u3001RegService \u7b49\u7cfb\u7edf\u9884\u88c5\u9690\u79c1\u6570\u636e\u6536\u96c6\u6a21\u5757",
-      "url": "https://github.com/Eynnzerr/TelemetryCleaner",
-      "language": "Kotlin",
-      "stars": 5095,
-      "created_at": "2026-11-11T06:25:10Z"
+      "name": "alesha-pro/llm.asm",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "language": "Assembly",
+      "stars": 5552,
+      "created_at": "2026-11-25T07:28:51Z"
     },
     {
       "name": "AFK-surf/xnulinux",
       "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
       "url": "https://github.com/AFK-surf/xnulinux",
       "language": "C",
-      "stars": 5092,
+      "stars": 5489,
       "created_at": "2026-11-20T10:18:31Z"
     },
     {
@@ -95,8 +71,32 @@
       "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram &",
       "url": "https://github.com/nexu-io/opengame",
       "language": "TypeScript",
-      "stars": 4904,
+      "stars": 5213,
       "created_at": "2026-11-25T10:35:45Z"
+    },
+    {
+      "name": "wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
+      "url": "https://github.com/wrong-nebula/forma",
+      "language": "Rust",
+      "stars": 5142,
+      "created_at": "2026-12-02T18:09:07Z"
+    },
+    {
+      "name": "Reukix/Reloc",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "url": "https://github.com/Reukix/Reloc",
+      "language": "Swift",
+      "stars": 4737,
+      "created_at": "2026-11-25T17:29:48Z"
+    },
+    {
+      "name": "gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "language": "Python",
+      "stars": 4376,
+      "created_at": "2026-11-26T17:53:07Z"
     }
   ]
 }
