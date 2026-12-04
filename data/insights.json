@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T13:54:12.268219+00:00",
+  "updated_at": "2026-12-04T23:18:06.844562+00:00",
   "trending": [
     {
       "title": "Beyond the semantic model: composable metrics for AI agents",
@@ -26,81 +26,97 @@
       "published": "2026-12-03T17:00:00+00:00"
     },
     {
-      "title": "One attempt isn't enough: Letting coding agents try again changes the leaderboard",
-      "summary": "Coding agents have become a massive productivity multiplier for software engineering. At Databricks...",
-      "url": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+      "title": "Fair and adaptive admission control for multi-tenant systems",
+      "summary": "IntroductionAt Databricks, operating a large-scale, shared platform where hundreds...",
+      "url": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
       "source": "Databricks",
       "category": "Analytics",
-      "published": "2026-12-03T14:00:00+00:00"
+      "published": "2026-12-04T21:20:00+00:00"
     },
     {
-      "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
-      "summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relie",
-      "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+      "title": "How partners use Lakebase Postgres branching on Azure Databricks",
+      "summary": "Lakebase branching gives partners a safe way to build and debug AI agents on real customer data...",
+      "url": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-04T18:00:00+00:00"
+    },
+    {
+      "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+      "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Fundi",
+      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-03T19:53:21+00:00"
-    },
-    {
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "summary": "Comments",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T13:35:38+00:00"
+      "published": "2026-12-04T17:01:32+00:00"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-04T13:00:00+00:00"
+      "published": "2026-12-04T21:02:42+00:00"
     },
     {
-      "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
-      "summary": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations.",
-      "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+      "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+      "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their we",
+      "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-04T11:38:39+00:00"
+      "published": "2026-12-04T19:11:44+00:00"
     },
     {
-      "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
-      "summary": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-20",
-      "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+      "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+      "summary": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents c",
+      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-04T11:27:36+00:00"
+      "published": "2026-12-04T17:12:56+00:00"
     },
     {
-      "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
-      "summary": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The articl",
-      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+      "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+      "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Fundi",
+      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-04T11:23:35+00:00"
+      "published": "2026-12-04T17:01:32+00:00"
     },
     {
-      "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-      "summary": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smarte",
-      "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
-      "source": "The Decoder",
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
       "category": "AI",
-      "published": "2026-12-04T10:17:36+00:00"
+      "published": "2026-12-04T16:00:00+00:00"
     },
     {
-      "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
-      "summary": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments. In an open letter to his former colleagues",
-      "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
-      "source": "The Decoder",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "summary": "",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
       "category": "AI",
-      "published": "2026-12-03T20:52:29+00:00"
+      "published": "2026-12-04T15:30:06+00:00"
     }
   ],
   "technology_releases": [
+    {
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "summary": "Comments",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-04T22:28:51+00:00"
+    },
+    {
+      "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+      "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Fundi",
+      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-04T17:01:32+00:00"
+    },
     {
       "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
       "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed ",
@@ -126,27 +142,11 @@
       "published": "2026-12-03T18:00:00+00:00"
     },
     {
-      "title": "Rex is now available to everyone",
-      "summary": "Comments",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-03T17:20:53+00:00"
-    },
-    {
       "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
       "summary": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a",
       "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
       "source": "Microsoft Fabric",
       "category": "Analytics",
-      "published": "2026-12-03T17:00:00+00:00"
-    },
-    {
-      "title": "The latest AI news we announced in November 2026",
-      "summary": "Here are Google’s latest AI updates from November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google AI",
-      "category": "AI",
       "published": "2026-12-03T17:00:00+00:00"
     }
   ]
