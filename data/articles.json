@@ -1,9 +1,297 @@
 {
-  "updated_at": "2026-12-05T07:55:42.335781+00:00",
+  "updated_at": "2026-12-05T17:15:45.043521+00:00",
   "ranking_method": "freshness + topic matching + source signal; not verified popularity",
   "articles": [
     {
-      "title": "NSA, NIST, and post-quantum cryptography",
+      "title": "Jensen Huang does not recall",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-05T16:45:11+00:00"
+    },
+    {
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article C",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-05T16:07:52+00:00"
+    },
+    {
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, ",
+      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-05T16:00:00+00:00"
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "summary": "Comments",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T15:38:36+00:00"
+    },
+    {
+      "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+      "summary": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses were exposed, but payment data was not compromised, t",
+      "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-05T15:36:48+00:00"
+    },
+    {
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "summary": "Comments",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T15:34:07+00:00"
+    },
+    {
+      "title": "Pond – A Linux Operating System",
+      "summary": "Comments",
+      "url": "https://www.butterfly.so/pond",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T15:08:20+00:00"
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other me",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-05T15:00:00+00:00"
+    },
+    {
+      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+      "summary": "Comments",
+      "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T14:34:08+00:00"
+    },
+    {
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "summary": "Comments",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T14:23:49+00:00"
+    },
+    {
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "summary": "Comments",
+      "url": "https://rlvrbook.com/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T14:18:04+00:00"
+    },
+    {
+      "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+      "summary": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices. Universal Music executiv",
+      "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-05T14:01:59+00:00"
+    },
+    {
+      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+      "summary": "Comments",
+      "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T14:00:02+00:00"
+    },
+    {
+      "title": "The Ups and Downs of Robot Sounds",
+      "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other soun",
+      "url": "https://spectrum.ieee.org/robot-sounds",
+      "source": "IEEE Spectrum",
+      "category": "Emerging",
+      "published": "2026-12-05T14:00:01+00:00"
+    },
+    {
+      "title": "Binary Lifting",
+      "summary": "Comments",
+      "url": "https://emi-h.com/articles/binary-lifting.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T13:50:59+00:00"
+    },
+    {
+      "title": "Website where an animated cat generates your password",
+      "summary": "Comments",
+      "url": "https://www.catpassword.com",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T13:49:49+00:00"
+    },
+    {
+      "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+      "summary": "Comments",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T13:36:57+00:00"
+    },
+    {
+      "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+      "summary": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that the metric alone can’t capture overall progress. Th",
+      "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-05T13:32:45+00:00"
+    },
+    {
+      "title": "Why not rewrite ESLint in Rust?",
+      "summary": "Comments",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T13:19:55+00:00"
+    },
+    {
+      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+      "summary": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips. The article Minimax M4 ties Kimi K3.1 Pro as the top open",
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-05T13:10:04+00:00"
+    },
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "summary": "Comments",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T13:06:08+00:00"
+    },
+    {
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "source": "Wired Security",
+      "category": "Security",
+      "published": "2026-12-05T13:00:00+00:00"
+    },
+    {
+      "title": "A great new app for saving almost anything",
+      "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This wee",
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-05T13:00:00+00:00"
+    },
+    {
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "summary": "Comments",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T12:51:07+00:00"
+    },
+    {
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "summary": "Comments",
+      "url": "https://github.com/microtun/microtun-boot",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T12:50:49+00:00"
+    },
+    {
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "summary": "Comments",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T12:37:21+00:00"
+    },
+    {
+      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+      "summary": "Comments",
+      "url": "https://github.com/jiaminres/drop-the-ffn",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T12:25:26+00:00"
+    },
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-05T11:17:01+00:00"
+    },
+    {
+      "title": "The State of Cybersecurity in the Age of AI",
+      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the a",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-05T11:16:48+00:00"
+    },
+    {
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in Augu",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-05T11:04:59+00:00"
+    },
+    {
+      "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+      "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. ",
+      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-05T10:50:03+00:00"
+    },
+    {
+      "title": "Your Attention Costs $100k",
+      "summary": "Comments",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T10:41:53+00:00"
+    },
+    {
+      "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+      "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its f",
+      "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-05T10:29:04+00:00"
+    },
+    {
+      "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+      "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a co",
+      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-05T10:12:38+00:00"
+    },
+    {
+      "title": "California to require businesses to provide customers with human support",
+      "summary": "Comments",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T08:00:58+00:00"
+    },
+    {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "summary": "Comments",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T06:44:19+00:00"
+    },
+    {
+      "title": "NSA, NIST, and post-quantum cryptography (2022)",
       "summary": "Comments",
       "url": "https://blog.cr.yp.to/20220805-nsa.html",
       "source": "Hacker News",
@@ -27,12 +315,12 @@
       "published": "2026-12-05T05:51:09+00:00"
     },
     {
-      "title": "Pipedream Cybersecurity Incident",
+      "title": "FreeHand",
       "summary": "Comments",
-      "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+      "url": "https://microsoft.github.io/FreeHand/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-05T05:43:42+00:00"
+      "published": "2026-12-05T05:29:40+00:00"
     },
     {
       "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
@@ -51,28 +339,12 @@
       "published": "2026-12-05T04:34:53+00:00"
     },
     {
-      "title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
-      "summary": "Comments",
-      "url": "https://www.triplebit.org/blog/pqc-2026-caddy/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-05T02:33:21+00:00"
-    },
-    {
       "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
       "summary": "Comments",
       "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-05T01:56:13+00:00"
-    },
-    {
-      "title": "Tinybrowser: A browser running directly in the browser",
-      "summary": "Comments",
-      "url": "https://tinybrowser.ericc.ch/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-05T01:48:41+00:00"
     },
     {
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -131,36 +403,12 @@
       "published": "2026-12-04T22:57:14+00:00"
     },
     {
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "summary": "Comments",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T22:28:51+00:00"
-    },
-    {
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
       "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
       "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-04T22:07:35+00:00"
-    },
-    {
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "summary": "Comments",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T22:01:24+00:00"
-    },
-    {
-      "title": "I just heard from a reliable source that ECC P-256 was broken",
-      "summary": "Comments",
-      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T21:25:29+00:00"
     },
     {
       "title": "Fair and adaptive admission control for multi-tenant systems",
@@ -179,28 +427,12 @@
       "published": "2026-12-04T21:02:42+00:00"
     },
     {
-      "title": "Measuring model capabilities for pacing the frontier",
-      "summary": "Comments",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T19:32:35+00:00"
-    },
-    {
       "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
       "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their we",
       "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-04T19:11:44+00:00"
-    },
-    {
-      "title": "Rust (game) is being rewritten in C#",
-      "summary": "Comments",
-      "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T18:57:46+00:00"
     },
     {
       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
@@ -219,44 +451,12 @@
       "published": "2026-12-04T18:45:03+00:00"
     },
     {
-      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
-      "summary": "Comments",
-      "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T18:28:08+00:00"
-    },
-    {
-      "title": "Our next chapter: Thunderbird Technologies Corporation",
-      "summary": "Comments",
-      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T18:12:51+00:00"
-    },
-    {
       "title": "How to read Unity Catalog Iceberg tables on GCP",
       "summary": "Unity Catalog managed Iceberg tables are standard Apache Iceberg metadata and Parquet...",
       "url": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
       "source": "Databricks",
       "category": "Analytics",
       "published": "2026-12-04T18:10:00+00:00"
-    },
-    {
-      "title": "Claude still falls for old jailbreak exploits",
-      "summary": "Comments",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T18:03:19+00:00"
-    },
-    {
-      "title": "Open Source Volumetric Capture",
-      "summary": "Comments",
-      "url": "https://ritmps.github.io/chumps/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T18:01:59+00:00"
     },
     {
       "title": "How partners use Lakebase Postgres branching on Azure Databricks",
@@ -275,60 +475,12 @@
       "published": "2026-12-04T17:56:52+00:00"
     },
     {
-      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-      "summary": "Comments",
-      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T17:56:12+00:00"
-    },
-    {
-      "title": "Into which trinitarian heresy hath ye fallen?",
-      "summary": "Comments",
-      "url": "https://blesswrong.com",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T17:48:54+00:00"
-    },
-    {
-      "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-      "summary": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents c",
-      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-04T17:12:56+00:00"
-    },
-    {
-      "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
-      "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Fundi",
-      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-04T17:01:32+00:00"
-    },
-    {
-      "title": "The spectrum between coding and vibe coding",
-      "summary": "Comments",
-      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T16:33:53+00:00"
-    },
-    {
       "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
       "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called Hiv",
       "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-04T16:16:11+00:00"
-    },
-    {
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "summary": "Comments",
-      "url": "https://github.com/weavon/weavon",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T16:03:19+00:00"
     },
     {
       "title": "Sonos adds iPhone home screen widgets to its iOS app",
@@ -339,14 +491,6 @@
       "published": "2026-12-04T16:00:12+00:00"
     },
     {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "summary": "Comments",
-      "url": "https://an.dywa.ng/ecc.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T16:00:11+00:00"
-    },
-    {
       "title": "Expanding AI access for California’s public servants",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
@@ -355,28 +499,12 @@
       "published": "2026-12-04T16:00:00+00:00"
     },
     {
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "summary": "Comments",
-      "url": "https://cleanyour.tv",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T15:44:29+00:00"
-    },
-    {
       "title": "Ash: a leading Physical AI model built for the edge",
       "summary": "",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "source": "Hugging Face",
       "category": "AI",
       "published": "2026-12-04T15:30:06+00:00"
-    },
-    {
-      "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
-      "summary": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem. The article Bill Gates warns an unprecedented wave of ",
-      "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-04T15:18:53+00:00"
     },
     {
       "title": "Jensen Huang’s testimony does not compute",
@@ -403,14 +531,6 @@
       "published": "2026-12-04T14:00:00+00:00"
     },
     {
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"auto",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-04T13:57:34+00:00"
-    },
-    {
       "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
       "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on ",
       "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
@@ -427,36 +547,12 @@
       "published": "2026-12-04T13:00:00+00:00"
     },
     {
-      "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
-      "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed ",
-      "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-04T12:21:26+00:00"
-    },
-    {
       "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
       "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit h",
       "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-04T12:02:04+00:00"
-    },
-    {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-04T12:00:00+00:00"
-    },
-    {
-      "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
-      "summary": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations.",
-      "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-04T11:38:39+00:00"
     },
     {
       "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
@@ -467,44 +563,12 @@
       "published": "2026-12-04T11:36:14+00:00"
     },
     {
-      "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
-      "summary": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-20",
-      "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-04T11:27:36+00:00"
-    },
-    {
-      "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
-      "summary": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The articl",
-      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-04T11:23:35+00:00"
-    },
-    {
-      "title": "Googlebooks now let you remap Caps Lock",
-      "summary": "Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December 2026 Googlebook update adds the ability to remap the Quick In",
-      "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-04T11:02:49+00:00"
-    },
-    {
       "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
       "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions.",
       "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-04T11:01:47+00:00"
-    },
-    {
-      "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-      "summary": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smarte",
-      "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-04T10:17:36+00:00"
     },
     {
       "title": "Here’s how AI is hijacking the drug industry from the inside",
@@ -521,22 +585,6 @@
       "source": "MIT Technology Review",
       "category": "Emerging",
       "published": "2026-12-04T10:00:00+00:00"
-    },
-    {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-04T09:56:39+00:00"
-    },
-    {
-      "title": "An OS with no threads: The Actor Model",
-      "summary": "Comments",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T09:34:13+00:00"
     },
     {
       "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
@@ -771,14 +819,6 @@
       "published": "2026-12-03T16:27:49+00:00"
     },
     {
-      "title": "The Demise of Deno",
-      "summary": "Comments",
-      "url": "https://kitsonkelly.com/posts/demise-of-deno",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-03T16:25:15+00:00"
-    },
-    {
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "summary": "",
       "url": "https://huggingface.co/blog/allenai/molmo3",
@@ -809,14 +849,6 @@
       "source": "Databricks",
       "category": "Analytics",
       "published": "2026-12-03T14:54:50+00:00"
-    },
-    {
-      "title": "The IceCube Neutrino Observatory",
-      "summary": "Comments",
-      "url": "https://icecube.wisc.edu/science/icecube/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-03T14:35:33+00:00"
     },
     {
       "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
@@ -987,14 +1019,6 @@
       "published": "2026-12-03T02:10:36+00:00"
     },
     {
-      "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
-      "summary": "Comments",
-      "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-03T00:58:03+00:00"
-    },
-    {
       "title": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
       "summary": "Federal agents targeted residents by race, tear-gassed children, built face-recognition dossiers on protesters, and violated nearly 100 court orders in a month, Minnesota’s Truth Council found.",
       "url": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/",
@@ -1027,20 +1051,20 @@
       "published": "2026-12-02T20:00:00+00:00"
     },
     {
+      "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+      "summary": "Comments",
+      "url": "https://scene.p10node.org/en",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-02T19:43:26+00:00"
+    },
+    {
       "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
       "summary": "The startup is doubling down on its drone business while shedding nearly 30 percent of its workforce, following a round of voluntary buyouts earlier this year.",
       "url": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
       "source": "Wired Security",
       "category": "Security",
       "published": "2026-12-02T19:33:33+00:00"
-    },
-    {
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-02T19:29:16+00:00"
     },
     {
       "title": "How do you build securely when AI is writing more of the code?",
@@ -1075,6 +1099,14 @@
       "published": "2026-12-02T16:31:02+00:00"
     },
     {
+      "title": "SSA from Bytecode: Imperative Pearl",
+      "summary": "Comments",
+      "url": "https://bernsteinbear.com/blog/ssa-bytecode/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-02T15:40:08+00:00"
+    },
+    {
       "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
       "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yest",
       "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
@@ -1089,14 +1121,6 @@
       "source": "Hugging Face",
       "category": "AI",
       "published": "2026-12-02T15:06:47+00:00"
-    },
-    {
-      "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
-      "summary": "Comments",
-      "url": "https://nand2mario.github.io/posts/2026/z86/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T15:01:22+00:00"
     },
     {
       "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
@@ -1169,6 +1193,14 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-02T01:05:00+00:00"
+    },
+    {
+      "title": "Making cement in seconds just needs a big microwave",
+      "summary": "Comments",
+      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-02T00:13:24+00:00"
     },
     {
       "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
@@ -1313,22 +1345,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-01T12:36:27+00:00"
-    },
-    {
-      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-      "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing ac",
-      "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-01T11:33:30+00:00"
-    },
-    {
-      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-      "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published ",
-      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-01T10:23:27+00:00"
     },
     {
       "title": "AWS builds new paths from idea to app for developers",
@@ -2267,14 +2283,6 @@
       "published": "2026-11-15T22:27:38+00:00"
     },
     {
-      "title": "Beware the New AI-Fueled Ransomware Boom",
-      "summary": "Fully automated ransomware hasn’t arrived—yet. But seemingly unsophisticated attackers are using AI tools to wreak havoc.",
-      "url": "https://www.wired.com/story/beware-the-new-ai-fueled-ransomware-boom/",
-      "source": "Wired Security",
-      "category": "Security",
-      "published": "2026-11-14T13:00:00+00:00"
-    },
-    {
       "title": "How Microcredentials Can Help Engineers Build Trustworthy AI",
       "summary": "Engineering teams are moving at breakneck speed to integrate artificial intelligence, but they are running into a formidable new barrier: compliance issues. Translating high-level AI ethics , governance , and auditing into daily o",
       "url": "https://spectrum.ieee.org/microcredentials-trustworthy-ai",
@@ -2505,14 +2513,6 @@
       "source": "AWS News",
       "category": "Cloud",
       "published": "2026-11-09T17:55:26+00:00"
-    },
-    {
-      "title": "AI Agents Are Testing the Limits of Zero-Trust Security",
-      "summary": "This article is brought to you by Queen’s University Belfast . Several teams around the globe are leveraging AI by creating a task force of agents managed by an orchestrator and creating applications to support risk assessment, cl",
-      "url": "https://spectrum.ieee.org/zero-trust-agentic-ai-architecture",
-      "source": "IEEE Spectrum",
-      "category": "Emerging",
-      "published": "2026-11-09T16:25:06+00:00"
     },
     {
       "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",

@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-05T07:55:42.335781+00:00",
+  "updated_at": "2026-12-05T17:15:45.043521+00:00",
   "trending": [
+    {
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article C",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-05T16:07:52+00:00"
+    },
+    {
+      "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+      "summary": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that the metric alone can’t capture overall progress. Th",
+      "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-05T13:32:45+00:00"
+    },
+    {
+      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+      "summary": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips. The article Minimax M4 ties Kimi K3.1 Pro as the top open",
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-05T13:10:04+00:00"
+    },
+    {
+      "title": "The State of Cybersecurity in the Age of AI",
+      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the a",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-05T11:16:48+00:00"
+    },
+    {
+      "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+      "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its f",
+      "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-05T10:29:04+00:00"
+    },
     {
       "title": "Beyond the semantic model: composable metrics for AI agents",
       "summary": "Traditional semantic models bring together the tables, relationships, and metrics...",
@@ -8,123 +48,59 @@
       "source": "Databricks",
       "category": "Analytics",
       "published": "2026-12-03T21:17:56+00:00"
-    },
-    {
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The co",
-      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-04T11:36:14+00:00"
-    },
-    {
-      "title": "How OpenAlex went from week-long batches to daily releases on Databricks",
-      "summary": "OpenAlex is a non-profit that develops a free and open catalog of the world's research...",
-      "url": "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-03T17:00:00+00:00"
-    },
-    {
-      "title": "Fair and adaptive admission control for multi-tenant systems",
-      "summary": "IntroductionAt Databricks, operating a large-scale, shared platform where hundreds...",
-      "url": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-04T21:20:00+00:00"
-    },
-    {
-      "title": "How partners use Lakebase Postgres branching on Azure Databricks",
-      "summary": "Lakebase branching gives partners a safe way to build and debug AI agents on real customer data...",
-      "url": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-04T18:00:00+00:00"
-    },
-    {
-      "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
-      "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Fundi",
-      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-04T17:01:32+00:00"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-05T00:14:47+00:00"
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-04T21:02:42+00:00"
-    },
-    {
-      "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
-      "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their we",
-      "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article C",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-04T19:11:44+00:00"
+      "published": "2026-12-05T16:07:52+00:00"
     },
     {
-      "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-      "summary": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents c",
-      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+      "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+      "summary": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses were exposed, but payment data was not compromised, t",
+      "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-04T17:12:56+00:00"
+      "published": "2026-12-05T15:36:48+00:00"
     },
     {
-      "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
-      "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Fundi",
-      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+      "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+      "summary": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices. Universal Music executiv",
+      "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-04T17:01:32+00:00"
+      "published": "2026-12-05T14:01:59+00:00"
     },
     {
-      "title": "Expanding AI access for California’s public servants",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI",
+      "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+      "summary": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that the metric alone can’t capture overall progress. Th",
+      "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-04T16:00:00+00:00"
+      "published": "2026-12-05T13:32:45+00:00"
+    },
+    {
+      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+      "summary": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips. The article Minimax M4 ties Kimi K3.1 Pro as the top open",
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-05T13:10:04+00:00"
+    },
+    {
+      "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+      "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. ",
+      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-05T10:50:03+00:00"
     }
   ],
   "technology_releases": [
-    {
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "summary": "Comments",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T22:28:51+00:00"
-    },
-    {
-      "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
-      "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Fundi",
-      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-04T17:01:32+00:00"
-    },
-    {
-      "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
-      "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed ",
-      "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-04T12:21:26+00:00"
-    },
     {
       "title": "Upgrade existing SQL analytics endpoints with the new metadata sync upgrade APIs (Preview)",
       "summary": "You can now upgrade existing SQL analytics endpoints to new metadata sync. New metadata sync is generally available, and new SQL analytics endpoints already use it by default. With the upgrade path, the endpoints behind your exist",
@@ -148,6 +124,30 @@
       "source": "Microsoft Fabric",
       "category": "Analytics",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "summary": "Here are Google’s latest AI updates from November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "Google AI",
+      "category": "AI",
+      "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "Efficient column updates: add and update columns 10x faster",
+      "summary": "Data scientists and researchers want to experiment with new data and models as quickly as possible. However...",
+      "url": "https://www.databricks.com/blog/efficient-column-updates-add-and-update-columns-10x-faster",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-03T14:54:50+00:00"
+    },
+    {
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A",
+      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-01T16:50:26+00:00"
     }
   ]
 }
