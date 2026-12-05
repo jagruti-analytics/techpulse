@@ -1,7 +1,119 @@
 {
-  "updated_at": "2026-12-04T23:18:06.844562+00:00",
+  "updated_at": "2026-12-05T07:55:42.335781+00:00",
   "ranking_method": "freshness + topic matching + source signal; not verified popularity",
   "articles": [
+    {
+      "title": "NSA, NIST, and post-quantum cryptography",
+      "summary": "Comments",
+      "url": "https://blog.cr.yp.to/20220805-nsa.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T06:29:36+00:00"
+    },
+    {
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group O",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-05T05:55:22+00:00"
+    },
+    {
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulner",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-05T05:51:09+00:00"
+    },
+    {
+      "title": "Pipedream Cybersecurity Incident",
+      "summary": "Comments",
+      "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T05:43:42+00:00"
+    },
+    {
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "summary": "Comments",
+      "url": "https://bspicesim.com/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T04:52:49+00:00"
+    },
+    {
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "summary": "Comments",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T04:34:53+00:00"
+    },
+    {
+      "title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
+      "summary": "Comments",
+      "url": "https://www.triplebit.org/blog/pqc-2026-caddy/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T02:33:21+00:00"
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "summary": "Comments",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T01:56:13+00:00"
+    },
+    {
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "summary": "Comments",
+      "url": "https://tinybrowser.ericc.ch/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T01:48:41+00:00"
+    },
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-05T01:29:08+00:00"
+    },
+    {
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "summary": "Comments",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T01:02:50+00:00"
+    },
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "summary": "Comments",
+      "url": "https://echo.ls/dots-cwc/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-05T00:32:42+00:00"
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-05T00:14:47+00:00"
+    },
+    {
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything i",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-04T23:32:35+00:00"
+    },
     {
       "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
       "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple C",
@@ -35,12 +147,12 @@
       "published": "2026-12-04T22:07:35+00:00"
     },
     {
-      "title": "Post-Quantum GitHub SSH",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
       "summary": "Comments",
-      "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-04T21:29:43+00:00"
+      "published": "2026-12-04T22:01:24+00:00"
     },
     {
       "title": "I just heard from a reliable source that ECC P-256 was broken",
@@ -67,30 +179,6 @@
       "published": "2026-12-04T21:02:42+00:00"
     },
     {
-      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-      "summary": "Comments",
-      "url": "https://offlaneai.com/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T20:58:12+00:00"
-    },
-    {
-      "title": "Minimax M4 Benchmarks on Artificial Analysis",
-      "summary": "Comments",
-      "url": "https://artificialanalysis.ai/models/minimax-m4",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T20:35:27+00:00"
-    },
-    {
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "summary": "Comments",
-      "url": "https://github.com/needlestack/lest-c64",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T19:33:25+00:00"
-    },
-    {
       "title": "Measuring model capabilities for pacing the frontier",
       "summary": "Comments",
       "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
@@ -99,20 +187,20 @@
       "published": "2026-12-04T19:32:35+00:00"
     },
     {
-      "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
-      "summary": "Comments",
-      "url": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T19:23:31+00:00"
-    },
-    {
       "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
       "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their we",
       "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-04T19:11:44+00:00"
+    },
+    {
+      "title": "Rust (game) is being rewritten in C#",
+      "summary": "Comments",
+      "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-04T18:57:46+00:00"
     },
     {
       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
@@ -203,14 +291,6 @@
       "published": "2026-12-04T17:48:54+00:00"
     },
     {
-      "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
-      "summary": "Comments",
-      "url": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T17:31:39+00:00"
-    },
-    {
       "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
       "summary": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents c",
       "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
@@ -219,28 +299,12 @@
       "published": "2026-12-04T17:12:56+00:00"
     },
     {
-      "title": "Icewind Dale",
-      "summary": "Comments",
-      "url": "https://www.filfre.net/2026/12/icewind-dale/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T17:08:25+00:00"
-    },
-    {
       "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
       "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Fundi",
       "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-04T17:01:32+00:00"
-    },
-    {
-      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-      "summary": "Comments",
-      "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T16:47:29+00:00"
     },
     {
       "title": "The spectrum between coding and vibe coding",
@@ -291,14 +355,6 @@
       "published": "2026-12-04T16:00:00+00:00"
     },
     {
-      "title": "HN Jobs Trends",
-      "summary": "Comments",
-      "url": "https://hnjobs.mathieularose.com/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T15:57:57+00:00"
-    },
-    {
       "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
       "summary": "Comments",
       "url": "https://cleanyour.tv",
@@ -321,14 +377,6 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-04T15:18:53+00:00"
-    },
-    {
-      "title": "Wax: A User-Friendly Syntax for WebAssembly",
-      "summary": "Comments",
-      "url": "https://tarides.com/blog/2026-11-26-wax/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T15:12:21+00:00"
     },
     {
       "title": "Jensen Huang’s testimony does not compute",
@@ -379,14 +427,6 @@
       "published": "2026-12-04T13:00:00+00:00"
     },
     {
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-      "summary": "Comments",
-      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T12:37:52+00:00"
-    },
-    {
       "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
       "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed ",
       "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
@@ -409,14 +449,6 @@
       "source": "The Verge",
       "category": "Emerging",
       "published": "2026-12-04T12:00:00+00:00"
-    },
-    {
-      "title": "Got PQC?",
-      "summary": "Comments",
-      "url": "https://www.gotpqc.com",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T11:50:20+00:00"
     },
     {
       "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
@@ -507,22 +539,6 @@
       "published": "2026-12-04T09:34:13+00:00"
     },
     {
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "summary": "Comments",
-      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T09:15:31+00:00"
-    },
-    {
-      "title": "Avoiding embarrassment is getting expensive",
-      "summary": "Comments",
-      "url": "https://tornikeo.com/avoiding-embarrassment/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T07:29:18+00:00"
-    },
-    {
       "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
       "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The t",
       "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
@@ -545,14 +561,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-04T07:08:57+00:00"
-    },
-    {
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "summary": "Comments",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-04T05:16:56+00:00"
     },
     {
       "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
@@ -579,12 +587,12 @@
       "published": "2026-12-04T00:14:12+00:00"
     },
     {
-      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in",
-      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-04T00:06:25+00:00"
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-04T00:00:00+00:00"
     },
     {
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -763,6 +771,14 @@
       "published": "2026-12-03T16:27:49+00:00"
     },
     {
+      "title": "The Demise of Deno",
+      "summary": "Comments",
+      "url": "https://kitsonkelly.com/posts/demise-of-deno",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T16:25:15+00:00"
+    },
+    {
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "summary": "",
       "url": "https://huggingface.co/blog/allenai/molmo3",
@@ -793,6 +809,14 @@
       "source": "Databricks",
       "category": "Analytics",
       "published": "2026-12-03T14:54:50+00:00"
+    },
+    {
+      "title": "The IceCube Neutrino Observatory",
+      "summary": "Comments",
+      "url": "https://icecube.wisc.edu/science/icecube/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T14:35:33+00:00"
     },
     {
       "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
@@ -963,6 +987,14 @@
       "published": "2026-12-03T02:10:36+00:00"
     },
     {
+      "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+      "summary": "Comments",
+      "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-03T00:58:03+00:00"
+    },
+    {
       "title": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
       "summary": "Federal agents targeted residents by race, tear-gassed children, built face-recognition dossiers on protesters, and violated nearly 100 court orders in a month, Minnesota’s Truth Council found.",
       "url": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/",
@@ -1027,28 +1059,12 @@
       "published": "2026-12-02T17:52:13+00:00"
     },
     {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-02T17:02:00+00:00"
-    },
-    {
       "title": "How renewables can work together for cheaper power",
       "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always ",
       "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
       "source": "MIT Technology Review",
       "category": "Emerging",
       "published": "2026-12-02T17:01:00+00:00"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-02T16:55:23+00:00"
     },
     {
       "title": "AWS helps agents do more with your data",
@@ -1073,6 +1089,14 @@
       "source": "Hugging Face",
       "category": "AI",
       "published": "2026-12-02T15:06:47+00:00"
+    },
+    {
+      "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+      "summary": "Comments",
+      "url": "https://nand2mario.github.io/posts/2026/z86/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-02T15:01:22+00:00"
     },
     {
       "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
@@ -1305,22 +1329,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-01T10:23:27+00:00"
-    },
-    {
-      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-      "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security H",
-      "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-01T09:37:01+00:00"
-    },
-    {
-      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-      "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\"",
-      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-01T07:38:25+00:00"
     },
     {
       "title": "AWS builds new paths from idea to app for developers",
@@ -1659,9 +1667,9 @@
       "published": "2026-11-24T11:00:00+00:00"
     },
     {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "title": "How Intentful uses dots to make more time for growth",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-11-24T00:00:00+00:00"
@@ -1675,9 +1683,9 @@
       "published": "2026-11-24T00:00:00+00:00"
     },
     {
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "summary": "",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-11-24T00:00:00+00:00"
@@ -1931,14 +1939,6 @@
       "published": "2026-11-19T08:00:00+00:00"
     },
     {
-      "title": "Get started with Daybreak Blue",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-11-19T00:00:00+00:00"
-    },
-    {
       "title": "Explore the Codex Security Plugin",
       "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
       "url": "https://openai.com/business/learn/codex-security-plugin-demo",
@@ -1950,6 +1950,14 @@
       "title": "See PR scans in action",
       "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
       "url": "https://openai.com/business/learn/pr-scans-demo",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-11-19T00:00:00+00:00"
+    },
+    {
+      "title": "Get started with Daybreak Blue",
+      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-11-19T00:00:00+00:00"
@@ -2065,14 +2073,6 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-11-18T10:00:00+00:00"
-    },
-    {
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-11-18T08:00:00+00:00"
     },
     {
       "title": "Research acceleration: The jagged frontier",
