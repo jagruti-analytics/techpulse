@@ -1,7 +1,127 @@
 {
-  "updated_at": "2026-12-06T01:44:36.129589+00:00",
+  "updated_at": "2026-12-06T13:36:38.281677+00:00",
   "ranking_method": "freshness + topic matching + source signal; not verified popularity",
   "articles": [
+    {
+      "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+      "summary": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also ",
+      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-06T13:00:23+00:00"
+    },
+    {
+      "title": "There are too many yearly app recaps",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. ",
+      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-06T13:00:00+00:00"
+    },
+    {
+      "title": "Pangram's own CEO says people trust the AI detector more than they should",
+      "summary": "Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the time in the company's own tests. That's a problem, bec",
+      "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-06T11:44:43+00:00"
+    },
+    {
+      "title": "AI models may be building Plato's vision of one shared factual world",
+      "summary": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and even regain access to facts",
+      "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-06T11:10:17+00:00"
+    },
+    {
+      "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+      "summary": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to",
+      "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-06T09:57:43+00:00"
+    },
+    {
+      "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+      "summary": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and fi",
+      "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-06T09:47:05+00:00"
+    },
+    {
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)",
+      "summary": "Comments",
+      "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-06T09:03:28+00:00"
+    },
+    {
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "summary": "Comments",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-06T07:53:47+00:00"
+    },
+    {
+      "title": "Minisign 2 Is Here",
+      "summary": "Comments",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-06T06:49:14+00:00"
+    },
+    {
+      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+      "summary": "Comments",
+      "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-06T06:12:48+00:00"
+    },
+    {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "summary": "Comments",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-06T05:37:18+00:00"
+    },
+    {
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "summary": "Comments",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-06T04:03:56+00:00"
+    },
+    {
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "summary": "Comments",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-06T02:30:00+00:00"
+    },
+    {
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "summary": "Comments",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-06T02:14:12+00:00"
+    },
+    {
+      "title": "Open Music Theory",
+      "summary": "Comments",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-06T02:03:12+00:00"
+    },
     {
       "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
       "summary": "Comments",
@@ -9,14 +129,6 @@
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-06T00:37:45+00:00"
-    },
-    {
-      "title": "Why did DoorDash Win (2025)?",
-      "summary": "Comments",
-      "url": "https://www.danhock.co/p/why-did-doordash-win",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-06T00:22:52+00:00"
     },
     {
       "title": "The bitter lesson for agent memory",
@@ -27,12 +139,12 @@
       "published": "2026-12-06T00:06:28+00:00"
     },
     {
-      "title": "Secret Elliptic Curveballs",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
       "summary": "Comments",
-      "url": "https://www.netmeister.org/blog/curveballs.html",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-05T23:29:00+00:00"
+      "published": "2026-12-06T00:06:27+00:00"
     },
     {
       "title": "I gave Claude a $100 drone and some instructions",
@@ -51,30 +163,6 @@
       "published": "2026-12-05T22:46:47+00:00"
     },
     {
-      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
-      "summary": "Comments",
-      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-05T22:28:18+00:00"
-    },
-    {
-      "title": "RSS Still Works",
-      "summary": "Comments",
-      "url": "https://toolbox.rss.here.now/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-05T21:37:19+00:00"
-    },
-    {
-      "title": "Royal Society Publishing Photography Competition Finalists 2026",
-      "summary": "Comments",
-      "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-05T21:37:08+00:00"
-    },
-    {
       "title": "OpenBridge, a modern standard for industrial UIs",
       "summary": "Comments",
       "url": "https://www.openbridge.no",
@@ -83,60 +171,12 @@
       "published": "2026-12-05T21:31:51+00:00"
     },
     {
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "summary": "Comments",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-05T21:20:56+00:00"
-    },
-    {
-      "title": "I'm Archiving the GTK Bindings",
-      "summary": "Comments",
-      "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-05T21:14:57+00:00"
-    },
-    {
-      "title": "Science fiction for people who hate science fiction",
-      "summary": "Comments",
-      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-05T21:10:19+00:00"
-    },
-    {
-      "title": "Cryptography rumors are getting more specific",
-      "summary": "Comments",
-      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-05T20:59:58+00:00"
-    },
-    {
       "title": "Yo, one of the most pointless apps ever, is back",
       "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That wa",
       "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
       "source": "The Verge",
       "category": "Emerging",
       "published": "2026-12-05T20:55:57+00:00"
-    },
-    {
-      "title": "All-Attention Transformer",
-      "summary": "Comments",
-      "url": "https://arxiv.org/abs/1907.01470",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-05T20:52:00+00:00"
-    },
-    {
-      "title": "Anthropic is not living up to its ideals",
-      "summary": "Comments",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-05T20:43:01+00:00"
     },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -275,14 +315,6 @@
       "published": "2026-12-05T15:00:00+00:00"
     },
     {
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "summary": "Comments",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-05T14:23:49+00:00"
-    },
-    {
       "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
       "summary": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices. Universal Music executiv",
       "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
@@ -299,38 +331,6 @@
       "published": "2026-12-05T14:00:01+00:00"
     },
     {
-      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-      "summary": "Comments",
-      "url": "https://kidger.site/thoughts/just-know-stuff/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-05T13:36:57+00:00"
-    },
-    {
-      "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
-      "summary": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that the metric alone can’t capture overall progress. Th",
-      "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-05T13:32:45+00:00"
-    },
-    {
-      "title": "Why not rewrite ESLint in Rust?",
-      "summary": "Comments",
-      "url": "https://github.com/eslint/eslint/discussions/21626",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-05T13:19:55+00:00"
-    },
-    {
-      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
-      "summary": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips. The article Minimax M4 ties Kimi K3.1 Pro as the top open",
-      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-05T13:10:04+00:00"
-    },
-    {
       "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
       "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
       "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
@@ -345,22 +345,6 @@
       "source": "The Verge",
       "category": "Emerging",
       "published": "2026-12-05T13:00:00+00:00"
-    },
-    {
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "summary": "Comments",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-05T12:51:07+00:00"
-    },
-    {
-      "title": "OpenEMR Electronic Health Record Platform Under Siege",
-      "summary": "Comments",
-      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-05T12:37:21+00:00"
     },
     {
       "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -385,38 +369,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-05T11:04:59+00:00"
-    },
-    {
-      "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
-      "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. ",
-      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-05T10:50:03+00:00"
-    },
-    {
-      "title": "Your Attention Costs $100k",
-      "summary": "Comments",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-05T10:41:53+00:00"
-    },
-    {
-      "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
-      "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its f",
-      "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-05T10:29:04+00:00"
-    },
-    {
-      "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
-      "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a co",
-      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-05T10:12:38+00:00"
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -507,20 +459,20 @@
       "published": "2026-12-04T21:02:42+00:00"
     },
     {
+      "title": "The Busy Beaver Frontier (2020) [pdf]",
+      "summary": "Comments",
+      "url": "https://www.scottaaronson.com/papers/bb.pdf",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-04T19:27:47+00:00"
+    },
+    {
       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
       "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
       "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-04T18:52:15+00:00"
-    },
-    {
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinki",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-04T18:45:03+00:00"
     },
     {
       "title": "How to read Unity Catalog Iceberg tables on GCP",
@@ -553,6 +505,14 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-04T16:00:00+00:00"
+    },
+    {
+      "title": "They should be dead: how snow insects survive freezing temps",
+      "summary": "Comments",
+      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-04T15:57:15+00:00"
     },
     {
       "title": "Ash: a leading Physical AI model built for the edge",
@@ -657,6 +617,14 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-04T04:19:14+00:00"
+    },
+    {
+      "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+      "summary": "Comments",
+      "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-04T01:36:36+00:00"
     },
     {
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
@@ -995,12 +963,12 @@
       "published": "2026-12-03T12:00:00+00:00"
     },
     {
-      "title": "Proof-oriented programming in Verus vs. Lean",
+      "title": "Handling dates and times in SQL queries with PostgreSQL",
       "summary": "Comments",
-      "url": "https://willcrichton.net/notes/verus-lean-bitset/",
+      "url": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-03T09:42:09+00:00"
+      "published": "2026-12-03T10:59:21+00:00"
     },
     {
       "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
@@ -1065,14 +1033,6 @@
       "source": "Wired Security",
       "category": "Security",
       "published": "2026-12-02T21:48:35+00:00"
-    },
-    {
-      "title": "Implementing 128-bit atomics in Cranelift",
-      "summary": "Comments",
-      "url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-02T20:22:47+00:00"
     },
     {
       "title": "The demand for frontier intelligence",
@@ -1163,6 +1123,14 @@
       "published": "2026-12-02T13:30:23+00:00"
     },
     {
+      "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+      "summary": "Comments",
+      "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-02T13:18:58+00:00"
+    },
+    {
       "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
       "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing ",
       "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
@@ -1177,6 +1145,14 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-02T11:30:00+00:00"
+    },
+    {
+      "title": "Two-Photon Mesoscope",
+      "summary": "Comments",
+      "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-02T10:05:16+00:00"
     },
     {
       "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
@@ -1251,12 +1227,20 @@
       "published": "2026-12-02T00:00:00+00:00"
     },
     {
-      "title": "Celestial Navigation",
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
       "summary": "Comments",
-      "url": "https://calebkruse.com/10-projects/sextant/",
+      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-01T23:39:10+00:00"
+      "published": "2026-12-01T22:32:34+00:00"
+    },
+    {
+      "title": "Dexterity assessment of hospital workers: prospective comparative study",
+      "summary": "Comments",
+      "url": "https://www.bmj.com/content/387/bmj-2024-081814",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-01T19:14:12+00:00"
     },
     {
       "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
@@ -1281,6 +1265,14 @@
       "source": "Google DeepMind",
       "category": "AI",
       "published": "2026-12-01T17:01:46+00:00"
+    },
+    {
+      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+      "summary": "Comments",
+      "url": "https://github.com/baidu/Unlimited-SVG/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-01T16:59:41+00:00"
     },
     {
       "title": "Accurate scientific data curation and citation verification with Google Antigravity",
@@ -1321,6 +1313,14 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-01T16:30:00+00:00"
+    },
+    {
+      "title": "How Hot Are Mitochondria?",
+      "summary": "Comments",
+      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-01T15:58:51+00:00"
     },
     {
       "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
