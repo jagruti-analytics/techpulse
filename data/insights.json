@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-08T02:10:28.074616+00:00",
+  "updated_at": "2026-12-08T15:34:40.907330+00:00",
   "trending": [
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-08T05:00:00+00:00"
+    },
+    {
+      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+      "summary": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, and approval",
+      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-08T13:11:17+00:00"
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its har",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-08T11:00:00+00:00"
+    },
     {
       "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
       "summary": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a w",
@@ -18,86 +42,62 @@
       "published": "2026-12-07T22:00:00+00:00"
     },
     {
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing ",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-07T18:26:12+00:00"
-    },
-    {
-      "title": "Retiring standalone Power BI Copilot in favor of Microsoft Copilot (Preview)",
-      "summary": "We're retiring standalone Power BI Copilot on January 15 , 2027 , in favor of Microsoft Copilot in Power BI and Microsoft Fabric (preview) . We're expanding the preview to people without a Copilot Premium license so they can use F",
-      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Retiring-standalone-Power-BI-Copilot-in-favor-of-Microsoft/ba-p/5454486",
-      "source": "Microsoft Power BI",
-      "category": "Analytics",
-      "published": "2026-12-07T17:00:00+00:00"
-    },
-    {
-      "title": "How Verana Health accelerated clinical research and patient treatments with Databricks Genie",
-      "summary": "Verana Health converts raw, unstructured clinical data into high-fidelity, regulatory-grade...",
-      "url": "https://www.databricks.com/blog/how-verana-health-accelerated-clinical-research-and-patient-treatments-databricks-genie",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-07T16:45:00+00:00"
-    },
-    {
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-07T14:00:00+00:00"
+      "published": "2026-12-08T15:01:22+00:00"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like Doo",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-07T23:21:34+00:00"
+      "published": "2026-12-08T14:00:00+00:00"
     },
     {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-07T21:23:35+00:00"
-    },
-    {
-      "title": "Sans AI font turns scraped web text into gibberish for AI bots",
-      "summary": "Australia's RMIT University developed Sans AI, a font that makes text unreadable to AI bots while people can still read it normally. A Chrome extension randomly swaps out the code behind each letter, so scrapers get gibberish. The",
-      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+      "summary": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, and approval",
+      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-07T20:39:38+00:00"
+      "published": "2026-12-08T13:11:17+00:00"
     },
     {
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-07T20:00:00+00:00"
-    },
-    {
-      "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
-      "summary": "US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, according to Challenger, Gray & Christmas. That sounds like a lot. But in a late 2025 survey, 59 percent of HR leaders said t",
-      "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+      "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
+      "summary": "Harvard geneticist David Sinclair says longevity research is having its \"ChatGPT moment.\" Using AI, his lab screened 65 billion virtual molecules for rejuvenation compounds in just a few weeks instead of 160 years. But Sinclair is",
+      "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-07T18:36:06+00:00"
+      "published": "2026-12-08T12:59:58+00:00"
     },
     {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "Google AI",
+      "title": "AI systems raise more money and collect more signatures than seasoned pros",
+      "summary": "The UK's AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants. Language models outperformed world champion debaters and professional fundraisers, and a 10-minute AI conversat",
+      "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-07T18:00:00+00:00"
+      "published": "2026-12-08T12:07:50+00:00"
+    },
+    {
+      "title": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
+      "summary": "Chinese analyst Victor Gao sees open-source AI as the key weapon against American technology dominance. Countries that hand control of their AI to foreign players risk losing both sovereignty and cultural identity. Gao also took s",
+      "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-08T12:00:06+00:00"
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its har",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-08T11:00:00+00:00"
     }
   ],
   "technology_releases": [

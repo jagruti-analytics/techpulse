@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:10:28.802167+00:00",
+  "updated_at": "2026-12-08T15:34:41.690081+00:00",
   "method": "GitHub search: repositories created in last 21 days, sorted by total stars",
   "repositories": [
     {
@@ -7,7 +7,7 @@
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "language": "Rust",
-      "stars": 12820,
+      "stars": 13581,
       "created_at": "2026-12-02T18:09:07Z"
     },
     {
@@ -15,7 +15,7 @@
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "url": "https://github.com/larpcity/larp",
       "language": "HLSL",
-      "stars": 9466,
+      "stars": 11117,
       "created_at": "2026-12-05T11:09:19Z"
     },
     {
@@ -23,7 +23,7 @@
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "url": "https://github.com/4lwayz/portwatch-vi",
       "language": "JavaScript",
-      "stars": 8832,
+      "stars": 8907,
       "created_at": "2026-11-21T23:16:41Z"
     },
     {
@@ -31,15 +31,23 @@
       "description": "",
       "url": "https://github.com/nvdriver/nvdriver",
       "language": "Rust",
-      "stars": 7589,
+      "stars": 7684,
       "created_at": "2026-11-27T20:42:34Z"
+    },
+    {
+      "name": "microsoft/FreeHand",
+      "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontie",
+      "url": "https://github.com/microsoft/FreeHand",
+      "language": "Python",
+      "stars": 7502,
+      "created_at": "2026-11-17T09:07:41Z"
     },
     {
       "name": "EL4CTEO/fast-anything",
       "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
       "url": "https://github.com/EL4CTEO/fast-anything",
       "language": "Rust",
-      "stars": 6962,
+      "stars": 7028,
       "created_at": "2026-11-21T14:40:27Z"
     },
     {
@@ -47,7 +55,7 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "url": "https://github.com/alesha-pro/llm.asm",
       "language": "Assembly",
-      "stars": 6584,
+      "stars": 6692,
       "created_at": "2026-11-25T07:28:51Z"
     },
     {
@@ -55,47 +63,39 @@
       "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram &",
       "url": "https://github.com/nexu-io/opengame",
       "language": "TypeScript",
-      "stars": 6058,
+      "stars": 6220,
       "created_at": "2026-11-25T10:35:45Z"
-    },
-    {
-      "name": "microsoft/FreeHand",
-      "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontie",
-      "url": "https://github.com/microsoft/FreeHand",
-      "language": "Python",
-      "stars": 6040,
-      "created_at": "2026-11-17T09:07:41Z"
     },
     {
       "name": "AFK-surf/xnulinux",
       "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
       "url": "https://github.com/AFK-surf/xnulinux",
       "language": "C",
-      "stars": 5901,
+      "stars": 5938,
       "created_at": "2026-11-20T10:18:31Z"
-    },
-    {
-      "name": "DeadInternetStudios/100x-engineer-skill",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "language": "JavaScript",
-      "stars": 5288,
-      "created_at": "2026-11-23T11:06:07Z"
     },
     {
       "name": "mxhm11cr/WSM",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "url": "https://github.com/mxhm11cr/WSM",
       "language": "C++",
-      "stars": 5122,
+      "stars": 5567,
       "created_at": "2026-12-02T08:36:55Z"
+    },
+    {
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "language": "JavaScript",
+      "stars": 5504,
+      "created_at": "2026-11-23T11:06:07Z"
     },
     {
       "name": "Reukix/Reloc",
       "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
       "url": "https://github.com/Reukix/Reloc",
       "language": "Swift",
-      "stars": 5062,
+      "stars": 5124,
       "created_at": "2026-11-25T17:29:48Z"
     }
   ]
