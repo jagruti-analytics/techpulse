@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-07T08:24:10.456460+00:00",
+  "updated_at": "2026-12-08T02:10:28.802167+00:00",
   "method": "GitHub search: repositories created in last 21 days, sorted by total stars",
   "repositories": [
     {
-      "name": "erkamyaman/rust-anything",
-      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-      "url": "https://github.com/erkamyaman/rust-anything",
+      "name": "wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
+      "url": "https://github.com/wrong-nebula/sculta",
       "language": "Rust",
-      "stars": 14787,
-      "created_at": "2026-11-16T12:10:36Z"
+      "stars": 12820,
+      "created_at": "2026-12-02T18:09:07Z"
     },
     {
-      "name": "wrong-nebula/forma",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
-      "url": "https://github.com/wrong-nebula/forma",
-      "language": "Rust",
-      "stars": 11798,
-      "created_at": "2026-12-02T18:09:07Z"
+      "name": "larpcity/larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "url": "https://github.com/larpcity/larp",
+      "language": "HLSL",
+      "stars": 9466,
+      "created_at": "2026-12-05T11:09:19Z"
     },
     {
       "name": "4lwayz/portwatch-vi",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "url": "https://github.com/4lwayz/portwatch-vi",
       "language": "JavaScript",
-      "stars": 8724,
+      "stars": 8832,
       "created_at": "2026-11-21T23:16:41Z"
     },
     {
@@ -31,39 +31,23 @@
       "description": "",
       "url": "https://github.com/nvdriver/nvdriver",
       "language": "Rust",
-      "stars": 7415,
+      "stars": 7589,
       "created_at": "2026-11-27T20:42:34Z"
-    },
-    {
-      "name": "larpcity/larp",
-      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "url": "https://github.com/larpcity/larp",
-      "language": "HLSL",
-      "stars": 6986,
-      "created_at": "2026-12-05T11:09:19Z"
     },
     {
       "name": "EL4CTEO/fast-anything",
       "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
       "url": "https://github.com/EL4CTEO/fast-anything",
       "language": "Rust",
-      "stars": 6869,
+      "stars": 6962,
       "created_at": "2026-11-21T14:40:27Z"
-    },
-    {
-      "name": "krisgfx9/Wireless-Device-Battery-Monitor",
-      "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious",
-      "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
-      "language": "C++",
-      "stars": 6475,
-      "created_at": "2026-11-16T19:28:29Z"
     },
     {
       "name": "alesha-pro/llm.asm",
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "url": "https://github.com/alesha-pro/llm.asm",
       "language": "Assembly",
-      "stars": 6473,
+      "stars": 6584,
       "created_at": "2026-11-25T07:28:51Z"
     },
     {
@@ -71,31 +55,47 @@
       "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram &",
       "url": "https://github.com/nexu-io/opengame",
       "language": "TypeScript",
-      "stars": 5926,
+      "stars": 6058,
       "created_at": "2026-11-25T10:35:45Z"
+    },
+    {
+      "name": "microsoft/FreeHand",
+      "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontie",
+      "url": "https://github.com/microsoft/FreeHand",
+      "language": "Python",
+      "stars": 6040,
+      "created_at": "2026-11-17T09:07:41Z"
     },
     {
       "name": "AFK-surf/xnulinux",
       "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
       "url": "https://github.com/AFK-surf/xnulinux",
       "language": "C",
-      "stars": 5854,
+      "stars": 5901,
       "created_at": "2026-11-20T10:18:31Z"
     },
     {
-      "name": "WhiteBr1ck/agy-powertools",
-      "description": "Antigravity 2.0 \u539f\u751f\u754c\u9762\u589e\u5f3a\u63d2\u4ef6\uff1a\u754c\u9762\u6c49\u5316\u3001\u7c7b Codex \u7d27\u51d1\u6392\u7248\u4e0e\u9636\u6bb5\u6c47\u62a5\u3001\u4e0a\u4e0b\u6587\u4e0e\u7f13\u5b58\u76d1\u63a7\u3001\u4f1a\u8bdd\u5206\u652f\u53ca\u672c\u5730\u7528\u91cf\u9762\u677f",
-      "url": "https://github.com/WhiteBr1ck/agy-powertools",
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "language": "JavaScript",
-      "stars": 5066,
-      "created_at": "2026-11-16T21:35:31Z"
+      "stars": 5288,
+      "created_at": "2026-11-23T11:06:07Z"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "language": "C++",
+      "stars": 5122,
+      "created_at": "2026-12-02T08:36:55Z"
     },
     {
       "name": "Reukix/Reloc",
       "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
       "url": "https://github.com/Reukix/Reloc",
       "language": "Swift",
-      "stars": 5016,
+      "stars": 5062,
       "created_at": "2026-11-25T17:29:48Z"
     }
   ]
