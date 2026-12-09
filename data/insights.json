@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-08T15:34:40.907330+00:00",
+  "updated_at": "2026-12-09T01:53:54.697048+00:00",
   "trending": [
+    {
+      "title": "Strengthening security in Microsoft Fabric: Outbound Access Protection expands to more workloads",
+      "summary": "Protecting sensitive data and preventing unauthorized data movement are critical priorities for organizations adopting modern analytics platforms. As organizations bring more data and analytics workloads into Microsoft Fabric, the",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Strengthening-security-in-Microsoft-Fabric-Outbound-Access/ba-p/5454801",
+      "source": "Microsoft Fabric",
+      "category": "Analytics",
+      "published": "2026-12-08T18:00:00+00:00"
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-08T16:00:00+00:00"
+    },
+    {
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous ",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-08T23:06:51+00:00"
+    },
     {
       "title": "Millennium expands access to OpenAI models and expertise",
       "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
@@ -10,97 +34,105 @@
       "published": "2026-12-08T05:00:00+00:00"
     },
     {
-      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
-      "summary": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, and approval",
-      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-08T13:11:17+00:00"
-    },
-    {
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its har",
-      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-08T11:00:00+00:00"
-    },
-    {
-      "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
-      "summary": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a w",
-      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-07T15:37:59+00:00"
-    },
-    {
-      "title": "Understand how much compute your SQL pools use with SQL Pool Insights (Generally Available)",
-      "summary": "When a query in Fabric Data Warehouse runs slower than usual, the first question is usually simple: was the warehouse busy? Until now, Query Insights could tell you whether a SQL pool was under pressure, but not how much of its co",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Understand-how-much-compute-your-SQL-pools-use-with-SQL-Pool/ba-p/5449414",
-      "source": "Microsoft Fabric",
+      "title": "Databricks Expands Middle East Presence with New Office in the UAE",
+      "summary": "Databricks is opening an office in Abu Dhabi Global Market (ADGM), with a branch...",
+      "url": "https://www.databricks.com/blog/databricks-expands-middle-east-presence-new-office-uae",
+      "source": "Databricks",
       "category": "Analytics",
-      "published": "2026-12-07T22:00:00+00:00"
+      "published": "2026-12-08T22:00:00+00:00"
     },
     {
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-08T15:01:22+00:00"
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "summary": "Comments",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-08T20:39:37+00:00"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like Doo",
-      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous ",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-08T14:00:00+00:00"
+      "published": "2026-12-08T23:06:51+00:00"
     },
     {
-      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
-      "summary": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, and approval",
-      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+      "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+      "summary": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research. Meanwhile, Anthropic mathe",
+      "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-08T13:11:17+00:00"
+      "published": "2026-12-08T21:03:07+00:00"
     },
     {
-      "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
-      "summary": "Harvard geneticist David Sinclair says longevity research is having its \"ChatGPT moment.\" Using AI, his lab screened 65 billion virtual molecules for rejuvenation compounds in just a few weeks instead of 160 years. But Sinclair is",
-      "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-08T12:59:58+00:00"
-    },
-    {
-      "title": "AI systems raise more money and collect more signatures than seasoned pros",
-      "summary": "The UK's AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants. Language models outperformed world champion debaters and professional fundraisers, and a 10-minute AI conversat",
-      "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-08T12:07:50+00:00"
-    },
-    {
-      "title": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
-      "summary": "Chinese analyst Victor Gao sees open-source AI as the key weapon against American technology dominance. Countries that hand control of their AI to foreign players risk losing both sovereignty and cultural identity. Gao also took s",
-      "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-08T12:00:06+00:00"
-    },
-    {
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its har",
-      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link withi",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-08T11:00:00+00:00"
+      "published": "2026-12-08T20:32:13+00:00"
+    },
+    {
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-08T19:45:07+00:00"
+    },
+    {
+      "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+      "summary": "Google is releasing Nano Banana 3, an image model that splits finished images into as many as six layers and exports editable SVG files. It supports native transparency and resolutions up to 8K. The model is rolling out worldwide ",
+      "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-08T19:18:26+00:00"
+    },
+    {
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-08T18:04:02+00:00"
     }
   ],
   "technology_releases": [
+    {
+      "title": "Apple’s robot HomeView may launch next year",
+      "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, b",
+      "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-08T21:25:51+00:00"
+    },
+    {
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "summary": "Comments",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-08T20:39:37+00:00"
+    },
+    {
+      "title": "Azure Event Hubs shortcuts to Fabric eventstreams (Preview)",
+      "summary": "Your real-time data is already flowing through Azure Event Hubs. Now you can bring that stream into Microsoft Fabric without creating another copy for the eventstream's default stream. Today, we're announcing Azure Event Hubs shor",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Azure-Event-Hubs-shortcuts-to-Fabric-eventstreams-Preview/ba-p/5436803",
+      "source": "Microsoft Fabric",
+      "category": "Analytics",
+      "published": "2026-12-08T17:00:00+00:00"
+    },
+    {
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "summary": "Comments",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-08T12:57:15+00:00"
+    },
     {
       "title": "Understand how much compute your SQL pools use with SQL Pool Insights (Generally Available)",
       "summary": "When a query in Fabric Data Warehouse runs slower than usual, the first question is usually simple: was the warehouse busy? Until now, Query Insights could tell you whether a SQL pool was under pressure, but not how much of its co",
@@ -116,38 +148,6 @@
       "source": "Microsoft Power BI",
       "category": "Analytics",
       "published": "2026-12-07T17:00:00+00:00"
-    },
-    {
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-07T14:00:00+00:00"
-    },
-    {
-      "title": "Upgrade existing SQL analytics endpoints with the new metadata sync upgrade APIs (Preview)",
-      "summary": "You can now upgrade existing SQL analytics endpoints to new metadata sync. New metadata sync is generally available, and new SQL analytics endpoints already use it by default. With the upgrade path, the endpoints behind your exist",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Upgrade-existing-SQL-analytics-endpoints-with-the-new-metadata/ba-p/5446936",
-      "source": "Microsoft Fabric",
-      "category": "Analytics",
-      "published": "2026-12-03T18:00:00+00:00"
-    },
-    {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "2026-12-03T18:00:00+00:00"
-    },
-    {
-      "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
-      "summary": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
-      "source": "Microsoft Fabric",
-      "category": "Analytics",
-      "published": "2026-12-03T17:00:00+00:00"
     }
   ]
 }
