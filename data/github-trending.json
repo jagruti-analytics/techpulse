@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T17:58:19.954624+00:00",
+  "updated_at": "2026-12-10T08:52:30.274016+00:00",
   "method": "GitHub search: repositories created in last 21 days, sorted by total stars",
   "repositories": [
     {
@@ -7,7 +7,7 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "language": "Rust",
-      "stars": 15357,
+      "stars": 16439,
       "created_at": "2026-12-02T18:09:07Z"
     },
     {
@@ -15,7 +15,7 @@
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "url": "https://github.com/larpcity/larp",
       "language": "HLSL",
-      "stars": 13724,
+      "stars": 14815,
       "created_at": "2026-12-05T11:09:19Z"
     },
     {
@@ -23,7 +23,7 @@
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "url": "https://github.com/4lwayz/portwatch-vi",
       "language": "JavaScript",
-      "stars": 9013,
+      "stars": 9064,
       "created_at": "2026-11-21T23:16:41Z"
     },
     {
@@ -31,15 +31,15 @@
       "description": "",
       "url": "https://github.com/nvdriver/nvdriver",
       "language": "Rust",
-      "stars": 7817,
+      "stars": 7864,
       "created_at": "2026-11-27T20:42:34Z"
     },
     {
       "name": "EL4CTEO/fast-anything",
-      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
       "url": "https://github.com/EL4CTEO/fast-anything",
       "language": "Rust",
-      "stars": 7138,
+      "stars": 7184,
       "created_at": "2026-11-21T14:40:27Z"
     },
     {
@@ -47,31 +47,31 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "url": "https://github.com/alesha-pro/llm.asm",
       "language": "Assembly",
-      "stars": 6818,
+      "stars": 6924,
       "created_at": "2026-11-25T07:28:51Z"
-    },
-    {
-      "name": "nexu-io/opengame",
-      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram &",
-      "url": "https://github.com/nexu-io/opengame",
-      "language": "TypeScript",
-      "stars": 6452,
-      "created_at": "2026-11-25T10:35:45Z"
     },
     {
       "name": "mxhm11cr/WSM",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "url": "https://github.com/mxhm11cr/WSM",
       "language": "C++",
-      "stars": 6394,
+      "stars": 6732,
       "created_at": "2026-12-02T08:36:55Z"
+    },
+    {
+      "name": "nexu-io/opengame",
+      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram &",
+      "url": "https://github.com/nexu-io/opengame",
+      "language": "TypeScript",
+      "stars": 6537,
+      "created_at": "2026-11-25T10:35:45Z"
     },
     {
       "name": "AFK-surf/xnulinux",
       "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
       "url": "https://github.com/AFK-surf/xnulinux",
       "language": "C",
-      "stars": 6043,
+      "stars": 6221,
       "created_at": "2026-11-20T10:18:31Z"
     },
     {
@@ -79,24 +79,24 @@
       "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "language": "JavaScript",
-      "stars": 5837,
+      "stars": 5936,
       "created_at": "2026-11-23T11:06:07Z"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "language": "JavaScript",
+      "stars": 5369,
+      "created_at": "2026-12-06T05:12:35Z"
     },
     {
       "name": "Reukix/Reloc",
       "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
       "url": "https://github.com/Reukix/Reloc",
       "language": "Swift",
-      "stars": 5208,
+      "stars": 5247,
       "created_at": "2026-11-25T17:29:48Z"
-    },
-    {
-      "name": "gary23w/f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "language": "Python",
-      "stars": 5116,
-      "created_at": "2026-11-26T17:53:07Z"
     }
   ]
 }
