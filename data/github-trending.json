@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T08:52:30.274016+00:00",
+  "updated_at": "2026-12-11T05:55:51.926291+00:00",
   "method": "GitHub search: repositories created in last 21 days, sorted by total stars",
   "repositories": [
     {
@@ -7,15 +7,15 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "language": "Rust",
-      "stars": 16439,
+      "stars": 17692,
       "created_at": "2026-12-02T18:09:07Z"
     },
     {
       "name": "larpcity/larp",
-      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
       "url": "https://github.com/larpcity/larp",
       "language": "HLSL",
-      "stars": 14815,
+      "stars": 15718,
       "created_at": "2026-12-05T11:09:19Z"
     },
     {
@@ -23,7 +23,7 @@
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "url": "https://github.com/4lwayz/portwatch-vi",
       "language": "JavaScript",
-      "stars": 9064,
+      "stars": 9127,
       "created_at": "2026-11-21T23:16:41Z"
     },
     {
@@ -31,7 +31,7 @@
       "description": "",
       "url": "https://github.com/nvdriver/nvdriver",
       "language": "Rust",
-      "stars": 7864,
+      "stars": 7968,
       "created_at": "2026-11-27T20:42:34Z"
     },
     {
@@ -39,7 +39,7 @@
       "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
       "url": "https://github.com/EL4CTEO/fast-anything",
       "language": "Rust",
-      "stars": 7184,
+      "stars": 7230,
       "created_at": "2026-11-21T14:40:27Z"
     },
     {
@@ -47,15 +47,15 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "url": "https://github.com/alesha-pro/llm.asm",
       "language": "Assembly",
-      "stars": 6924,
+      "stars": 7009,
       "created_at": "2026-11-25T07:28:51Z"
     },
     {
       "name": "mxhm11cr/WSM",
-      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
       "url": "https://github.com/mxhm11cr/WSM",
       "language": "C++",
-      "stars": 6732,
+      "stars": 6992,
       "created_at": "2026-12-02T08:36:55Z"
     },
     {
@@ -63,7 +63,7 @@
       "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram &",
       "url": "https://github.com/nexu-io/opengame",
       "language": "TypeScript",
-      "stars": 6537,
+      "stars": 6634,
       "created_at": "2026-11-25T10:35:45Z"
     },
     {
@@ -71,7 +71,7 @@
       "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
       "url": "https://github.com/AFK-surf/xnulinux",
       "language": "C",
-      "stars": 6221,
+      "stars": 6349,
       "created_at": "2026-11-20T10:18:31Z"
     },
     {
@@ -79,7 +79,7 @@
       "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "language": "JavaScript",
-      "stars": 5936,
+      "stars": 6072,
       "created_at": "2026-11-23T11:06:07Z"
     },
     {
@@ -87,16 +87,16 @@
       "description": "Game-Anything: Play Games. Learn Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "language": "JavaScript",
-      "stars": 5369,
+      "stars": 5928,
       "created_at": "2026-12-06T05:12:35Z"
     },
     {
-      "name": "Reukix/Reloc",
-      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "url": "https://github.com/Reukix/Reloc",
-      "language": "Swift",
-      "stars": 5247,
-      "created_at": "2026-11-25T17:29:48Z"
+      "name": "tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "url": "https://github.com/tiann/iDroid",
+      "language": "C++",
+      "stars": 5570,
+      "created_at": "2026-12-09T12:52:57Z"
     }
   ]
 }
