@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T05:55:51.216572+00:00",
+  "updated_at": "2026-12-12T01:35:06.140391+00:00",
   "trending": [
+    {
+      "title": "How Traackr built AI-native creator marketing on Databricks",
+      "summary": "Creator marketing has become one of the most data-intensive channels a brand runs...",
+      "url": "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-11T21:00:00+00:00"
+    },
+    {
+      "title": "Bosch and Databricks: Shaping the intelligent manufacturing value chain",
+      "summary": "Manufacturers have invested heavily in data platforms, AI, and governance to tackle...",
+      "url": "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-11T16:10:00+00:00"
+    },
     {
       "title": "Agentic Analytics Launcher from Power BI Desktop with VS Code",
       "summary": "In August, we introduced VS Code integration for Power BI Desktop . Detecting and reloading external PBIP changes is now generally available, making it easier to bring VS Code edits back into Desktop. Now, we’re building on that e",
@@ -10,97 +26,97 @@
       "published": "2026-12-10T22:00:00+00:00"
     },
     {
-      "title": "Genie Code CLI is Generally Available: A local coding agent for data and AI",
-      "summary": "We are excited to announce that Genie Code CLI is now generally available. All Databricks...",
-      "url": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-10T16:50:00+00:00"
-    },
-    {
-      "title": "Query templates in Fabric data agents: Faster, more consistent answers for SQL and semantic models (Preview)",
-      "summary": "Data agents in Microsoft Fabric let people ask questions about their data in plain language. Behind every answer, the agent has to turn that question into the right SQL or DAX query. For new or complex questions, the agent needs t",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Query-templates-in-Fabric-data-agents-Faster-more-consistent/ba-p/5462763",
-      "source": "Microsoft Fabric",
-      "category": "Analytics",
-      "published": "2026-12-09T18:01:08+00:00"
-    },
-    {
-      "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
-      "summary": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up backdoors dire",
-      "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+      "summary": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to A",
+      "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-10T09:27:12+00:00"
+      "published": "2026-12-11T20:45:53+00:00"
     },
     {
-      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-      "summary": "Comments",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-11T02:39:54+00:00"
+      "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+      "summary": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG an",
+      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-11T17:47:29+00:00"
     },
     {
-      "title": "Update on the May 2026 GitHub security incident",
-      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "source": "GitHub Blog",
-      "category": "Development",
-      "published": "2026-12-10T22:01:44+00:00"
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researcher",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-11T16:05:06+00:00"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-10T21:14:59+00:00"
-    },
-    {
-      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
-      "summary": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors. The live model ranks third on Artificial Ana",
-      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+      "summary": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to A",
+      "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-10T20:55:33+00:00"
+      "published": "2026-12-11T20:45:53+00:00"
     },
     {
-      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
-      "summary": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, includes its own cloud browser, and connects to more than 15,000 integr",
-      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+      "title": "Midjourney is back with a major V9 update to its AI image generator",
+      "summary": "Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex tasks. The update also includes a new 4K upscaler and an editing model tha",
+      "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-10T20:20:21+00:00"
+      "published": "2026-12-11T19:43:33+00:00"
     },
     {
-      "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
-      "summary": "Black Forest Labs has released Flung 8B, its first language model. Instead of writing one word at a time, it shapes text from noise the way an image generator does. The Freiburg company's model produces up to 6.5 tokens per pass w",
-      "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+      "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+      "summary": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as",
+      "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-10T19:35:48+00:00"
+      "published": "2026-12-11T19:28:21+00:00"
     },
     {
-      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
-      "summary": "Getty Images has lost its UK copyright appeal against Stability AI. The appeals court ruled unanimously that the model weights contain no copies of the training material—and without a copy, there’s no infringing copy. Still, the r",
-      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-11T19:00:00+00:00"
+    },
+    {
+      "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+      "summary": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG an",
+      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-10T19:01:31+00:00"
+      "published": "2026-12-11T17:47:29+00:00"
     },
     {
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "source": "TechCrunch AI",
+      "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+      "summary": "OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 percent push the average to 2.9 watt-hours. The figures exclude API tra",
+      "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-10T18:49:39+00:00"
+      "published": "2026-12-11T16:19:10+00:00"
     }
   ],
   "technology_releases": [
+    {
+      "title": "Midjourney is back with a major V9 update to its AI image generator",
+      "summary": "Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex tasks. The update also includes a new 4K upscaler and an editing model tha",
+      "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-11T19:43:33+00:00"
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-11T19:00:00+00:00"
+    },
     {
       "title": "Update on the May 2026 GitHub security incident",
       "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
@@ -108,14 +124,6 @@
       "source": "GitHub Blog",
       "category": "Development",
       "published": "2026-12-10T22:01:44+00:00"
-    },
-    {
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart dis",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-10T21:59:56+00:00"
     },
     {
       "title": "Share ontologies across organizations with IQ Sharing (Preview)",
@@ -140,14 +148,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-10T06:41:22+00:00"
-    },
-    {
-      "title": "Query templates in Fabric data agents: Faster, more consistent answers for SQL and semantic models (Preview)",
-      "summary": "Data agents in Microsoft Fabric let people ask questions about their data in plain language. Behind every answer, the agent has to turn that question into the right SQL or DAX query. For new or complex questions, the agent needs t",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Query-templates-in-Fabric-data-agents-Faster-more-consistent/ba-p/5462763",
-      "source": "Microsoft Fabric",
-      "category": "Analytics",
-      "published": "2026-12-09T18:01:08+00:00"
     }
   ]
 }
