@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-12T01:35:06.140391+00:00",
+  "updated_at": "2026-12-12T19:44:24.335406+00:00",
   "trending": [
+    {
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and Ope",
+      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-12T17:18:55+00:00"
+    },
     {
       "title": "How Traackr built AI-native creator marketing on Databricks",
       "summary": "Creator marketing has become one of the most data-intensive channels a brand runs...",
@@ -8,6 +16,22 @@
       "source": "Databricks",
       "category": "Analytics",
       "published": "2026-12-11T21:00:00+00:00"
+    },
+    {
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "source": "Wired Security",
+      "category": "Security",
+      "published": "2026-12-12T13:00:00+00:00"
+    },
+    {
+      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+      "summary": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude",
+      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-12T11:58:53+00:00"
     },
     {
       "title": "Bosch and Databricks: Shaping the intelligent manufacturing value chain",
@@ -24,83 +48,67 @@
       "source": "Microsoft Power BI",
       "category": "Analytics",
       "published": "2026-12-10T22:00:00+00:00"
-    },
-    {
-      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
-      "summary": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to A",
-      "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-11T20:45:53+00:00"
-    },
-    {
-      "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-      "summary": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG an",
-      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-11T17:47:29+00:00"
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researcher",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-11T16:05:06+00:00"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
-      "summary": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to A",
-      "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "summary": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while i",
+      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-11T20:45:53+00:00"
+      "published": "2026-12-12T18:41:18+00:00"
     },
     {
-      "title": "Midjourney is back with a major V9 update to its AI image generator",
-      "summary": "Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex tasks. The update also includes a new 4K upscaler and an editing model tha",
-      "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-12T18:00:00+00:00"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-12T17:27:55+00:00"
+    },
+    {
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and Ope",
+      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-11T19:43:33+00:00"
+      "published": "2026-12-12T17:18:55+00:00"
     },
     {
-      "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
-      "summary": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as",
-      "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+      "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+      "summary": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data ta",
+      "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-11T19:28:21+00:00"
+      "published": "2026-12-12T12:20:45+00:00"
     },
     {
-      "title": "Introducing GPT‑6.3 Astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-12-11T19:00:00+00:00"
-    },
-    {
-      "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-      "summary": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG an",
-      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+      "summary": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude",
+      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-11T17:47:29+00:00"
-    },
-    {
-      "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
-      "summary": "OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 percent push the average to 2.9 watt-hours. The figures exclude API tra",
-      "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-11T16:19:10+00:00"
+      "published": "2026-12-12T11:58:53+00:00"
     }
   ],
   "technology_releases": [
+    {
+      "title": "Introducing Powercore | Tesla Megapack",
+      "summary": "Comments",
+      "url": "https://www.youtube.com/watch?v=ttP8a-bwyMs",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-12T18:53:49+00:00"
+    },
     {
       "title": "Midjourney is back with a major V9 update to its AI image generator",
       "summary": "Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex tasks. The update also includes a new 4K upscaler and an editing model tha",
@@ -140,14 +148,6 @@
       "source": "Databricks",
       "category": "Analytics",
       "published": "2026-12-10T16:50:00+00:00"
-    },
-    {
-      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-      "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation at",
-      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-10T06:41:22+00:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T01:35:06.657192+00:00",
+  "updated_at": "2026-12-12T19:44:24.893731+00:00",
   "method": "GitHub search: repositories created in last 21 days, sorted by total stars",
   "repositories": [
     {
@@ -7,7 +7,7 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "language": "Rust",
-      "stars": 18508,
+      "stars": 19243,
       "created_at": "2026-12-02T18:09:07Z"
     },
     {
@@ -15,31 +15,31 @@
       "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
       "url": "https://github.com/larpcity/larp",
       "language": "HLSL",
-      "stars": 16109,
+      "stars": 16434,
       "created_at": "2026-12-05T11:09:19Z"
-    },
-    {
-      "name": "4lwayz/portwatch-vi",
-      "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-      "url": "https://github.com/4lwayz/portwatch-vi",
-      "language": "JavaScript",
-      "stars": 9179,
-      "created_at": "2026-11-21T23:16:41Z"
     },
     {
       "name": "tiann/iDroid",
       "description": "Open an app. You're in iOS.",
       "url": "https://github.com/tiann/iDroid",
       "language": "C++",
-      "stars": 8147,
+      "stars": 9871,
       "created_at": "2026-12-09T12:52:57Z"
+    },
+    {
+      "name": "4lwayz/portwatch-vi",
+      "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "language": "JavaScript",
+      "stars": 9184,
+      "created_at": "2026-11-21T23:16:41Z"
     },
     {
       "name": "nvdriver/nvdriver",
       "description": "",
       "url": "https://github.com/nvdriver/nvdriver",
       "language": "Rust",
-      "stars": 8056,
+      "stars": 8256,
       "created_at": "2026-11-27T20:42:34Z"
     },
     {
@@ -47,7 +47,7 @@
       "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
       "url": "https://github.com/EL4CTEO/fast-anything",
       "language": "Rust",
-      "stars": 7284,
+      "stars": 7337,
       "created_at": "2026-11-21T14:40:27Z"
     },
     {
@@ -55,7 +55,7 @@
       "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
       "url": "https://github.com/mxhm11cr/WSM",
       "language": "C++",
-      "stars": 7106,
+      "stars": 7204,
       "created_at": "2026-12-02T08:36:55Z"
     },
     {
@@ -63,7 +63,7 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "url": "https://github.com/alesha-pro/llm.asm",
       "language": "Assembly",
-      "stars": 7058,
+      "stars": 7113,
       "created_at": "2026-11-25T07:28:51Z"
     },
     {
@@ -71,7 +71,7 @@
       "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram &",
       "url": "https://github.com/nexu-io/opengame",
       "language": "TypeScript",
-      "stars": 6711,
+      "stars": 6767,
       "created_at": "2026-11-25T10:35:45Z"
     },
     {
@@ -79,7 +79,7 @@
       "description": "Game-Anything: Play Games. Learn Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "language": "JavaScript",
-      "stars": 6229,
+      "stars": 6455,
       "created_at": "2026-12-06T05:12:35Z"
     },
     {
@@ -87,16 +87,16 @@
       "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "language": "JavaScript",
-      "stars": 6197,
+      "stars": 6445,
       "created_at": "2026-11-23T11:06:07Z"
     },
     {
-      "name": "gary23w/f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "name": "51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
       "language": "Python",
-      "stars": 5435,
-      "created_at": "2026-11-26T17:53:07Z"
+      "stars": 5672,
+      "created_at": "2026-12-10T16:25:28Z"
     }
   ]
 }
