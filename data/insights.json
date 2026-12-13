@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:44:24.335406+00:00",
+  "updated_at": "2026-12-13T08:40:50.044335+00:00",
   "trending": [
     {
       "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
@@ -26,6 +26,14 @@
       "published": "2026-12-12T13:00:00+00:00"
     },
     {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-13T06:14:43+00:00"
+    },
+    {
       "title": "Real-world business test shows leading AI agents still cannot turn a profit",
       "summary": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude",
       "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
@@ -40,14 +48,6 @@
       "source": "Databricks",
       "category": "Analytics",
       "published": "2026-12-11T16:10:00+00:00"
-    },
-    {
-      "title": "Agentic Analytics Launcher from Power BI Desktop with VS Code",
-      "summary": "In August, we introduced VS Code integration for Power BI Desktop . Detecting and reloading external PBIP changes is now generally available, making it easier to bring VS Code edits back into Desktop. Now, we’re building on that e",
-      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Agentic-Analytics-Launcher-from-Power-BI-Desktop-with-VS-Code/ba-p/5438369",
-      "source": "Microsoft Power BI",
-      "category": "Analytics",
-      "published": "2026-12-10T22:00:00+00:00"
     }
   ],
   "ai_breakthroughs": [
@@ -102,12 +102,12 @@
   ],
   "technology_releases": [
     {
-      "title": "Introducing Powercore | Tesla Megapack",
+      "title": "Critical security update in Home Assistant 2026.12.2",
       "summary": "Comments",
-      "url": "https://www.youtube.com/watch?v=ttP8a-bwyMs",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-12T18:53:49+00:00"
+      "published": "2026-12-12T17:04:55+00:00"
     },
     {
       "title": "Midjourney is back with a major V9 update to its AI image generator",
