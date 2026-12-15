@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T20:59:48.868065+00:00",
+  "updated_at": "2026-12-15T19:36:22.186989+00:00",
   "method": "GitHub search: repositories created in last 21 days, sorted by total stars",
   "repositories": [
     {
@@ -7,23 +7,15 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "language": "Rust",
-      "stars": 26007,
+      "stars": 28047,
       "created_at": "2026-12-02T18:09:07Z"
-    },
-    {
-      "name": "larpcity/larp",
-      "description": "LarpCity main repository.",
-      "url": "https://github.com/larpcity/larp",
-      "language": "HLSL",
-      "stars": 16951,
-      "created_at": "2026-12-05T11:09:19Z"
     },
     {
       "name": "tiann/iDroid",
       "description": "Open an app. You're in iOS.",
       "url": "https://github.com/tiann/iDroid",
       "language": "C++",
-      "stars": 12887,
+      "stars": 13861,
       "created_at": "2026-12-09T12:52:57Z"
     },
     {
@@ -31,31 +23,15 @@
       "description": "VODKA \u2014 high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
-      "stars": 9781,
+      "stars": 11224,
       "created_at": "2026-12-06T21:12:44Z"
-    },
-    {
-      "name": "nvdriver/nvdriver",
-      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-      "url": "https://github.com/nvdriver/nvdriver",
-      "language": "Rust",
-      "stars": 8722,
-      "created_at": "2026-11-27T20:42:34Z"
-    },
-    {
-      "name": "alesha-pro/llm.asm",
-      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "language": "Assembly",
-      "stars": 8129,
-      "created_at": "2026-11-25T07:28:51Z"
     },
     {
       "name": "rokartur/rscode",
       "description": "Visual Studio Code, rebuilt in Rust",
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
-      "stars": 8049,
+      "stars": 10607,
       "created_at": "2026-11-25T10:08:13Z"
     },
     {
@@ -63,40 +39,64 @@
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "language": "Python",
-      "stars": 7709,
+      "stars": 9019,
       "created_at": "2026-11-26T17:53:07Z"
     },
     {
-      "name": "mxhm11cr/WSM",
-      "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "language": "C++",
-      "stars": 7438,
-      "created_at": "2026-12-02T08:36:55Z"
+      "name": "nvdriver/nvdriver",
+      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "language": "Rust",
+      "stars": 8794,
+      "created_at": "2026-11-27T20:42:34Z"
+    },
+    {
+      "name": "alesha-pro/llm.asm",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "language": "Assembly",
+      "stars": 8507,
+      "created_at": "2026-11-25T07:28:51Z"
     },
     {
       "name": "HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "language": "JavaScript",
-      "stars": 7352,
+      "stars": 7716,
       "created_at": "2026-12-06T05:12:35Z"
     },
     {
-      "name": "DeadInternetStudios/100x-engineer-skill",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "language": "JavaScript",
-      "stars": 7031,
-      "created_at": "2026-11-23T11:06:07Z"
+      "name": "mxhm11cr/WSM",
+      "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "language": "C++",
+      "stars": 7528,
+      "created_at": "2026-12-02T08:36:55Z"
     },
     {
       "name": "nexu-io/opengame",
       "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram &",
       "url": "https://github.com/nexu-io/opengame",
       "language": "TypeScript",
-      "stars": 6903,
+      "stars": 6979,
       "created_at": "2026-11-25T10:35:45Z"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "language": "Python",
+      "stars": 6964,
+      "created_at": "2026-12-10T16:25:28Z"
+    },
+    {
+      "name": "LewisOrton/tailremote",
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS \u00b7 Windows \u00b7 Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "language": "C",
+      "stars": 6834,
+      "created_at": "2026-12-02T11:33:28Z"
     }
   ]
 }

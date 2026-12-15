@@ -1,106 +1,146 @@
 {
-  "updated_at": "2026-12-14T20:59:48.345487+00:00",
+  "updated_at": "2026-12-15T19:36:21.602585+00:00",
   "trending": [
     {
-      "title": "Breaking the Telco AI Glass Ceilings: How AT&T Built Open Telco (OTel) 2.5 on Databricks",
-      "summary": "Glass ceilings in telco AIMost telecommunications companies hit the same walls when...",
-      "url": "https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks",
+      "title": "One semantic model, four ways to ask: Bringing governed Power BI data to AI",
+      "summary": "The Power BI semantic model has long been the heart of modern analytics. As natural-language querying becomes a practical way for people to explore data, that model has another role: providing business context to AI. Figure: A gov",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/One-semantic-model-four-ways-to-ask-Bringing-governed-Power-BI/ba-p/5425752",
+      "source": "Microsoft Fabric",
+      "category": "Analytics",
+      "published": "2026-12-15T18:00:00+00:00"
+    },
+    {
+      "title": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
+      "summary": "In Power BI's next chapter , we shared a direction for creating purpose-built experiences grounded in trusted semantic models. Power BI Desktop for Apps brings that idea into an app-building experience: describe what you need, bui",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415",
+      "source": "Microsoft Power BI",
+      "category": "Analytics",
+      "published": "2026-12-15T18:00:00+00:00"
+    },
+    {
+      "title": "Ask don’t wait: four ways organizations are putting Databricks Genie to work",
+      "summary": "Most organizations that invest in Databricks naturally see the earliest returns through their data teams...",
+      "url": "https://www.databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work",
       "source": "Databricks",
       "category": "Analytics",
-      "published": "2026-12-14T17:30:00+00:00"
+      "published": "2026-12-15T13:20:00+00:00"
     },
     {
-      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "summary": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control",
-      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+      "summary": "A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity says pairing a strong AI with a cheap one beats automatic model routers o",
+      "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-14T20:08:32+00:00"
+      "published": "2026-12-15T11:45:18+00:00"
     },
     {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-12-14T20:00:00+00:00"
-    },
-    {
-      "title": "Iceberg path rewriting for OneLake shortcuts (Generally Available)",
-      "summary": "Point Snowflake, PyIceberg, and other Iceberg readers at your existing tables through OneLake shortcuts, with no data copies and no changes to your source files. Your Iceberg tables may already live in Amazon S3, Azure Data Lake S",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Iceberg-path-rewriting-for-OneLake-shortcuts-Generally-Available/ba-p/5464414",
-      "source": "Microsoft Fabric",
+      "title": "Power BI December 2026 Feature Summary",
+      "summary": "Welcome to the December 2026 Power BI Feature Summary! As we close out the year, we’re bringing you another packed month of updates designed to make it easier to build, customize, manage, and deliver insights with Power BI. This m",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242",
+      "source": "Microsoft Power BI",
       "category": "Analytics",
-      "published": "2026-12-14T20:00:00+00:00"
+      "published": "2026-12-15T18:50:48+00:00"
     },
     {
-      "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
-      "summary": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing ",
-      "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+      "summary": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling ",
+      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-14T19:48:19+00:00"
-    },
-    {
-      "title": "Create a User Data Function to publish Business Events from Real-Time hub (Generally Available)",
-      "summary": "Business events are most useful when they represent meaningful application conditions, such as a sales proposal that requires approval, an order that passes validation, or a payment that needs follow-up. With User Data Functions i",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Create-a-User-Data-Function-to-publish-Business-Events-from-Real/ba-p/5410769",
-      "source": "Microsoft Fabric",
-      "category": "Analytics",
-      "published": "2026-12-14T19:00:00+00:00"
+      "published": "2026-12-15T17:31:38+00:00"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "summary": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control",
-      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+      "summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: t",
+      "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-14T20:08:32+00:00"
+      "published": "2026-12-15T19:27:47+00:00"
     },
     {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-12-14T20:00:00+00:00"
-    },
-    {
-      "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
-      "summary": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing ",
-      "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+      "title": "Google opens background Computer Use to free Gemini Mac users",
+      "summary": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and ",
+      "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-14T19:48:19+00:00"
+      "published": "2026-12-15T19:20:13+00:00"
     },
     {
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-14T19:38:11+00:00"
-    },
-    {
-      "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
-      "summary": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning wit",
-      "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+      "title": "Deepseek's newest model beat rivals on hacking performance and price",
+      "summary": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in t",
+      "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-14T18:52:49+00:00"
+      "published": "2026-12-15T18:47:30+00:00"
     },
     {
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "source": "TechCrunch AI",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face",
       "category": "AI",
-      "published": "2026-12-14T17:00:00+00:00"
+      "published": "2026-12-15T18:00:53+00:00"
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI",
+      "category": "AI",
+      "published": "2026-12-15T18:00:00+00:00"
+    },
+    {
+      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+      "summary": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling ",
+      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-15T17:31:38+00:00"
     }
   ],
   "technology_releases": [
+    {
+      "title": "Power BI December 2026 Feature Summary",
+      "summary": "Welcome to the December 2026 Power BI Feature Summary! As we close out the year, we’re bringing you another packed month of updates designed to make it easier to build, customize, manage, and deliver insights with Power BI. This m",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242",
+      "source": "Microsoft Power BI",
+      "category": "Analytics",
+      "published": "2026-12-15T18:50:48+00:00"
+    },
+    {
+      "title": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
+      "summary": "In Power BI's next chapter , we shared a direction for creating purpose-built experiences grounded in trusted semantic models. Power BI Desktop for Apps brings that idea into an app-building experience: describe what you need, bui",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415",
+      "source": "Microsoft Power BI",
+      "category": "Analytics",
+      "published": "2026-12-15T18:00:00+00:00"
+    },
+    {
+      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+      "summary": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling ",
+      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-15T17:31:38+00:00"
+    },
+    {
+      "title": "One stream to many tables: Simplifying event routing with Schema-aware Eventstreams (Preview)",
+      "summary": "If you build streaming pipelines, you've likely encountered streams that carry multiple types of events. An IoT gateway sends thermostat readings, badge scans, and occupancy counts. An order management system emits orders, payment",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/One-stream-to-many-tables-Simplifying-event-routing-with-Schema/ba-p/5466591",
+      "source": "Microsoft Fabric",
+      "category": "Analytics",
+      "published": "2026-12-15T17:00:00+00:00"
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "summary": "",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-15T00:00:00+00:00"
+    },
     {
       "title": "Iceberg path rewriting for OneLake shortcuts (Generally Available)",
       "summary": "Point Snowflake, PyIceberg, and other Iceberg readers at your existing tables through OneLake shortcuts, with no data copies and no changes to your source files. Your Iceberg tables may already live in Amazon S3, Azure Data Lake S",
@@ -108,46 +148,6 @@
       "source": "Microsoft Fabric",
       "category": "Analytics",
       "published": "2026-12-14T20:00:00+00:00"
-    },
-    {
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-14T19:32:28+00:00"
-    },
-    {
-      "title": "Create a User Data Function to publish Business Events from Real-Time hub (Generally Available)",
-      "summary": "Business events are most useful when they represent meaningful application conditions, such as a sales proposal that requires approval, an order that passes validation, or a payment that needs follow-up. With User Data Functions i",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Create-a-User-Data-Function-to-publish-Business-Events-from-Real/ba-p/5410769",
-      "source": "Microsoft Fabric",
-      "category": "Analytics",
-      "published": "2026-12-14T19:00:00+00:00"
-    },
-    {
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-await",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-14T18:32:19+00:00"
-    },
-    {
-      "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
-      "summary": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent.",
-      "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
-      "source": "AWS News",
-      "category": "Cloud",
-      "published": "2026-12-14T16:30:02+00:00"
-    },
-    {
-      "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
-      "summary": "Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster. Despite a big jump in benchmark scores, the model still trails the leading proprietary models by a substantial ma",
-      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-14T16:07:19+00:00"
     }
   ]
 }
