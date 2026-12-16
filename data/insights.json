@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:36:21.602585+00:00",
+  "updated_at": "2026-12-16T09:13:04.889519+00:00",
   "trending": [
     {
       "title": "One semantic model, four ways to ask: Bringing governed Power BI data to AI",
@@ -8,6 +8,30 @@
       "source": "Microsoft Fabric",
       "category": "Analytics",
       "published": "2026-12-15T18:00:00+00:00"
+    },
+    {
+      "title": "Building Databricks’ cross-cloud billing and rating engine",
+      "summary": "Every Databricks customer expects one bill, even when their usage spans AWS, Azure,...",
+      "url": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-16T04:00:00+00:00"
+    },
+    {
+      "title": "How EOS built an AI agent for field service",
+      "summary": "When an EOS machine goes down at a customer site, the fix has often been found before,...",
+      "url": "https://www.databricks.com/blog/how-eos-built-ai-agent-field-service",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-15T20:00:00+00:00"
+    },
+    {
+      "title": "2026 in review: The Microsoft Fabric and Power BI stories that defined the year",
+      "summary": "In 2026, the Microsoft Fabric and Power BI blogs documented a remarkable year of product innovation. From agentic analytics and real-time intelligence to more governed data, modernized integration, and new ways to build applicatio",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/2026-in-review-The-Microsoft-Fabric-and-Power-BI-stories-that/ba-p/5468308",
+      "source": "Microsoft Fabric",
+      "category": "Analytics",
+      "published": "2026-12-15T19:52:49+00:00"
     },
     {
       "title": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
@@ -24,83 +48,75 @@
       "source": "Databricks",
       "category": "Analytics",
       "published": "2026-12-15T13:20:00+00:00"
-    },
-    {
-      "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
-      "summary": "A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity says pairing a strong AI with a cheap one beats automatic model routers o",
-      "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-15T11:45:18+00:00"
-    },
-    {
-      "title": "Power BI December 2026 Feature Summary",
-      "summary": "Welcome to the December 2026 Power BI Feature Summary! As we close out the year, we’re bringing you another packed month of updates designed to make it easier to build, customize, manage, and deliver insights with Power BI. This m",
-      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242",
-      "source": "Microsoft Power BI",
-      "category": "Analytics",
-      "published": "2026-12-15T18:50:48+00:00"
-    },
-    {
-      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
-      "summary": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling ",
-      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-15T17:31:38+00:00"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
-      "summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: t",
-      "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+      "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+      "summary": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as gu",
+      "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-15T19:27:47+00:00"
+      "published": "2026-12-16T09:08:30+00:00"
     },
     {
-      "title": "Google opens background Computer Use to free Gemini Mac users",
-      "summary": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and ",
-      "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-15T23:48:41+00:00"
+    },
+    {
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-15T23:35:00+00:00"
+    },
+    {
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-15T21:34:10+00:00"
+    },
+    {
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-15T20:28:45+00:00"
+    },
+    {
+      "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+      "summary": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted passages cove",
+      "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-15T19:20:13+00:00"
-    },
-    {
-      "title": "Deepseek's newest model beat rivals on hacking performance and price",
-      "summary": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in t",
-      "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-15T18:47:30+00:00"
-    },
-    {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "summary": "",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "Hugging Face",
-      "category": "AI",
-      "published": "2026-12-15T18:00:53+00:00"
-    },
-    {
-      "title": "A more helpful creative agent in Google Flow",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "2026-12-15T18:00:00+00:00"
-    },
-    {
-      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
-      "summary": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling ",
-      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-15T17:31:38+00:00"
+      "published": "2026-12-15T19:56:35+00:00"
     }
   ],
   "technology_releases": [
+    {
+      "title": "Power BI September 2026 Feature Summary",
+      "summary": "As the Power BI, Microsoft Fabric, data, and analytics community gathers in Barcelona for the European Microsoft Fabric + SQL Community Conference, this month is packed with news. From new Copilot and AI experiences to reporting, ",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-September-2026-Feature-Summary/ba-p/5325831",
+      "source": "Microsoft Power BI",
+      "category": "Analytics",
+      "published": "2026-12-15T21:13:54+00:00"
+    },
+    {
+      "title": "Bring your catalog, not your data: How we designed Catalog Federation in Microsoft OneLake (Generally Available)",
+      "summary": "Most organizations don't have one data estate. They have several. Tables live in AWS Glue, Google Cloud Storage and Azure Data Lake Storage, and each estate is governed by a different catalog - Dremio Catalog, AWS Glue Data Catalo",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-your-catalog-not-your-data-How-we-designed-Catalog/ba-p/5464636",
+      "source": "Microsoft Fabric",
+      "category": "Analytics",
+      "published": "2026-12-15T20:00:00+00:00"
+    },
     {
       "title": "Power BI December 2026 Feature Summary",
       "summary": "Welcome to the December 2026 Power BI Feature Summary! As we close out the year, we’re bringing you another packed month of updates designed to make it easier to build, customize, manage, and deliver insights with Power BI. This m",
@@ -132,22 +148,6 @@
       "source": "Microsoft Fabric",
       "category": "Analytics",
       "published": "2026-12-15T17:00:00+00:00"
-    },
-    {
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "summary": "",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "source": "Hugging Face",
-      "category": "AI",
-      "published": "2026-12-15T00:00:00+00:00"
-    },
-    {
-      "title": "Iceberg path rewriting for OneLake shortcuts (Generally Available)",
-      "summary": "Point Snowflake, PyIceberg, and other Iceberg readers at your existing tables through OneLake shortcuts, with no data copies and no changes to your source files. Your Iceberg tables may already live in Amazon S3, Azure Data Lake S",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Iceberg-path-rewriting-for-OneLake-shortcuts-Generally-Available/ba-p/5464414",
-      "source": "Microsoft Fabric",
-      "category": "Analytics",
-      "published": "2026-12-14T20:00:00+00:00"
     }
   ]
 }
