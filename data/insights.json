@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-16T21:09:06.124809+00:00",
+  "updated_at": "2026-12-17T05:59:25.822347+00:00",
   "trending": [
+    {
+      "title": "Why semantic model AI readiness comes first in conversational analytics",
+      "summary": "When I ask business users what they want from AI in Power BI, the answer is usually some version of, “Let me ask a question and get the right number.” To give that answer, Copilot has to resolve choices that a report author normal",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Why-semantic-model-AI-readiness-comes-first-in-conversational/ba-p/5462340",
+      "source": "Microsoft Fabric",
+      "category": "Analytics",
+      "published": "2026-12-16T22:00:00+00:00"
+    },
     {
       "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
       "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
@@ -26,34 +34,58 @@
       "published": "2026-12-15T18:00:00+00:00"
     },
     {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-16T22:01:11+00:00"
+    },
+    {
       "title": "Building Databricks’ cross-cloud billing and rating engine",
       "summary": "Every Databricks customer expects one bill, even when their usage spans AWS, Azure,...",
       "url": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
       "source": "Databricks",
       "category": "Analytics",
       "published": "2026-12-16T04:00:00+00:00"
-    },
-    {
-      "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
-      "summary": "Google Deepmind has launched Gemini Titanium, a specialized AI model for cyber defense. Google says five security researchers used it to find more than 100 previously unknown zero-day vulnerabilities in critical systems within 48 ",
-      "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-16T19:02:15+00:00"
-    },
-    {
-      "title": "How EOS built an AI agent for field service",
-      "summary": "When an EOS machine goes down at a customer site, the fix has often been found before,...",
-      "url": "https://www.databricks.com/blog/how-eos-built-ai-agent-field-service",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-15T20:00:00+00:00"
     }
   ],
   "ai_breakthroughs": [
     {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-17T04:53:24+00:00"
+    },
+    {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-17T01:09:22+00:00"
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-17T00:21:58+00:00"
+    },
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-16T22:01:11+00:00"
+    },
+    {
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
       "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "source": "TechCrunch AI",
       "category": "AI",
@@ -66,41 +98,17 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-16T20:38:07+00:00"
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-12-16T20:03:38+00:00"
-    },
-    {
-      "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
-      "summary": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model's internal activations revealed its intent to cover up the cheati",
-      "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-16T20:00:42+00:00"
-    },
-    {
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-16T19:13:34+00:00"
-    },
-    {
-      "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
-      "summary": "Google Deepmind has launched Gemini Titanium, a specialized AI model for cyber defense. Google says five security researchers used it to find more than 100 previously unknown zero-day vulnerabilities in critical systems within 48 ",
-      "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-16T19:02:15+00:00"
     }
   ],
   "technology_releases": [
+    {
+      "title": "Upcoming Critical PHP Security Release",
+      "summary": "Comments",
+      "url": "https://www.php.net/archive/2026.php",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-16T19:56:01+00:00"
+    },
     {
       "title": "Define the outcome, boundaries, and validation for Project Osmos tasks (Preview)",
       "summary": "A retail company lands orders in a Fabric Lakehouse every night. Finance asks for a daily revenue table that reconciles completed orders. An engineer asks Project Osmos to “clean the orders and build a revenue table.” The task fin",
@@ -140,14 +148,6 @@
       "source": "MIT Technology Review",
       "category": "Emerging",
       "published": "2026-12-16T10:00:00+00:00"
-    },
-    {
-      "title": "Power BI September 2026 Feature Summary",
-      "summary": "As the Power BI, Microsoft Fabric, data, and analytics community gathers in Barcelona for the European Microsoft Fabric + SQL Community Conference, this month is packed with news. From new Copilot and AI experiences to reporting, ",
-      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-September-2026-Feature-Summary/ba-p/5325831",
-      "source": "Microsoft Power BI",
-      "category": "Analytics",
-      "published": "2026-12-15T21:13:54+00:00"
     }
   ]
 }
