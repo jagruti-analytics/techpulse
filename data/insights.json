@@ -1,153 +1,153 @@
 {
-  "updated_at": "2026-12-17T15:08:48.235089+00:00",
+  "updated_at": "2026-12-17T20:36:33.343382+00:00",
   "trending": [
     {
-      "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
-      "summary": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder .",
-      "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-17T09:33:28+00:00"
-    },
-    {
-      "title": "Why semantic model AI readiness comes first in conversational analytics",
-      "summary": "When I ask business users what they want from AI in Power BI, the answer is usually some version of, “Let me ask a question and get the right number.” To give that answer, Copilot has to resolve choices that a report author normal",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Why-semantic-model-AI-readiness-comes-first-in-conversational/ba-p/5462340",
+      "title": "From data silos to OneLake: Wallenius Wilhelmsen's journey from Databricks and Synapse to Microsoft Fabric",
+      "summary": "Co-authors Wallenius Wilhelmsen: Jon Terje Tjønn (Lead Data Architect), Shuang Wu (Data Engineering Lead), Prateek Vadodaria (Data Governance Lead) Microsoft: Anu Venkataraman (Senior Program Manager), Christian Farestveit (Senior",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/From-data-silos-to-OneLake-Wallenius-Wilhelmsen-s-journey-from/ba-p/5468365",
       "source": "Microsoft Fabric",
       "category": "Analytics",
-      "published": "2026-12-16T22:00:00+00:00"
+      "published": "2026-12-17T19:00:00+00:00"
     },
     {
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agent",
-      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-17T14:49:19+00:00"
+      "title": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA",
+      "summary": "Much of an enterprise’s knowledge lives in unstructured documents, from financial...",
+      "url": "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-17T20:00:00+00:00"
     },
     {
-      "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
-      "summary": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50936068",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-17T14:18:13+00:00"
+      "title": "How we upgraded thousands of databases to MySQL 8.4 at Databricks",
+      "summary": "Databricks operates thousands of database instances supporting business-critical OLTP services across 70+ regions on AWS...",
+      "url": "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-17T18:30:00+00:00"
     },
     {
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin givi",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-17T13:30:00+00:00"
-    },
-    {
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-16T19:13:34+00:00"
+      "published": "2026-12-17T18:29:37+00:00"
+    },
+    {
+      "title": "AI for investment research, built on your own data",
+      "summary": "Earnings just printed. The head of research wants to know which holdings moved furthest...",
+      "url": "https://www.databricks.com/blog/ai-investment-research-built-your-own-data",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-17T18:10:00+00:00"
+    },
+    {
+      "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+      "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufact",
+      "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-17T17:41:20+00:00"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
-      "summary": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecesso",
-      "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+      "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+      "summary": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say. The update also adds sup",
+      "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-17T15:06:45+00:00"
+      "published": "2026-12-17T20:02:05+00:00"
     },
     {
-      "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
-      "summary": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-w",
-      "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+      "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+      "summary": "US insurer Allstate attributes weeks of IT disruptions to suspected AI-powered cyberattacks that hit customer service and new business. Meanwhile, a wave of intrusions exploiting a Microsoft IIS vulnerability has affected around 8",
+      "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-17T12:47:00+00:00"
+      "published": "2026-12-17T19:25:53+00:00"
     },
     {
-      "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
-      "summary": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded i",
-      "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+      "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+      "summary": "Anthropic has published hundreds of hypotheses in biology generated by AI agents as part of its \"Claude Conjectures\" program and is offering researchers $120,000 to test them. To come up with the ideas, the agents comb through sci",
+      "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-17T12:03:01+00:00"
+      "published": "2026-12-17T18:39:41+00:00"
     },
     {
-      "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
-      "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live. Duplex 1 does away with strict turn-taking and processes audio, video, and its own speech in parallel. According to Artif",
-      "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
-      "source": "The Decoder",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-17T11:56:38+00:00"
+      "published": "2026-12-17T18:29:37+00:00"
     },
     {
-      "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
-      "summary": "Google is paying $1 billion in an FTC settlement, the largest penalty ever for violating children's online privacy rules in the US. The company will now let schools and parents choose an AI-free version of Google Search. The FTC a",
-      "url": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
-      "source": "The Decoder",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "summary": "Claude can also now live translate a conversation with another person",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-17T10:49:51+00:00"
+      "published": "2026-12-17T18:00:08+00:00"
     },
     {
-      "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
-      "summary": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder .",
-      "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+      "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+      "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufact",
+      "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-17T09:33:28+00:00"
+      "published": "2026-12-17T17:41:20+00:00"
     }
   ],
   "technology_releases": [
     {
-      "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+      "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+      "summary": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say. The update also adds sup",
+      "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-17T20:02:05+00:00"
+    },
+    {
+      "title": "Mojo v1.3.0 Release",
       "summary": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50936068",
+      "url": "https://mojolang.org/releases/v1.3.0/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-17T14:18:13+00:00"
+      "published": "2026-12-17T19:02:31+00:00"
     },
     {
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:",
-      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-17T08:47:35+00:00"
-    },
-    {
-      "title": "Upcoming Critical PHP Security Release",
-      "summary": "Comments",
-      "url": "https://www.php.net/archive/2026.php",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-16T19:56:01+00:00"
-    },
-    {
-      "title": "Define the outcome, boundaries, and validation for Project Osmos tasks (Preview)",
-      "summary": "A retail company lands orders in a Fabric Lakehouse every night. Finance asks for a daily revenue table that reconciles completed orders. An engineer asks Project Osmos to “clean the orders and build a revenue table.” The task fin",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Define-the-outcome-boundaries-and-validation-for-Project-Osmos/ba-p/5462259",
+      "title": "Beyond row counts: Benchmarking Project Osmos (Preview)",
+      "summary": "A pipeline can process every row and still make the wrong decision. It can merge two different customers, fill a review queue with rows nobody can act on, or fail a requirement it was never given. Row counts catch none of these. T",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Beyond-row-counts-Benchmarking-Project-Osmos-Preview/ba-p/5465905",
       "source": "Microsoft Fabric",
       "category": "Analytics",
-      "published": "2026-12-16T17:00:00+00:00"
+      "published": "2026-12-17T18:00:00+00:00"
     },
     {
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier,",
-      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "source": "MIT Technology Review",
-      "category": "Emerging",
-      "published": "2026-12-16T14:10:00+00:00"
+      "title": "Go 1.28 Release Candidate is released",
+      "summary": "Comments",
+      "url": "https://go.dev/doc/go1.28",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-17T17:08:18+00:00"
     },
     {
-      "title": "Introducing Unity Ontology: the open, governed context layer for enterprise AI",
-      "summary": "The gap in enterprise AI isn't model intelligence — it's business context. Models...",
-      "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
-      "source": "Databricks",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "title": "Plan your Fabric governance architecture with policies (Preview)",
+      "summary": "Microsoft Fabric brings data teams and business users together on one platform. As teams adopt its capabilities, administrators need to decide which features and workloads should be available, who can use them, and where. Fabric p",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
+      "source": "Microsoft Fabric",
       "category": "Analytics",
-      "published": "2026-12-16T13:30:12+00:00"
+      "published": "2026-12-17T17:00:00+00:00"
     }
   ]
 }
