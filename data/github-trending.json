@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:36:33.897667+00:00",
+  "updated_at": "2026-12-18T05:30:09.168416+00:00",
   "method": "GitHub search: repositories created in last 21 days, sorted by total stars",
   "repositories": [
     {
@@ -7,7 +7,7 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "language": "Rust",
-      "stars": 31168,
+      "stars": 31533,
       "created_at": "2026-12-02T18:09:07Z"
     },
     {
@@ -15,7 +15,7 @@
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "url": "https://github.com/walidboulanouar/freefall",
       "language": "Python",
-      "stars": 25149,
+      "stars": 26955,
       "created_at": "2026-12-15T00:03:35Z"
     },
     {
@@ -23,7 +23,7 @@
       "description": "Open an app. You're in iOS.",
       "url": "https://github.com/tiann/iDroid",
       "language": "C++",
-      "stars": 15417,
+      "stars": 15701,
       "created_at": "2026-12-09T12:52:57Z"
     },
     {
@@ -31,23 +31,15 @@
       "description": "VODKA \u2014 high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
-      "stars": 13184,
+      "stars": 13434,
       "created_at": "2026-12-06T21:12:44Z"
-    },
-    {
-      "name": "gary23w/f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "language": "Python",
-      "stars": 10428,
-      "created_at": "2026-11-26T17:53:07Z"
     },
     {
       "name": "LewisOrton/tailremote",
       "description": "The fastest remote desktop. 0.5 MB native host (macOS \u00b7 Windows \u00b7 Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
       "url": "https://github.com/LewisOrton/tailremote",
       "language": "C",
-      "stars": 9975,
+      "stars": 10466,
       "created_at": "2026-12-02T11:33:28Z"
     },
     {
@@ -55,7 +47,7 @@
       "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
       "url": "https://github.com/nvdriver/nvdriver",
       "language": "Rust",
-      "stars": 9311,
+      "stars": 9360,
       "created_at": "2026-11-27T20:42:34Z"
     },
     {
@@ -63,7 +55,7 @@
       "description": "Game-Anything: Play Games. Learn Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "language": "JavaScript",
-      "stars": 8208,
+      "stars": 8255,
       "created_at": "2026-12-06T05:12:35Z"
     },
     {
@@ -71,7 +63,7 @@
       "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
       "url": "https://github.com/mxhm11cr/WSM",
       "language": "C++",
-      "stars": 7652,
+      "stars": 7757,
       "created_at": "2026-12-02T08:36:55Z"
     },
     {
@@ -79,24 +71,32 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "language": "Python",
-      "stars": 7366,
+      "stars": 7560,
       "created_at": "2026-12-10T16:25:28Z"
-    },
-    {
-      "name": "RitOnchain/awesome-claude-trading",
-      "description": "Curated list of awesome Claude trading resources.",
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "language": "Python",
-      "stars": 4693,
-      "created_at": "2026-12-08T10:52:45Z"
     },
     {
       "name": "saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "url": "https://github.com/saadkamal/opensky",
       "language": "JavaScript",
-      "stars": 4652,
+      "stars": 5018,
       "created_at": "2026-12-14T22:23:08Z"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "language": "Python",
+      "stars": 4699,
+      "created_at": "2026-12-08T10:52:45Z"
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "language": "Go",
+      "stars": 4657,
+      "created_at": "2026-11-28T10:38:22Z"
     }
   ]
 }

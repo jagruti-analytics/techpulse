@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-17T20:36:33.343382+00:00",
+  "updated_at": "2026-12-18T05:30:08.584381+00:00",
   "trending": [
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-18T01:32:25+00:00"
+    },
     {
       "title": "From data silos to OneLake: Wallenius Wilhelmsen's journey from Databricks and Synapse to Microsoft Fabric",
       "summary": "Co-authors Wallenius Wilhelmsen: Jon Terje Tjønn (Lead Data Architect), Shuang Wu (Data Engineering Lead), Prateek Vadodaria (Data Governance Lead) Microsoft: Anu Venkataraman (Senior Program Manager), Christian Farestveit (Senior",
@@ -8,6 +16,22 @@
       "source": "Microsoft Fabric",
       "category": "Analytics",
       "published": "2026-12-17T19:00:00+00:00"
+    },
+    {
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "summary": "Comments",
+      "url": "https://www.gr.inc/releases/relic",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-18T04:32:10+00:00"
+    },
+    {
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model,",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "source": "GitHub Blog",
+      "category": "Development",
+      "published": "2026-12-17T23:34:10+00:00"
     },
     {
       "title": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA",
@@ -24,33 +48,17 @@
       "source": "Databricks",
       "category": "Analytics",
       "published": "2026-12-17T18:30:00+00:00"
-    },
-    {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-17T18:29:37+00:00"
-    },
-    {
-      "title": "AI for investment research, built on your own data",
-      "summary": "Earnings just printed. The head of research wants to know which holdings moved furthest...",
-      "url": "https://www.databricks.com/blog/ai-investment-research-built-your-own-data",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-17T18:10:00+00:00"
-    },
-    {
-      "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
-      "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufact",
-      "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-17T17:41:20+00:00"
     }
   ],
   "ai_breakthroughs": [
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-18T01:32:25+00:00"
+    },
     {
       "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
       "summary": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say. The update also adds sup",
@@ -90,17 +98,17 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-17T18:00:08+00:00"
-    },
-    {
-      "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
-      "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufact",
-      "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-17T17:41:20+00:00"
     }
   ],
   "technology_releases": [
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-18T01:32:25+00:00"
+    },
     {
       "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
       "summary": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say. The update also adds sup",
@@ -108,14 +116,6 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-17T20:02:05+00:00"
-    },
-    {
-      "title": "Mojo v1.3.0 Release",
-      "summary": "Comments",
-      "url": "https://mojolang.org/releases/v1.3.0/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-17T19:02:31+00:00"
     },
     {
       "title": "Beyond row counts: Benchmarking Project Osmos (Preview)",
