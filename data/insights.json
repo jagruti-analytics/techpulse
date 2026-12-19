@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-19T14:15:41.468362+00:00",
+  "updated_at": "2026-12-19T19:51:40.216662+00:00",
   "trending": [
+    {
+      "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+      "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered ju",
+      "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-19T18:46:58+00:00"
+    },
+    {
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "summary": "Comments",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-19T16:58:16+00:00"
+    },
+    {
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "summary": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen. Pro users in Europe, howeve",
+      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-19T14:30:32+00:00"
+    },
     {
       "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
       "summary": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a s",
@@ -8,14 +32,6 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-19T12:48:12+00:00"
-    },
-    {
-      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-      "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intellig",
-      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-18T18:34:29+00:00"
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -26,31 +42,31 @@
       "published": "2026-12-18T11:30:00+00:00"
     },
     {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-18T23:43:27+00:00"
-    },
-    {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-18T22:19:44+00:00"
-    },
-    {
-      "title": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
-      "summary": "Intelligence is eating software. Every day, we see developers migrate hard-coded...",
-      "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-18T03:17:27+00:00"
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "summary": "Comments",
+      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-19T19:26:41+00:00"
     }
   ],
   "ai_breakthroughs": [
+    {
+      "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+      "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered ju",
+      "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-19T18:46:58+00:00"
+    },
+    {
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "summary": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen. Pro users in Europe, howeve",
+      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-19T14:30:32+00:00"
+    },
     {
       "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
       "summary": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a s",
@@ -82,22 +98,6 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-19T12:04:45+00:00"
-    },
-    {
-      "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
-      "summary": "Neel Nanda, head of Google Deepmind's interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter mo",
-      "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-19T11:09:35+00:00"
-    },
-    {
-      "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
-      "summary": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this time witho",
-      "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-19T08:50:32+00:00"
     }
   ],
   "technology_releases": [
