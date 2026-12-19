@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:34:26.312384+00:00",
+  "updated_at": "2026-12-19T05:21:37.002028+00:00",
   "method": "GitHub search: repositories created in last 21 days, sorted by total stars",
   "repositories": [
     {
@@ -7,7 +7,7 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "language": "Rust",
-      "stars": 32206,
+      "stars": 32465,
       "created_at": "2026-12-02T18:09:07Z"
     },
     {
@@ -15,7 +15,7 @@
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "url": "https://github.com/walidboulanouar/freefall",
       "language": "Python",
-      "stars": 30157,
+      "stars": 31256,
       "created_at": "2026-12-15T00:03:35Z"
     },
     {
@@ -23,7 +23,7 @@
       "description": "Open an app. You're in iOS.",
       "url": "https://github.com/tiann/iDroid",
       "language": "C++",
-      "stars": 16175,
+      "stars": 16413,
       "created_at": "2026-12-09T12:52:57Z"
     },
     {
@@ -31,31 +31,31 @@
       "description": "VODKA \u2014 high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
-      "stars": 13979,
+      "stars": 14179,
       "created_at": "2026-12-06T21:12:44Z"
+    },
+    {
+      "name": "anthropics/rattle",
+      "description": "",
+      "url": "https://github.com/anthropics/rattle",
+      "language": "Rust",
+      "stars": 11509,
+      "created_at": "2026-12-17T15:10:54Z"
     },
     {
       "name": "LewisOrton/tailremote",
       "description": "The fastest remote desktop. 0.5 MB native host (macOS \u00b7 Windows \u00b7 Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
       "url": "https://github.com/LewisOrton/tailremote",
       "language": "C",
-      "stars": 11049,
+      "stars": 11243,
       "created_at": "2026-12-02T11:33:28Z"
-    },
-    {
-      "name": "nvdriver/nvdriver",
-      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-      "url": "https://github.com/nvdriver/nvdriver",
-      "language": "Rust",
-      "stars": 9447,
-      "created_at": "2026-11-27T20:42:34Z"
     },
     {
       "name": "HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "language": "JavaScript",
-      "stars": 8371,
+      "stars": 8409,
       "created_at": "2026-12-06T05:12:35Z"
     },
     {
@@ -63,7 +63,7 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "language": "Python",
-      "stars": 7910,
+      "stars": 7987,
       "created_at": "2026-12-10T16:25:28Z"
     },
     {
@@ -71,7 +71,7 @@
       "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
       "url": "https://github.com/mxhm11cr/WSM",
       "language": "C++",
-      "stars": 7874,
+      "stars": 7906,
       "created_at": "2026-12-02T08:36:55Z"
     },
     {
@@ -79,23 +79,23 @@
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "url": "https://github.com/saadkamal/opensky",
       "language": "JavaScript",
-      "stars": 5603,
+      "stars": 5787,
       "created_at": "2026-12-14T22:23:08Z"
     },
     {
-      "name": "anthropics/rattle",
-      "description": "",
-      "url": "https://github.com/anthropics/rattle",
-      "language": "Rust",
-      "stars": 5128,
-      "created_at": "2026-12-17T15:10:54Z"
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "language": "Python",
+      "stars": 4916,
+      "created_at": "2026-12-11T04:21:45Z"
     },
     {
       "name": "Nwflower/Reims-Go",
       "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
       "url": "https://github.com/Nwflower/Reims-Go",
       "language": "Go",
-      "stars": 4718,
+      "stars": 4747,
       "created_at": "2026-11-28T10:38:22Z"
     }
   ]

@@ -1,9 +1,153 @@
 {
-  "updated_at": "2026-12-18T20:34:25.570651+00:00",
+  "updated_at": "2026-12-19T05:21:36.410773+00:00",
   "ranking_method": "freshness + topic matching + source signal; not verified popularity",
   "articles": [
     {
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "title": "Ask HN: How can one help improve open models?",
+      "summary": "Comments",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-19T03:07:18+00:00"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "summary": "Comments",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-19T01:45:19+00:00"
+    },
+    {
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "summary": "Comments",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-19T01:31:44+00:00"
+    },
+    {
+      "title": "Muse Video 2",
+      "summary": "Comments",
+      "url": "https://dev.meta.ai/models/muse-video",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-19T01:23:13+00:00"
+    },
+    {
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome fo",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-18T23:47:42+00:00"
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-18T23:43:27+00:00"
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "summary": "Comments",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-18T23:17:24+00:00"
+    },
+    {
+      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+      "summary": "Comments",
+      "url": "https://arxiv.org/abs/2612.14168",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-18T23:14:46+00:00"
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to ",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-18T23:04:08+00:00"
+    },
+    {
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "summary": "Comments",
+      "url": "https://arxiv.org/abs/2612.28930",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-18T22:32:29+00:00"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-18T22:19:44+00:00"
+    },
+    {
+      "title": "Immich v4.0",
+      "summary": "Comments",
+      "url": "https://immich.app/blog/v4.0.0-release",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-18T21:51:46+00:00"
+    },
+    {
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "summary": "Comments",
+      "url": "https://portwatch-vi.xyz/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-18T21:47:17+00:00"
+    },
+    {
+      "title": "Muse Glimmer 1.5",
+      "summary": "Comments",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-18T21:24:54+00:00"
+    },
+    {
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "summary": "Comments",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-18T20:56:56+00:00"
+    },
+    {
+      "title": "New versions of CockroachDB are going to be closed source",
+      "summary": "Comments",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-18T20:50:26+00:00"
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-18T20:48:26+00:00"
+    },
+    {
+      "title": "Bongo Cat",
+      "summary": "Comments",
+      "url": "https://bongo.cat/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-18T20:06:49+00:00"
+    },
+    {
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "summary": "Comments",
       "url": "https://github.com/V3sr/chonk.cpp",
       "source": "Hacker News",
@@ -27,14 +171,6 @@
       "published": "2026-12-18T19:00:01+00:00"
     },
     {
-      "title": "M 7.1 – East of Hokkaido, Japan",
-      "summary": "Comments",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-18T18:48:12+00:00"
-    },
-    {
       "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
       "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intellig",
       "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
@@ -49,14 +185,6 @@
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-18T18:20:59+00:00"
-    },
-    {
-      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-      "summary": "Comments",
-      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-18T18:16:57+00:00"
     },
     {
       "title": "Anna's Archive Torrent Swarm Triage",
@@ -211,36 +339,12 @@
       "published": "2026-12-18T14:18:28+00:00"
     },
     {
-      "title": "Contabo got pwned. How bad is it? They'd like to know too",
-      "summary": "Comments",
-      "url": "https://chalmovsky.com/posts/contabo",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-18T14:10:45+00:00"
-    },
-    {
       "title": "Why Tonga Is Betting on Underwater Volcano Power",
       "summary": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation abov",
       "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
       "source": "IEEE Spectrum",
       "category": "Emerging",
       "published": "2026-12-18T14:00:01+00:00"
-    },
-    {
-      "title": "Using Apple's foundation models in Wolfram Language sessions",
-      "summary": "Comments",
-      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-18T13:52:56+00:00"
-    },
-    {
-      "title": "Long Live Anna's Archive",
-      "summary": "Comments",
-      "url": "https://murugappan.com/long-live-annas-archive/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-18T13:33:32+00:00"
     },
     {
       "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
@@ -259,28 +363,12 @@
       "published": "2026-12-18T13:10:00+00:00"
     },
     {
-      "title": "Ask HN: Should HN have its own /meet page?",
-      "summary": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50950472",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-18T12:25:18+00:00"
-    },
-    {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed tod",
       "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-18T12:02:23+00:00"
-    },
-    {
-      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
-      "summary": "Comments",
-      "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-18T12:01:11+00:00"
     },
     {
       "title": "In 2026, we asked what TVs were really doing with our data",
@@ -313,14 +401,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-18T11:37:38+00:00"
-    },
-    {
-      "title": "IP address retention by ISPs approved in Germany",
-      "summary": "Comments",
-      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-18T11:30:32+00:00"
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -371,7 +451,7 @@
       "published": "2026-12-18T10:03:32+00:00"
     },
     {
-      "title": "Why people aren’t always onboard with longevity research",
+      "title": "Why people aren’t always on board with longevity research",
       "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathiz",
       "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
       "source": "MIT Technology Review",
@@ -401,14 +481,6 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-18T08:55:23+00:00"
-    },
-    {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "summary": "Comments",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-18T08:44:07+00:00"
     },
     {
       "title": "How we built Intelligent UI in ChatGPT",
@@ -443,28 +515,12 @@
       "published": "2026-12-18T06:00:54+00:00"
     },
     {
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "summary": "Comments",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-18T05:40:48+00:00"
-    },
-    {
       "title": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
       "summary": "We're excited to announce the general availability of Search Optimization. It speeds...",
       "url": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
       "source": "Databricks",
       "category": "Analytics",
       "published": "2026-12-18T05:30:30+00:00"
-    },
-    {
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "summary": "Comments",
-      "url": "https://github.com/web-casa/divemakeup",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-18T05:30:04+00:00"
     },
     {
       "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
@@ -499,22 +555,6 @@
       "published": "2026-12-18T05:00:13+00:00"
     },
     {
-      "title": "The Hacker News community in your city",
-      "summary": "Comments",
-      "url": "https://meet.hn",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-18T04:55:30+00:00"
-    },
-    {
-      "title": "My first hardware project in Shenzhen",
-      "summary": "Comments",
-      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-18T03:26:32+00:00"
-    },
-    {
       "title": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
       "summary": "Intelligence is eating software. Every day, we see developers migrate hard-coded...",
       "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
@@ -547,9 +587,33 @@
       "published": "2026-12-18T01:02:00+00:00"
     },
     {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
       "title": "Market beyond your means",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-18T00:00:00+00:00"
@@ -611,30 +675,6 @@
       "published": "2026-12-17T22:04:44+00:00"
     },
     {
-      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-      "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlie",
-      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-17T22:00:03+00:00"
-    },
-    {
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced",
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-17T21:56:23+00:00"
-    },
-    {
-      "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
-      "summary": "Comments",
-      "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-17T21:25:56+00:00"
-    },
-    {
       "title": "Mercor acknowledges customers paused projects after security incident",
       "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
       "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
@@ -657,22 +697,6 @@
       "source": "Wired Security",
       "category": "Security",
       "published": "2026-12-17T20:47:10+00:00"
-    },
-    {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "summary": "Comments",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-17T20:44:55+00:00"
-    },
-    {
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "summary": "Comments",
-      "url": "https://blog.magnolia-ca.eu/hello/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-17T20:30:57+00:00"
     },
     {
       "title": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA",
@@ -739,14 +763,6 @@
       "published": "2026-12-17T18:55:47+00:00"
     },
     {
-      "title": "Mistral 5 Nano and Flash",
-      "summary": "Comments",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-17T18:33:57+00:00"
-    },
-    {
       "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
       "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate",
       "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
@@ -796,7 +812,7 @@
     },
     {
       "title": "Claude will now let you trigger tasks and write emails by voice",
-      "summary": "Claude can also now live translate a conversation with another person",
+      "summary": "Claude can also now live translate a conversation with another person.",
       "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
       "source": "TechCrunch AI",
       "category": "AI",
@@ -825,14 +841,6 @@
       "source": "Hugging Face",
       "category": "AI",
       "published": "2026-12-17T17:52:43+00:00"
-    },
-    {
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "summary": "Comments",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-17T17:43:42+00:00"
     },
     {
       "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
@@ -905,14 +913,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-17T14:55:00+00:00"
-    },
-    {
-      "title": "Surprise find of pristine galaxy promises insights into first star formation",
-      "summary": "Comments",
-      "url": "https://www.mpia.de/news/science/2026-12-pristine-galaxy",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-17T14:52:32+00:00"
     },
     {
       "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
@@ -1051,12 +1051,12 @@
       "published": "2026-12-17T07:14:15+00:00"
     },
     {
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "title": "Once a year, millions of marine worms rise from American Samoa's reefs",
       "summary": "Comments",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "url": "https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-17T06:42:36+00:00"
+      "published": "2026-12-17T07:04:24+00:00"
     },
     {
       "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
@@ -1073,22 +1073,6 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-17T04:53:24+00:00"
-    },
-    {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-17T01:09:22+00:00"
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-17T00:21:58+00:00"
     },
     {
       "title": "PerfectTed is making AI everyone’s advantage",
@@ -1113,14 +1097,6 @@
       "source": "Hugging Face",
       "category": "AI",
       "published": "2026-12-17T00:00:00+00:00"
-    },
-    {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-16T22:01:11+00:00"
     },
     {
       "title": "Why semantic model AI readiness comes first in conversational analytics",
@@ -1219,6 +1195,14 @@
       "published": "2026-12-16T16:56:17+00:00"
     },
     {
+      "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
+      "summary": "Comments",
+      "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-16T16:23:24+00:00"
+    },
+    {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "summary": "",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
@@ -1249,6 +1233,14 @@
       "source": "MIT Technology Review",
       "category": "Emerging",
       "published": "2026-12-16T14:00:00+00:00"
+    },
+    {
+      "title": "Solution for Noita's eye messages puzzle",
+      "summary": "Comments",
+      "url": "https://github.com/Amon0x/noita-eyes",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-16T13:52:53+00:00"
     },
     {
       "title": "Modernizing enterprise infrastructure for AI",
@@ -1291,6 +1283,30 @@
       "published": "2026-12-16T11:24:34+00:00"
     },
     {
+      "title": "Ultrasonic Investigations in Shopping Centres (2024)",
+      "summary": "Comments",
+      "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-16T06:12:51+00:00"
+    },
+    {
+      "title": "1970s Houseplants",
+      "summary": "Comments",
+      "url": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-16T02:56:19+00:00"
+    },
+    {
+      "title": "Paper Simulation for Robotics",
+      "summary": "Comments",
+      "url": "https://github.com/leanmcp/papersolver",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-16T01:26:33+00:00"
+    },
+    {
       "title": "How Deutsche Telekom turns conversation into connection",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -1313,6 +1329,14 @@
       "source": "Hugging Face",
       "category": "AI",
       "published": "2026-12-16T00:00:00+00:00"
+    },
+    {
+      "title": "Computing an inverse modulo a power of two",
+      "summary": "Comments",
+      "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-15T21:20:18+00:00"
     },
     {
       "title": "Power BI September 2026 Feature Summary",
@@ -1611,17 +1635,17 @@
       "published": "2026-12-14T00:00:00+00:00"
     },
     {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-14T00:00:00+00:00"
     },
     {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-14T00:00:00+00:00"
@@ -2131,28 +2155,12 @@
       "published": "2026-12-05T09:00:00+00:00"
     },
     {
-      "title": "Expanding AI access for California’s public servants",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-12-04T16:00:00+00:00"
-    },
-    {
       "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
       "summary": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because o",
       "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "source": "IEEE Spectrum",
       "category": "Emerging",
       "published": "2026-12-04T14:00:01+00:00"
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-12-04T00:00:00+00:00"
     },
     {
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -2201,14 +2209,6 @@
       "source": "Google AI",
       "category": "AI",
       "published": "2026-12-03T17:00:00+00:00"
-    },
-    {
-      "title": "How we measure alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-12-03T12:00:00+00:00"
     },
     {
       "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
