@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:51:40.216662+00:00",
+  "updated_at": "2026-12-19T23:06:53.691477+00:00",
   "trending": [
     {
       "title": "OpenAI's AI agents took on more research decisions while humans lost track",
@@ -8,14 +8,6 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-19T18:46:58+00:00"
-    },
-    {
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "summary": "Comments",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-19T16:58:16+00:00"
     },
     {
       "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
@@ -42,15 +34,39 @@
       "published": "2026-12-18T11:30:00+00:00"
     },
     {
-      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "title": "SSHush – a policy-aware SSH agent",
       "summary": "Comments",
-      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "url": "https://sshu.sh/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-19T19:26:41+00:00"
+      "published": "2026-12-19T22:27:57+00:00"
+    },
+    {
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "summary": "Comments",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-19T20:49:45+00:00"
     }
   ],
   "ai_breakthroughs": [
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-19T20:43:28+00:00"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-19T20:05:57+00:00"
+    },
     {
       "title": "OpenAI's AI agents took on more research decisions while humans lost track",
       "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered ju",
@@ -82,25 +98,17 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-19T12:41:16+00:00"
-    },
-    {
-      "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
-      "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 la",
-      "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-19T12:31:48+00:00"
-    },
-    {
-      "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
-      "summary": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during training. The goal is to keep public versions of Claude from getting si",
-      "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-19T12:04:45+00:00"
     }
   ],
   "technology_releases": [
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-19T20:43:28+00:00"
+    },
     {
       "title": "On-premises data gateway December 2026 release",
       "summary": "The December 2026 release of the on-premises data gateway (version 3000.346) continues our commitment to secure, reliable, and accessible connectivity between on-premises data sources and Microsoft Fabric services. This release fo",
@@ -140,14 +148,6 @@
       "source": "Microsoft Fabric",
       "category": "Analytics",
       "published": "2026-12-17T18:00:00+00:00"
-    },
-    {
-      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-17T17:00:00+00:00"
     }
   ]
 }
