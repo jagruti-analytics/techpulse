@@ -1,7 +1,47 @@
 {
-  "updated_at": "2026-12-20T20:08:08.857838+00:00",
+  "updated_at": "2026-12-20T23:39:10.450425+00:00",
   "ranking_method": "freshness + topic matching + source signal; not verified popularity",
   "articles": [
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-20T21:48:42+00:00"
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-20T21:05:06+00:00"
+    },
+    {
+      "title": "An Unneccessary Number of Alphas",
+      "summary": "Comments",
+      "url": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-20T21:04:16+00:00"
+    },
+    {
+      "title": "Iskierka – programming language for synthetic data generation",
+      "summary": "Comments",
+      "url": "https://github.com/wojfil/iskierka",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-20T20:53:11+00:00"
+    },
+    {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "summary": "Comments",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-20T19:52:05+00:00"
+    },
     {
       "title": "3FS: High Performance Distributed Filesystem",
       "summary": "Comments",
@@ -17,6 +57,14 @@
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-20T18:11:16+00:00"
+    },
+    {
+      "title": "What models do when humanity disappears",
+      "summary": "Comments",
+      "url": "https://octopus-os.si/experiments/silent-earth/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-20T18:09:31+00:00"
     },
     {
       "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
@@ -49,14 +97,6 @@
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-20T16:57:50+00:00"
-    },
-    {
-      "title": "It's already too late",
-      "summary": "Comments",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-20T16:41:00+00:00"
     },
     {
       "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
@@ -105,22 +145,6 @@
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-20T15:06:01+00:00"
-    },
-    {
-      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-      "summary": "Comments",
-      "url": "https://github.com/hitxueliang/cancel-without-pain",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-20T14:40:15+00:00"
-    },
-    {
-      "title": "Ask HN: Future of AI?",
-      "summary": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50977135",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-20T14:12:38+00:00"
     },
     {
       "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
@@ -217,14 +241,6 @@
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-20T07:48:49+00:00"
-    },
-    {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "summary": "Comments",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-20T00:59:15+00:00"
     },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -435,6 +451,14 @@
       "published": "2026-12-18T14:51:24+00:00"
     },
     {
+      "title": "Show HN: Which way should your coffee lid hole point?",
+      "summary": "Comments",
+      "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-18T14:41:45+00:00"
+    },
+    {
       "title": "The Snap Specs are a disaster",
       "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. ",
       "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
@@ -467,12 +491,12 @@
       "published": "2026-12-18T14:00:01+00:00"
     },
     {
-      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "title": "What Cosmic Ray Damage Does to Cameras in Space",
       "summary": "Comments",
-      "url": "https://github.com/jordanful/supergif",
+      "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-18T13:13:40+00:00"
+      "published": "2026-12-18T13:48:10+00:00"
     },
     {
       "title": "The Download: Changing Hollywood’s longevity narrative",
@@ -651,14 +675,6 @@
       "published": "2026-12-18T03:17:27+00:00"
     },
     {
-      "title": "Was It Picasso's Work? Is It Yours?",
-      "summary": "Comments",
-      "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-18T02:05:30+00:00"
-    },
-    {
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
       "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
@@ -835,14 +851,6 @@
       "published": "2026-12-17T19:00:00+00:00"
     },
     {
-      "title": "What if the genie helped us experience beauty in code?",
-      "summary": "Comments",
-      "url": "https://newsletter.kentbeck.com/p/human-need-beauty",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-17T18:56:02+00:00"
-    },
-    {
       "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
       "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handl",
       "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
@@ -899,14 +907,6 @@
       "published": "2026-12-17T18:00:31+00:00"
     },
     {
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "summary": "Claude can also now live translate a conversation with another person.",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-17T18:00:08+00:00"
-    },
-    {
       "title": "The Most Underestimated Dataset In Your Data Estate",
       "summary": "A support agent that handles a million conversations a month leaves behind about 1 TB of trace data, roughly 1...",
       "url": "https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate",
@@ -929,14 +929,6 @@
       "source": "Hugging Face",
       "category": "AI",
       "published": "2026-12-17T17:52:43+00:00"
-    },
-    {
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-17T17:42:57+00:00"
     },
     {
       "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
@@ -1019,6 +1011,14 @@
       "published": "2026-12-17T14:24:20+00:00"
     },
     {
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "summary": "Comments",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-17T14:00:17+00:00"
+    },
+    {
       "title": "What artists taught us about creative tools in 2026",
       "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
@@ -1049,14 +1049,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-17T12:57:41+00:00"
-    },
-    {
-      "title": "Battle of Kadesh",
-      "summary": "Comments",
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-17T12:43:59+00:00"
     },
     {
       "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
@@ -1353,6 +1345,14 @@
       "source": "Hugging Face",
       "category": "AI",
       "published": "2026-12-16T00:00:00+00:00"
+    },
+    {
+      "title": "Leo I and Univac I: The Race to Build the First Business Computer",
+      "summary": "Comments",
+      "url": "https://ieeexplore.ieee.org/document/11835877",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-15T21:37:43+00:00"
     },
     {
       "title": "Power BI September 2026 Feature Summary",
