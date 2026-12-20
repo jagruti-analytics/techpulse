@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-20T05:11:16.654471+00:00",
+  "updated_at": "2026-12-20T14:36:19.925850+00:00",
   "trending": [
+    {
+      "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+      "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They ",
+      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-20T13:15:42+00:00"
+    },
+    {
+      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+      "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-languag",
+      "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-20T11:15:08+00:00"
+    },
+    {
+      "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+      "summary": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in macOS, the ",
+      "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-20T10:00:20+00:00"
+    },
+    {
+      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+      "summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, out",
+      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-20T13:58:05+00:00"
+    },
+    {
+      "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+      "summary": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta's ad system. Data sharing is on by default",
+      "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-20T13:38:00+00:00"
+    },
     {
       "title": "OpenAI's AI agents took on more research decisions while humans lost track",
       "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered ju",
@@ -8,96 +48,56 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-19T18:46:58+00:00"
-    },
-    {
-      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "summary": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen. Pro users in Europe, howeve",
-      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-19T14:30:32+00:00"
-    },
-    {
-      "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
-      "summary": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a s",
-      "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-19T12:48:12+00:00"
-    },
-    {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-12-18T11:30:00+00:00"
-    },
-    {
-      "title": "SSHush – a policy-aware SSH agent",
-      "summary": "Comments",
-      "url": "https://sshu.sh/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-19T22:27:57+00:00"
-    },
-    {
-      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-      "summary": "Comments",
-      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-19T20:49:45+00:00"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-19T20:43:28+00:00"
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-19T20:05:57+00:00"
-    },
-    {
-      "title": "OpenAI's AI agents took on more research decisions while humans lost track",
-      "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered ju",
-      "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+      "summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, out",
+      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-19T18:46:58+00:00"
+      "published": "2026-12-20T13:58:05+00:00"
     },
     {
-      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "summary": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen. Pro users in Europe, howeve",
-      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+      "summary": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta's ad system. Data sharing is on by default",
+      "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-19T14:30:32+00:00"
+      "published": "2026-12-20T13:38:00+00:00"
     },
     {
-      "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
-      "summary": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a s",
-      "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+      "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+      "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They ",
+      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-19T12:48:12+00:00"
+      "published": "2026-12-20T13:15:42+00:00"
     },
     {
-      "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
-      "summary": "About a dozen US police departments use the AI system Revelen, which photographs bullet casings with a smartphone and finds links to previous cases in minutes. Labs can take months for the same work. The ATF warns, though, that wh",
-      "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+      "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+      "summary": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and the question of how AI can actually help in healthc",
+      "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-19T12:41:16+00:00"
+      "published": "2026-12-20T11:56:11+00:00"
+    },
+    {
+      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+      "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-languag",
+      "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-20T11:15:08+00:00"
+    },
+    {
+      "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+      "summary": "China's \"World AI Cooperation Organization\" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help training AI models, building language databases, and developing an open",
+      "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-20T10:35:53+00:00"
     }
   ],
   "technology_releases": [
