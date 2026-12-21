@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-20T23:39:10.450425+00:00",
+  "updated_at": "2026-12-21T05:48:09.976395+00:00",
   "trending": [
+    {
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "summary": "Comments",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-21T01:58:31+00:00"
+    },
+    {
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "summary": "Comments",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-21T01:45:19+00:00"
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "summary": "Comments",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-21T01:30:52+00:00"
+    },
     {
       "title": "Maybe your AI setup doesn't need a whole team of agents after all",
       "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They ",
@@ -24,33 +48,17 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-20T10:00:20+00:00"
-    },
-    {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "summary": "\"If it replaces human creativity, then there's a problem.\"",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-20T21:48:42+00:00"
-    },
-    {
-      "title": "What models do when humanity disappears",
-      "summary": "Comments",
-      "url": "https://octopus-os.si/experiments/silent-earth/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-20T18:09:31+00:00"
-    },
-    {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-20T17:26:34+00:00"
     }
   ],
   "ai_breakthroughs": [
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-21T01:00:00+00:00"
+    },
     {
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
       "summary": "\"If it replaces human creativity, then there's a problem.\"",
@@ -90,14 +98,6 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-20T16:03:37+00:00"
-    },
-    {
-      "title": "Tech companies are using terms of service to block independent AI tests",
-      "summary": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 a",
-      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-20T15:54:23+00:00"
     }
   ],
   "technology_releases": [
@@ -108,14 +108,6 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-19T20:43:28+00:00"
-    },
-    {
-      "title": "The next version of Bluetooth will stream video",
-      "summary": "Comments",
-      "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-19T02:13:35+00:00"
     },
     {
       "title": "On-premises data gateway December 2026 release",
@@ -148,6 +140,14 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-18T01:32:25+00:00"
+    },
+    {
+      "title": "Beyond row counts: Benchmarking Project Osmos (Preview)",
+      "summary": "A pipeline can process every row and still make the wrong decision. It can merge two different customers, fill a review queue with rows nobody can act on, or fail a requirement it was never given. Row counts catch none of these. T",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Beyond-row-counts-Benchmarking-Project-Osmos-Preview/ba-p/5465905",
+      "source": "Microsoft Fabric",
+      "category": "Analytics",
+      "published": "2026-12-17T18:00:00+00:00"
     }
   ]
 }
