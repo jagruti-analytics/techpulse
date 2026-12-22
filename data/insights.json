@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:11:11.249375+00:00",
+  "updated_at": "2026-12-22T11:42:20.319221+00:00",
   "trending": [
     {
       "title": "Multi-AI on Databricks: the 2026 models and how to choose",
@@ -34,23 +34,47 @@
       "published": "2026-12-21T18:05:35+00:00"
     },
     {
-      "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
-      "summary": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small language model as their \"daughter,\" and sent out invitations to a virt",
-      "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+      "summary": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending li",
+      "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-21T13:25:04+00:00"
+      "published": "2026-12-22T08:32:23+00:00"
     },
     {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "source": "TechCrunch AI",
+      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+      "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission t",
+      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-21T21:55:48+00:00"
+      "published": "2026-12-22T08:25:09+00:00"
     }
   ],
   "ai_breakthroughs": [
+    {
+      "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+      "summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as m",
+      "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-22T09:40:04+00:00"
+    },
+    {
+      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+      "summary": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending li",
+      "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-22T08:32:23+00:00"
+    },
+    {
+      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+      "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission t",
+      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-22T08:25:09+00:00"
+    },
     {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
@@ -74,41 +98,9 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-21T21:06:47+00:00"
-    },
-    {
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-21T20:14:47+00:00"
-    },
-    {
-      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
-      "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for",
-      "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-21T19:28:37+00:00"
-    },
-    {
-      "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
-      "summary": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn'",
-      "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-21T18:55:59+00:00"
     }
   ],
   "technology_releases": [
-    {
-      "title": "macOS Golden Gate 27.3.1 Released",
-      "summary": "Comments",
-      "url": "https://support.apple.com/en-us/150285",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-21T20:56:46+00:00"
-    },
     {
       "title": "Introducing OpenAI Voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
@@ -148,6 +140,14 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-18T08:00:00+00:00"
+    },
+    {
+      "title": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
+      "summary": "Intelligence is eating software. Every day, we see developers migrate hard-coded...",
+      "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-18T03:17:27+00:00"
     }
   ]
 }
