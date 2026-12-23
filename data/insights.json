@@ -1,56 +1,88 @@
 {
-  "updated_at": "2026-12-23T11:33:22.376383+00:00",
+  "updated_at": "2026-12-23T19:03:22.428083+00:00",
   "trending": [
     {
-      "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-      "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up ",
-      "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-23T11:25:58+00:00"
-    },
-    {
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security,",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-22T14:53:38+00:00"
-    },
-    {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus ",
-      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-22T12:01:04+00:00"
-    },
-    {
-      "title": "Multi-AI on Databricks: the 2026 models and how to choose",
-      "summary": "Multi-AI means using the best model for each job, regardless of which provider builds...",
-      "url": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-21T17:25:00+00:00"
-    },
-    {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T00:28:03+00:00"
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-22T20:43:51+00:00"
+      "published": "2026-12-23T18:51:10+00:00"
+    },
+    {
+      "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
+      "summary": "Comments",
+      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-23T18:20:05+00:00"
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "summary": "Comments",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-23T17:46:50+00:00"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-23T16:43:29+00:00"
+    },
+    {
+      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+      "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps ",
+      "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-23T15:45:06+00:00"
+    },
+    {
+      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+      "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a ",
+      "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-23T12:10:16+00:00"
     }
   ],
   "ai_breakthroughs": [
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-23T18:51:10+00:00"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-23T16:43:29+00:00"
+    },
+    {
+      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+      "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps ",
+      "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-23T15:45:06+00:00"
+    },
+    {
+      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+      "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a ",
+      "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-23T12:10:16+00:00"
+    },
     {
       "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
       "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up ",
@@ -66,38 +98,6 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-23T08:35:56+00:00"
-    },
-    {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-22T21:13:30+00:00"
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-22T20:43:51+00:00"
-    },
-    {
-      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
-      "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early ",
-      "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-22T19:28:55+00:00"
-    },
-    {
-      "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
-      "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead ",
-      "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-22T19:11:10+00:00"
     }
   ],
   "technology_releases": [
