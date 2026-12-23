@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:24:07.763743+00:00",
+  "updated_at": "2026-12-23T00:31:29.963515+00:00",
   "trending": [
     {
       "title": "Bringing real-time security oversight to AI agents",
@@ -34,23 +34,47 @@
       "published": "2026-12-21T17:25:00+00:00"
     },
     {
-      "title": "You probably want to train your own decision model",
-      "summary": "Comments",
-      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-22T16:53:20+00:00"
-    },
-    {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "title": "AI agents are asking questions about their consciousness",
+      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-22T16:41:50+00:00"
+      "published": "2026-12-22T20:43:51+00:00"
+    },
+    {
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early ",
+      "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-22T19:28:55+00:00"
     }
   ],
   "ai_breakthroughs": [
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-22T21:13:30+00:00"
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-22T20:43:51+00:00"
+    },
+    {
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early ",
+      "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-22T19:28:55+00:00"
+    },
     {
       "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
       "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead ",
@@ -74,33 +98,17 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-22T16:41:50+00:00"
-    },
-    {
-      "title": "Anthropic filters out select training data that could turn Claude against the company",
-      "summary": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filte",
-      "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-22T14:47:18+00:00"
-    },
-    {
-      "title": "Amazon opens its product catalog to AI assistant Instinct",
-      "summary": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget ",
-      "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-22T14:16:48+00:00"
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-12-22T14:02:46+00:00"
     }
   ],
   "technology_releases": [
+    {
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist J",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-22T22:54:35+00:00"
+    },
     {
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
       "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Soc",
@@ -118,36 +126,28 @@
       "published": "2026-12-22T12:01:04+00:00"
     },
     {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-22T12:00:00+00:00"
+    },
+    {
+      "title": "Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno",
+      "summary": "Comments",
+      "url": "https://github.com/Prestical/BreadPilot",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-21T19:21:41+00:00"
+    },
+    {
       "title": "Introducing OpenAI Voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "url": "https://openai.com/index/voyager",
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-21T14:00:00+00:00"
-    },
-    {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-12-21T00:00:00+00:00"
-    },
-    {
-      "title": "Ruby 4.1 is the most memory efficient version of Ruby",
-      "summary": "Comments",
-      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-20T10:44:30+00:00"
-    },
-    {
-      "title": "On-premises data gateway December 2026 release",
-      "summary": "The December 2026 release of the on-premises data gateway (version 3000.346) continues our commitment to secure, reliable, and accessible connectivity between on-premises data sources and Microsoft Fabric services. This release fo",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-premises-data-gateway-December-2026-release/ba-p/5468677",
-      "source": "Microsoft Fabric",
-      "category": "Analytics",
-      "published": "2026-12-18T15:00:00+00:00"
     }
   ]
 }
