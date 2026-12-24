@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:03:23.011992+00:00",
+  "updated_at": "2026-12-24T00:26:51.258425+00:00",
   "method": "GitHub search: repositories created in last 21 days, sorted by total stars",
   "repositories": [
     {
@@ -7,23 +7,15 @@
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "url": "https://github.com/walidboulanouar/freefall",
       "language": "Python",
-      "stars": 41435,
+      "stars": 41610,
       "created_at": "2026-12-15T00:03:35Z"
-    },
-    {
-      "name": "wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "language": "Rust",
-      "stars": 36740,
-      "created_at": "2026-12-02T18:09:07Z"
     },
     {
       "name": "anthropics/rattle",
       "description": "",
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
-      "stars": 32267,
+      "stars": 32409,
       "created_at": "2026-12-17T15:10:54Z"
     },
     {
@@ -31,7 +23,7 @@
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "url": "https://github.com/the-shop/mitnc",
       "language": "Open source",
-      "stars": 23331,
+      "stars": 23450,
       "created_at": "2026-12-19T13:24:49Z"
     },
     {
@@ -39,23 +31,15 @@
       "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
       "url": "https://github.com/tiann/iDroid",
       "language": "C++",
-      "stars": 19762,
+      "stars": 19856,
       "created_at": "2026-12-09T12:52:57Z"
-    },
-    {
-      "name": "LewisOrton/tailremote",
-      "description": "The fastest remote desktop. 0.5 MB native host (macOS \u00b7 Windows \u00b7 Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-      "url": "https://github.com/LewisOrton/tailremote",
-      "language": "C",
-      "stars": 14713,
-      "created_at": "2026-12-02T11:33:28Z"
     },
     {
       "name": "jonathanmuller/NoModem",
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
-      "stars": 10969,
+      "stars": 11033,
       "created_at": "2026-12-17T08:51:46Z"
     },
     {
@@ -63,7 +47,7 @@
       "description": "Game-Anything: Play Games. Learn Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "language": "JavaScript",
-      "stars": 9139,
+      "stars": 9146,
       "created_at": "2026-12-06T05:12:35Z"
     },
     {
@@ -71,32 +55,48 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "language": "Python",
-      "stars": 8507,
+      "stars": 8530,
       "created_at": "2026-12-10T16:25:28Z"
-    },
-    {
-      "name": "mxhm11cr/WSM",
-      "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/W",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "language": "C++",
-      "stars": 8337,
-      "created_at": "2026-12-02T08:36:55Z"
-    },
-    {
-      "name": "ACE-Music/ACE-Music-V1-Flash",
-      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "language": "Python",
-      "stars": 7900,
-      "created_at": "2026-12-11T04:21:45Z"
     },
     {
       "name": "saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "url": "https://github.com/saadkamal/opensky",
       "language": "JavaScript",
-      "stars": 7800,
+      "stars": 7846,
       "created_at": "2026-12-14T22:23:08Z"
+    },
+    {
+      "name": "anomalyco/blood",
+      "description": "A stupidly fast language for building anything.",
+      "url": "https://github.com/anomalyco/blood",
+      "language": "C",
+      "stars": 7373,
+      "created_at": "2026-12-12T01:26:58Z"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "url": "https://github.com/azakhary/humanoit",
+      "language": "JavaScript",
+      "stars": 7224,
+      "created_at": "2026-12-15T16:09:30Z"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "language": "Python",
+      "stars": 6720,
+      "created_at": "2026-12-11T04:21:45Z"
+    },
+    {
+      "name": "sai2fast/zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "url": "https://github.com/sai2fast/zword",
+      "language": "Rust",
+      "stars": 6111,
+      "created_at": "2026-12-07T06:58:03Z"
     }
   ]
 }
