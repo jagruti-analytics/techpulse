@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-24T11:36:21.246074+00:00",
+  "updated_at": "2026-12-24T18:50:39.555144+00:00",
   "trending": [
+    {
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too.",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-24T14:06:20+00:00"
+    },
+    {
+      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-24T11:46:27+00:00"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "Comments",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-24T11:33:09+00:00"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-22T14:02:46+00:00"
+    },
+    {
+      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made awa",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-24T16:02:30+00:00"
+    },
     {
       "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
       "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves ",
@@ -8,49 +48,33 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-23T20:23:10+00:00"
-    },
-    {
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "summary": "Comments",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T19:56:25+00:00"
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier la",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-23T18:51:10+00:00"
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-23T18:12:10+00:00"
-    },
-    {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "summary": "Comments",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T17:46:50+00:00"
-    },
-    {
-      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-      "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in a",
-      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-24T11:23:16+00:00"
     }
   ],
   "ai_breakthroughs": [
+    {
+      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+      "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code re",
+      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-24T15:01:33+00:00"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-24T15:00:00+00:00"
+    },
+    {
+      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-24T11:46:27+00:00"
+    },
     {
       "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
       "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in a",
@@ -74,30 +98,6 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-23T22:19:38+00:00"
-    },
-    {
-      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-      "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves ",
-      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-23T20:23:10+00:00"
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier la",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-23T18:51:10+00:00"
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-23T18:12:10+00:00"
     }
   ],
   "technology_releases": [
