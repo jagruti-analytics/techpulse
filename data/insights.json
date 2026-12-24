@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-24T00:26:50.767668+00:00",
+  "updated_at": "2026-12-24T11:36:21.246074+00:00",
   "trending": [
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-12-22T14:02:46+00:00"
-    },
-    {
-      "title": "Ono-Sendai Model 7",
-      "summary": "Comments",
-      "url": "https://runbeyondreality.com/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T23:06:06+00:00"
-    },
     {
       "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
       "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves ",
@@ -34,23 +18,55 @@
       "published": "2026-12-23T19:56:25+00:00"
     },
     {
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "summary": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T19:26:21+00:00"
-    },
-    {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier la",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-23T18:51:10+00:00"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-23T18:12:10+00:00"
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "summary": "Comments",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-23T17:46:50+00:00"
+    },
+    {
+      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+      "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in a",
+      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-24T11:23:16+00:00"
     }
   ],
   "ai_breakthroughs": [
+    {
+      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+      "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in a",
+      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-24T11:23:16+00:00"
+    },
+    {
+      "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+      "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause",
+      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-24T09:55:58+00:00"
+    },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
@@ -76,28 +92,12 @@
       "published": "2026-12-23T18:51:10+00:00"
     },
     {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-23T16:43:29+00:00"
-    },
-    {
-      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-      "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps ",
-      "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-23T15:45:06+00:00"
-    },
-    {
-      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
-      "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a ",
-      "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-23T12:10:16+00:00"
+      "published": "2026-12-23T18:12:10+00:00"
     }
   ],
   "technology_releases": [
