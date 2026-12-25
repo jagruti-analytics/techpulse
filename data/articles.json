@@ -1,14 +1,150 @@
 {
-  "updated_at": "2026-12-25T00:18:58.024061+00:00",
+  "updated_at": "2026-12-25T11:36:02.433671+00:00",
   "ranking_method": "freshness + topic matching + source signal; not verified popularity",
   "articles": [
     {
-      "title": "Ombrine – a web browser written from scratch in Go",
+      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+      "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most",
+      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-25T10:15:53+00:00"
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It ke",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-25T10:01:01+00:00"
+    },
+    {
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "source": "MIT Technology Review",
+      "category": "Emerging",
+      "published": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+      "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's",
+      "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-25T09:20:41+00:00"
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by securi",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-25T09:15:38+00:00"
+    },
+    {
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+      "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail ",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-25T08:00:10+00:00"
+    },
+    {
+      "title": "CollectWise (YC F24) Is Hiring",
       "summary": "Comments",
-      "url": "https://github.com/ombrine/ombrine",
+      "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-24T22:37:23+00:00"
+      "published": "2026-12-25T07:01:20+00:00"
+    },
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-25T06:53:34+00:00"
+    },
+    {
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "summary": "Comments",
+      "url": "https://regolith-desktop.com/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T06:44:12+00:00"
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yest",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-25T06:09:38+00:00"
+    },
+    {
+      "title": "Evenlab, a new color space",
+      "summary": "Comments",
+      "url": "https://meetevenlab.vercel.app/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T05:54:30+00:00"
+    },
+    {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 202",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-25T05:46:28+00:00"
+    },
+    {
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "summary": "Comments",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T05:34:38+00:00"
+    },
+    {
+      "title": "Windows 3.1 source code from OS/2 leaked",
+      "summary": "Comments",
+      "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T04:43:34+00:00"
+    },
+    {
+      "title": "Anacron was backdoored, what now",
+      "summary": "Comments",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T03:05:17+00:00"
+    },
+    {
+      "title": "What's New in Ruby 4.1",
+      "summary": "Comments",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T02:58:54+00:00"
+    },
+    {
+      "title": "Zerotier Data Security Incident",
+      "summary": "Comments",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T02:49:27+00:00"
+    },
+    {
+      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+      "summary": "Comments",
+      "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T01:04:56+00:00"
     },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -17,14 +153,6 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-24T22:32:42+00:00"
-    },
-    {
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "summary": "Comments",
-      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T21:58:46+00:00"
     },
     {
       "title": "A full 0-click AirDrop chain from a TLS bug",
@@ -43,14 +171,6 @@
       "published": "2026-12-24T20:40:16+00:00"
     },
     {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "summary": "Comments",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T20:02:13+00:00"
-    },
-    {
       "title": "Backdoor in upstream anacron since Dec 2025",
       "summary": "Comments",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
@@ -59,20 +179,12 @@
       "published": "2026-12-24T19:48:05+00:00"
     },
     {
-      "title": "An Ode to Header Files",
+      "title": "An Ode to Header Files (2025)",
       "summary": "Comments",
       "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-24T18:33:57+00:00"
-    },
-    {
-      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
-      "summary": "Comments",
-      "url": "https://github.com/margelo/nitro-ui",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T18:29:22+00:00"
     },
     {
       "title": "The App Store and the end of software scarcity",
@@ -219,20 +331,20 @@
       "published": "2026-12-24T11:23:16+00:00"
     },
     {
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "summary": "Comments",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-24T11:07:04+00:00"
+    },
+    {
       "title": "I built a live commentator for my kids' table hockey game",
       "summary": "Comments",
       "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-24T10:33:33+00:00"
-    },
-    {
-      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-      "summary": "Comments",
-      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T10:20:46+00:00"
     },
     {
       "title": "AI is giving people an extreme case of future shock",
@@ -283,14 +395,6 @@
       "published": "2026-12-24T08:50:06+00:00"
     },
     {
-      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-      "summary": "Comments",
-      "url": "https://wikimile.com/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T07:51:17+00:00"
-    },
-    {
       "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
       "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signe",
       "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
@@ -313,14 +417,6 @@
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-24T03:58:11+00:00"
-    },
-    {
-      "title": "A surgery could help prosthetics feel like a natural extension of the body",
-      "summary": "Comments",
-      "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T00:09:53+00:00"
     },
     {
       "title": "The hard problem of consciousness doesn't correlate with anything",
@@ -467,14 +563,6 @@
       "published": "2026-12-23T16:00:00+00:00"
     },
     {
-      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-      "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps ",
-      "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-23T15:45:06+00:00"
-    },
-    {
       "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
       "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory y",
       "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
@@ -483,28 +571,12 @@
       "published": "2026-12-23T15:43:25+00:00"
     },
     {
-      "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
-      "summary": "Comments",
-      "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T15:29:43+00:00"
-    },
-    {
       "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
       "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and",
       "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-23T15:29:06+00:00"
-    },
-    {
-      "title": "Coding agents can pause their own work to rewrite the software that runs them",
-      "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it s",
-      "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-23T15:06:09+00:00"
     },
     {
       "title": "I spent three months investigating Pangram's false positives",
@@ -577,14 +649,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-23T12:16:48+00:00"
-    },
-    {
-      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
-      "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a ",
-      "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-23T12:10:16+00:00"
     },
     {
       "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
@@ -667,28 +731,12 @@
       "published": "2026-12-23T08:06:55+00:00"
     },
     {
-      "title": "How Paul Dirac Discovered His Famous Equation",
-      "summary": "Comments",
-      "url": "https://physicsespresso.substack.com/p/how-paul-dirac-discovered-his-famous",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T07:04:44+00:00"
-    },
-    {
       "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
       "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
       "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
       "source": "Wired Security",
       "category": "Security",
       "published": "2026-12-23T07:00:00+00:00"
-    },
-    {
-      "title": "Ask HN: Anyone here run A/B tests in physical stores?",
-      "summary": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51018893",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T05:48:59+00:00"
     },
     {
       "title": "Animating worlds",
@@ -963,14 +1011,6 @@
       "published": "2026-12-21T19:30:00+00:00"
     },
     {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—o",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "MIT Technology Review",
-      "category": "Emerging",
-      "published": "2026-12-21T19:26:41+00:00"
-    },
-    {
       "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
       "summary": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings. Geographical bounda",
       "url": "https://spectrum.ieee.org/career",
@@ -985,22 +1025,6 @@
       "source": "Databricks",
       "category": "Analytics",
       "published": "2026-12-21T18:59:19+00:00"
-    },
-    {
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested ",
-      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-21T18:53:31+00:00"
-    },
-    {
-      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-      "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the target",
-      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-21T18:33:29+00:00"
     },
     {
       "title": "Another AI employee leaves Google over frontier pacing concerns",
@@ -1019,14 +1043,6 @@
       "published": "2026-12-21T18:12:39+00:00"
     },
     {
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack",
-      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-21T18:09:44+00:00"
-    },
-    {
       "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
       "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
       "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
@@ -1041,14 +1057,6 @@
       "source": "Databricks",
       "category": "Analytics",
       "published": "2026-12-21T18:00:00+00:00"
-    },
-    {
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor K",
-      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-21T17:56:57+00:00"
     },
     {
       "title": "Proton takes on Google Translate with a privacy-focused translation service",
@@ -1113,14 +1121,6 @@
       "source": "Google AI",
       "category": "AI",
       "published": "2026-12-21T16:00:00+00:00"
-    },
-    {
-      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A jo",
-      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-21T15:10:41+00:00"
     },
     {
       "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
