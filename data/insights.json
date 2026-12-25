@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:36:02.433671+00:00",
+  "updated_at": "2026-12-25T18:46:13.446461+00:00",
   "trending": [
     {
       "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
@@ -26,31 +26,47 @@
       "published": "2026-12-25T08:00:10+00:00"
     },
     {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The address",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-25T18:28:52+00:00"
+    },
+    {
+      "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
+      "summary": "Comments",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T17:48:18+00:00"
+    },
+    {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-24T22:32:42+00:00"
-    },
-    {
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too.",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-24T14:06:20+00:00"
-    },
-    {
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed",
-      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-25T06:53:34+00:00"
     }
   ],
   "ai_breakthroughs": [
+    {
+      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+      "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people wi",
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-25T14:43:05+00:00"
+    },
+    {
+      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+      "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutra",
+      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-25T14:32:20+00:00"
+    },
     {
       "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
       "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most",
@@ -82,32 +98,24 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-24T22:32:42+00:00"
-    },
-    {
-      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-      "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code re",
-      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-24T15:01:33+00:00"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-24T15:00:00+00:00"
     }
   ],
   "technology_releases": [
     {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist J",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-22T22:54:35+00:00"
+      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "summary": "Comments",
+      "url": "https://github.com/ErikHellman/kiri/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T17:15:56+00:00"
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection c",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-25T15:53:47+00:00"
     },
     {
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
@@ -140,14 +148,6 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-21T14:00:00+00:00"
-    },
-    {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-12-21T00:00:00+00:00"
     }
   ]
 }

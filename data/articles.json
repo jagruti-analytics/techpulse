@@ -1,7 +1,255 @@
 {
-  "updated_at": "2026-12-25T11:36:02.433671+00:00",
+  "updated_at": "2026-12-25T18:46:13.446461+00:00",
   "ranking_method": "freshness + topic matching + source signal; not verified popularity",
   "articles": [
+    {
+      "title": "Merry Christmas from the Rietta Family",
+      "summary": "Comments",
+      "url": "https://rietta.com/blog/merry-christmas-2026/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T18:35:20+00:00"
+    },
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The address",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-25T18:28:52+00:00"
+    },
+    {
+      "title": "Challenging projects every programmer should try (2019)",
+      "summary": "Comments",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T18:26:27+00:00"
+    },
+    {
+      "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+      "summary": "Comments",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T18:01:56+00:00"
+    },
+    {
+      "title": "Chronos – Can you tell when a video was recorded from the hum in the room?",
+      "summary": "Comments",
+      "url": "https://www.tomdco.com/projects/chronos",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T18:00:57+00:00"
+    },
+    {
+      "title": "What Makes a Quantum Programming Language?",
+      "summary": "Comments",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T17:59:16+00:00"
+    },
+    {
+      "title": "Is Your API Latin or Mandarin?",
+      "summary": "Comments",
+      "url": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T17:56:10+00:00"
+    },
+    {
+      "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
+      "summary": "Comments",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T17:48:18+00:00"
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that the",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-25T17:19:21+00:00"
+    },
+    {
+      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "summary": "Comments",
+      "url": "https://github.com/ErikHellman/kiri/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T17:15:56+00:00"
+    },
+    {
+      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "summary": "Comments",
+      "url": "https://microsprite.com/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T17:03:56+00:00"
+    },
+    {
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "summary": "Comments",
+      "url": "https://rejigged.app/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T16:49:28+00:00"
+    },
+    {
+      "title": "Christmas HN Edition?",
+      "summary": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51050983",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T16:21:43+00:00"
+    },
+    {
+      "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+      "summary": "Comments",
+      "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T16:13:28+00:00"
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection c",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-25T15:53:47+00:00"
+    },
+    {
+      "title": "Inference Cooperative is AI under users' control",
+      "summary": "Comments",
+      "url": "https://docs.inference.coop/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T15:49:54+00:00"
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "summary": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T15:34:21+00:00"
+    },
+    {
+      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+      "summary": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51050386",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T15:19:36+00:00"
+    },
+    {
+      "title": "Found a backdoor on my NixOS laptop",
+      "summary": "Comments",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T14:59:10+00:00"
+    },
+    {
+      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+      "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people wi",
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-25T14:43:05+00:00"
+    },
+    {
+      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+      "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutra",
+      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-25T14:32:20+00:00"
+    },
+    {
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "summary": "Comments",
+      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T14:24:43+00:00"
+    },
+    {
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "summary": "Comments",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T14:05:26+00:00"
+    },
+    {
+      "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+      "summary": "Comments",
+      "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T14:00:12+00:00"
+    },
+    {
+      "title": "The Grug Brained Developer (2022)",
+      "summary": "Comments",
+      "url": "https://grugbrain.dev/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T13:35:44+00:00"
+    },
+    {
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-25T13:00:00+00:00"
+    },
+    {
+      "title": "France suspends online fine payments after ANSSI confirms compromise",
+      "summary": "Comments",
+      "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T12:52:34+00:00"
+    },
+    {
+      "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+      "summary": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51048950",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T12:47:03+00:00"
+    },
+    {
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "summary": "Comments",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T12:45:18+00:00"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being wil",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-25T12:00:00+00:00"
+    },
+    {
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "summary": "Comments",
+      "url": "https://japan.kfc.co.jp/news_release/8208",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T11:12:12+00:00"
+    },
     {
       "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
       "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most",
@@ -67,28 +315,12 @@
       "published": "2026-12-25T06:53:34+00:00"
     },
     {
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "summary": "Comments",
-      "url": "https://regolith-desktop.com/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T06:44:12+00:00"
-    },
-    {
       "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
       "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yest",
       "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-25T06:09:38+00:00"
-    },
-    {
-      "title": "Evenlab, a new color space",
-      "summary": "Comments",
-      "url": "https://meetevenlab.vercel.app/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T05:54:30+00:00"
     },
     {
       "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
@@ -107,14 +339,6 @@
       "published": "2026-12-25T05:34:38+00:00"
     },
     {
-      "title": "Windows 3.1 source code from OS/2 leaked",
-      "summary": "Comments",
-      "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T04:43:34+00:00"
-    },
-    {
       "title": "Anacron was backdoored, what now",
       "summary": "Comments",
       "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
@@ -131,22 +355,6 @@
       "published": "2026-12-25T02:58:54+00:00"
     },
     {
-      "title": "Zerotier Data Security Incident",
-      "summary": "Comments",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T02:49:27+00:00"
-    },
-    {
-      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
-      "summary": "Comments",
-      "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T01:04:56+00:00"
-    },
-    {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -155,52 +363,12 @@
       "published": "2026-12-24T22:32:42+00:00"
     },
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "summary": "Comments",
-      "url": "https://calif.io/research/airdrop",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T21:42:31+00:00"
-    },
-    {
-      "title": "Roc is sans-io",
-      "summary": "Comments",
-      "url": "https://arjunbajaj.com/roc-is-sans-io/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T20:40:16+00:00"
-    },
-    {
       "title": "Backdoor in upstream anacron since Dec 2025",
       "summary": "Comments",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-24T19:48:05+00:00"
-    },
-    {
-      "title": "An Ode to Header Files (2025)",
-      "summary": "Comments",
-      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T18:33:57+00:00"
-    },
-    {
-      "title": "The App Store and the end of software scarcity",
-      "summary": "Comments",
-      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T17:56:56+00:00"
-    },
-    {
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "summary": "Comments",
-      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T17:05:01+00:00"
     },
     {
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
@@ -217,22 +385,6 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-24T16:01:28+00:00"
-    },
-    {
-      "title": "Tell HN: Merry Christmas",
-      "summary": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T15:58:26+00:00"
-    },
-    {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "summary": "Comments",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T15:42:51+00:00"
     },
     {
       "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
@@ -299,14 +451,6 @@
       "published": "2026-12-24T11:46:27+00:00"
     },
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "Comments",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T11:33:09+00:00"
-    },
-    {
       "title": "The FCC is retroactively banning ‘DJI white-label’ products",
       "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, ",
       "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
@@ -315,36 +459,12 @@
       "published": "2026-12-24T11:27:03+00:00"
     },
     {
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "summary": "Comments",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T11:23:22+00:00"
-    },
-    {
       "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
       "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in a",
       "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-24T11:23:16+00:00"
-    },
-    {
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "summary": "Comments",
-      "url": "https://mackgrenfell.com/berlin-wall",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T11:07:04+00:00"
-    },
-    {
-      "title": "I built a live commentator for my kids' table hockey game",
-      "summary": "Comments",
-      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T10:33:33+00:00"
     },
     {
       "title": "AI is giving people an extreme case of future shock",
@@ -387,14 +507,6 @@
       "published": "2026-12-24T09:24:16+00:00"
     },
     {
-      "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
-      "summary": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech. Users can control timing and volume right in the prom",
-      "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-24T08:50:06+00:00"
-    },
-    {
       "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
       "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signe",
       "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
@@ -411,52 +523,12 @@
       "published": "2026-12-24T05:48:28+00:00"
     },
     {
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "summary": "Comments",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T03:58:11+00:00"
-    },
-    {
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "summary": "Comments",
-      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T23:50:16+00:00"
-    },
-    {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-23T22:19:38+00:00"
-    },
-    {
-      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "summary": "Comments",
-      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T20:50:59+00:00"
-    },
-    {
-      "title": "Show HN: Say Sans – see how English sounds",
-      "summary": "Comments",
-      "url": "https://adam.am/saysans/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T20:34:29+00:00"
-    },
-    {
-      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-      "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves ",
-      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-23T20:23:10+00:00"
     },
     {
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
@@ -489,14 +561,6 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-23T18:12:10+00:00"
-    },
-    {
-      "title": "Shellvetica",
-      "summary": "Comments",
-      "url": "https://eieio.games/shellvetica/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T17:13:48+00:00"
     },
     {
       "title": "The problem with crop-based jet fuel",
@@ -577,14 +641,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-23T15:29:06+00:00"
-    },
-    {
-      "title": "I spent three months investigating Pangram's false positives",
-      "summary": "Comments",
-      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T14:39:11+00:00"
     },
     {
       "title": "Guarding the Planet from Solar Storms",
@@ -691,14 +747,6 @@
       "published": "2026-12-23T10:39:56+00:00"
     },
     {
-      "title": "Cutting files is a broken abstraction",
-      "summary": "Comments",
-      "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T10:29:11+00:00"
-    },
-    {
       "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
       "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database co",
       "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
@@ -753,14 +801,6 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-23T00:00:00+00:00"
-    },
-    {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist J",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-22T22:54:35+00:00"
     },
     {
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -851,14 +891,6 @@
       "published": "2026-12-22T14:53:38+00:00"
     },
     {
-      "title": "Cheap stuff that doesn’t suck, take 4",
-      "summary": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds ",
-      "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-22T14:44:11+00:00"
-    },
-    {
       "title": "Bringing real-time security oversight to AI agents",
       "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
@@ -945,30 +977,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-22T07:33:08+00:00"
-    },
-    {
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBack",
-      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-22T02:39:40+00:00"
-    },
-    {
-      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The camp",
-      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-22T02:28:11+00:00"
-    },
-    {
-      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform",
-      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-22T02:26:28+00:00"
     },
     {
       "title": "Opening an OpenAI Office in Canada",
@@ -1129,14 +1137,6 @@
       "source": "IEEE Spectrum",
       "category": "Emerging",
       "published": "2026-12-21T15:00:02+00:00"
-    },
-    {
-      "title": "Getting Started with Open Models",
-      "summary": "Comments",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-21T14:59:51+00:00"
     },
     {
       "title": "Companies Race to Make Their Cochlear Implants Invisible",
