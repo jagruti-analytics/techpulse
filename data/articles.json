@@ -1,7 +1,63 @@
 {
-  "updated_at": "2026-12-24T18:50:39.555144+00:00",
+  "updated_at": "2026-12-25T00:18:58.024061+00:00",
   "ranking_method": "freshness + topic matching + source signal; not verified popularity",
   "articles": [
+    {
+      "title": "Ombrine – a web browser written from scratch in Go",
+      "summary": "Comments",
+      "url": "https://github.com/ombrine/ombrine",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-24T22:37:23+00:00"
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-24T22:32:42+00:00"
+    },
+    {
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "summary": "Comments",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-24T21:58:46+00:00"
+    },
+    {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "summary": "Comments",
+      "url": "https://calif.io/research/airdrop",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-24T21:42:31+00:00"
+    },
+    {
+      "title": "Roc is sans-io",
+      "summary": "Comments",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-24T20:40:16+00:00"
+    },
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "summary": "Comments",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-24T20:02:13+00:00"
+    },
+    {
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "summary": "Comments",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-24T19:48:05+00:00"
+    },
     {
       "title": "An Ode to Header Files",
       "summary": "Comments",
@@ -27,14 +83,6 @@
       "published": "2026-12-24T17:56:56+00:00"
     },
     {
-      "title": "How A Solar Storm Early Warning System Will Alert Earth",
-      "summary": "Comments",
-      "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T17:36:43+00:00"
-    },
-    {
       "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
       "summary": "Comments",
       "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
@@ -43,8 +91,8 @@
       "published": "2026-12-24T17:05:01+00:00"
     },
     {
-      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
-      "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made awa",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generat",
       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "source": "The Hacker News",
       "category": "Security",
@@ -171,14 +219,6 @@
       "published": "2026-12-24T11:23:16+00:00"
     },
     {
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "summary": "Comments",
-      "url": "https://mackgrenfell.com/berlin-wall",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T11:07:04+00:00"
-    },
-    {
       "title": "I built a live commentator for my kids' table hockey game",
       "summary": "Comments",
       "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
@@ -251,28 +291,12 @@
       "published": "2026-12-24T07:51:17+00:00"
     },
     {
-      "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
-      "summary": "Comments",
-      "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T07:01:01+00:00"
-    },
-    {
       "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
       "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signe",
       "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-24T06:32:03+00:00"
-    },
-    {
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "summary": "Comments",
-      "url": "https://www.fermionresearch.com/research/neutrino-2/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T06:01:58+00:00"
     },
     {
       "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
@@ -315,14 +339,6 @@
       "published": "2026-12-23T22:19:38+00:00"
     },
     {
-      "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
-      "summary": "Comments",
-      "url": "https://www.elarisbrowser.com/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T21:16:35+00:00"
-    },
-    {
       "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
       "summary": "Comments",
       "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
@@ -361,14 +377,6 @@
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-23T19:17:45+00:00"
-    },
-    {
-      "title": "Gorilla Arm Syndrome (2022)",
-      "summary": "Comments",
-      "url": "https://tiller.fyi/gorilla-arms/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T18:55:20+00:00"
     },
     {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -475,6 +483,14 @@
       "published": "2026-12-23T15:43:25+00:00"
     },
     {
+      "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
+      "summary": "Comments",
+      "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-23T15:29:43+00:00"
+    },
+    {
       "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
       "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and",
       "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
@@ -489,6 +505,14 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-23T15:06:09+00:00"
+    },
+    {
+      "title": "I spent three months investigating Pangram's false positives",
+      "summary": "Comments",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-23T14:39:11+00:00"
     },
     {
       "title": "Guarding the Planet from Solar Storms",
@@ -603,6 +627,14 @@
       "published": "2026-12-23T10:39:56+00:00"
     },
     {
+      "title": "Cutting files is a broken abstraction",
+      "summary": "Comments",
+      "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-23T10:29:11+00:00"
+    },
+    {
       "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
       "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database co",
       "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
@@ -617,14 +649,6 @@
       "source": "MIT Technology Review",
       "category": "Emerging",
       "published": "2026-12-23T10:00:00+00:00"
-    },
-    {
-      "title": "The Langlands Lab",
-      "summary": "Comments",
-      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T09:36:47+00:00"
     },
     {
       "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
@@ -643,6 +667,14 @@
       "published": "2026-12-23T08:06:55+00:00"
     },
     {
+      "title": "How Paul Dirac Discovered His Famous Equation",
+      "summary": "Comments",
+      "url": "https://physicsespresso.substack.com/p/how-paul-dirac-discovered-his-famous",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-23T07:04:44+00:00"
+    },
+    {
       "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
       "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
       "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
@@ -659,14 +691,6 @@
       "published": "2026-12-23T05:48:59+00:00"
     },
     {
-      "title": "Community Sans: an average of crowdsourced handwriting",
-      "summary": "Comments",
-      "url": "https://communitysans.com/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T01:25:21+00:00"
-    },
-    {
       "title": "Animating worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "url": "https://openai.com/index/animating-worlds",
@@ -681,14 +705,6 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-23T00:00:00+00:00"
-    },
-    {
-      "title": "Anatomy of a Shakespeare Discovery",
-      "summary": "Comments",
-      "url": "https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-22T23:19:21+00:00"
     },
     {
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
@@ -745,14 +761,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-22T17:31:20+00:00"
-    },
-    {
-      "title": "White-tailed deer glow under UV light, generating photoluminescence",
-      "summary": "Comments",
-      "url": "https://news.uga.edu/glowing-deer/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-22T17:27:32+00:00"
     },
     {
       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
@@ -1073,14 +1081,6 @@
       "source": "Hugging Face",
       "category": "AI",
       "published": "2026-12-21T17:08:49+00:00"
-    },
-    {
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-21T17:00:00+00:00"
     },
     {
       "title": "Production ML for the agentic era: 2026 in review",
