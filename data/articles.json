@@ -1,38 +1,118 @@
 {
-  "updated_at": "2026-12-26T14:56:02.236480+00:00",
+  "updated_at": "2026-12-26T20:10:08.344322+00:00",
   "ranking_method": "freshness + topic matching + source signal; not verified popularity",
   "articles": [
     {
-      "title": "One Flipped Bit Sent Russian Missile into Finland",
+      "title": "Why biology won't fall to AI the way math did",
       "summary": "Comments",
-      "url": "https://100toolkit.com/blog/kh101-finland/",
+      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-26T14:11:10+00:00"
+      "published": "2026-12-26T19:49:28+00:00"
     },
     {
-      "title": "Ask HN: Why are phone networks not compromised yet?",
-      "summary": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51061126",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-26T14:04:54+00:00"
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to",
+      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-26T19:10:36+00:00"
     },
     {
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "summary": "Comments",
-      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-26T13:48:56+00:00"
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-26T18:25:12+00:00"
     },
     {
-      "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
       "summary": "Comments",
-      "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-26T13:43:39+00:00"
+      "published": "2026-12-26T17:35:31+00:00"
+    },
+    {
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "summary": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T17:23:59+00:00"
+    },
+    {
+      "title": "My blog does not have DNSSEC any more",
+      "summary": "Comments",
+      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T16:48:44+00:00"
+    },
+    {
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "summary": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T16:42:17+00:00"
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "summary": "Comments",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T16:19:19+00:00"
+    },
+    {
+      "title": "Global Blackboard service outage due to security incident",
+      "summary": "Comments",
+      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T16:09:16+00:00"
+    },
+    {
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "summary": "Comments",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T15:33:02+00:00"
+    },
+    {
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "summary": "Comments",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T15:29:30+00:00"
+    },
+    {
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "summary": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T15:10:46+00:00"
+    },
+    {
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "summary": "Comments",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T14:51:39+00:00"
+    },
+    {
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "summary": "Comments",
+      "url": "https://status.gem.com",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T14:28:07+00:00"
     },
     {
       "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
@@ -51,22 +131,6 @@
       "published": "2026-12-26T13:08:10+00:00"
     },
     {
-      "title": "Lost our home in Georgia to eminent domain for a data center",
-      "summary": "Comments",
-      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-26T13:05:59+00:00"
-    },
-    {
-      "title": "A Year of GrapheneOS",
-      "summary": "Comments",
-      "url": "https://mossward.li/articles/a-year-of-grapheneos/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-26T12:09:13+00:00"
-    },
-    {
       "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
       "summary": "Comments",
       "url": "https://9mothers.com/careers",
@@ -81,6 +145,22 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-26T11:32:50+00:00"
+    },
+    {
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "summary": "Comments",
+      "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T11:10:31+00:00"
+    },
+    {
+      "title": "Logic Theorist",
+      "summary": "Comments",
+      "url": "https://en.wikipedia.org/wiki/Logic_Theorist",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T10:52:03+00:00"
     },
     {
       "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
@@ -131,20 +211,20 @@
       "published": "2026-12-26T09:34:13+00:00"
     },
     {
-      "title": "Glibc cbrt is not monotonic",
-      "summary": "Comments",
-      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-26T08:55:13+00:00"
-    },
-    {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
       "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detec",
       "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-26T08:47:44+00:00"
+    },
+    {
+      "title": "Moonotype: A font that runs Lua",
+      "summary": "Comments",
+      "url": "https://moonotype.jross.dev/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T08:22:22+00:00"
     },
     {
       "title": "Researchers test AI agents on cloning popular open-source software without source code",
@@ -163,36 +243,12 @@
       "published": "2026-12-26T08:00:06+00:00"
     },
     {
-      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
-      "summary": "Comments",
-      "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-26T07:02:46+00:00"
-    },
-    {
-      "title": "Happy Eyeballs v3 in Firefox",
-      "summary": "Comments",
-      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-26T06:49:32+00:00"
-    },
-    {
       "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
       "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, th",
       "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-26T06:46:11+00:00"
-    },
-    {
-      "title": "Bookworm is a 3D PDF reader",
-      "summary": "Comments",
-      "url": "https://github.com/resarytrew/bookworm",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-26T06:32:15+00:00"
     },
     {
       "title": "Abandonment of safe medical advice by LLMs under patient resistance",
@@ -203,12 +259,20 @@
       "published": "2026-12-26T06:21:09+00:00"
     },
     {
-      "title": "Thin NbP wires outperform copper in computer chips",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
       "summary": "Comments",
-      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-26T00:39:14+00:00"
+      "published": "2026-12-26T06:07:48+00:00"
+    },
+    {
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "summary": "Comments",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T00:31:37+00:00"
     },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -219,12 +283,12 @@
       "published": "2026-12-25T23:25:29+00:00"
     },
     {
-      "title": "150 Years of the Telephone",
+      "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
       "summary": "Comments",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "url": "https://arxiv.org/abs/1507.05724",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-25T22:34:07+00:00"
+      "published": "2026-12-25T22:33:15+00:00"
     },
     {
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
@@ -243,12 +307,12 @@
       "published": "2026-12-25T21:29:57+00:00"
     },
     {
-      "title": "I Built a Ruby Compiler",
+      "title": "Roughly Here: Finds where you are from network delay alone",
       "summary": "Comments",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "url": "https://roughlyhere.com/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-25T20:05:39+00:00"
+      "published": "2026-12-25T20:55:43+00:00"
     },
     {
       "title": "Ask HN: What fiction books have you been reading in 2026?",
@@ -267,20 +331,20 @@
       "published": "2026-12-25T19:35:47+00:00"
     },
     {
-      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-      "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produ",
-      "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-25T18:45:28+00:00"
-    },
-    {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "title": "CosyAI: Cooperative Self-Hosting",
       "summary": "Comments",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "url": "https://cosyai.org/cooperative-self-hosting/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-25T18:32:19+00:00"
+      "published": "2026-12-25T19:23:56+00:00"
+    },
+    {
+      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "summary": "Comments",
+      "url": "https://github.com/bazelbuild/bazel/issues/32824",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T19:02:26+00:00"
     },
     {
       "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -291,36 +355,12 @@
       "published": "2026-12-25T18:28:52+00:00"
     },
     {
-      "title": "Challenging projects every programmer should try (2019)",
-      "summary": "Comments",
-      "url": "https://austinhenley.com/blog/challengingprojects.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T18:26:27+00:00"
-    },
-    {
       "title": "Freenet 1.0",
       "summary": "Comments",
       "url": "https://freenet.org/about/news/freenet-1-0/",
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-25T18:01:56+00:00"
-    },
-    {
-      "title": "World's largest telescope dome perform its first half-turn",
-      "summary": "Comments",
-      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T17:57:49+00:00"
-    },
-    {
-      "title": "Leonard Bernstein – What is a Melody? [video]",
-      "summary": "Comments",
-      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T17:44:51+00:00"
     },
     {
       "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
@@ -337,22 +377,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-25T15:53:47+00:00"
-    },
-    {
-      "title": "Inference Cooperative",
-      "summary": "Comments",
-      "url": "https://docs.inference.coop/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T15:49:54+00:00"
-    },
-    {
-      "title": "The Grug Brained Developer (2022)",
-      "summary": "Comments",
-      "url": "https://grugbrain.dev/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T13:35:44+00:00"
     },
     {
       "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
@@ -395,14 +419,6 @@
       "published": "2026-12-25T09:15:38+00:00"
     },
     {
-      "title": "C-Portify: USB-B to USB-C conversion kit",
-      "summary": "Comments",
-      "url": "https://github.com/1c3d1v3r/C-Portify",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T09:12:35+00:00"
-    },
-    {
       "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
       "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed",
       "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
@@ -427,12 +443,12 @@
       "published": "2026-12-25T05:46:28+00:00"
     },
     {
-      "title": "A proposal for a new KDE design system",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
       "summary": "Comments",
-      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-25T04:38:21+00:00"
+      "published": "2026-12-25T05:34:38+00:00"
     },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -563,6 +579,14 @@
       "published": "2026-12-24T05:48:28+00:00"
     },
     {
+      "title": "We Built the Saturn V",
+      "summary": "Comments",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-24T02:53:05+00:00"
+    },
+    {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -579,14 +603,6 @@
       "published": "2026-12-23T19:36:16+00:00"
     },
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "summary": "Comments",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T19:17:45+00:00"
-    },
-    {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier la",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
@@ -601,14 +617,6 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-23T18:12:10+00:00"
-    },
-    {
-      "title": "Shellvetica",
-      "summary": "Comments",
-      "url": "https://eieio.games/shellvetica/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-23T17:13:48+00:00"
     },
     {
       "title": "The problem with crop-based jet fuel",
@@ -1073,14 +1081,6 @@
       "source": "Hugging Face",
       "category": "AI",
       "published": "2026-12-21T18:12:39+00:00"
-    },
-    {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-21T18:05:35+00:00"
     },
     {
       "title": "AI for insurance underwriting, built on your own data",
