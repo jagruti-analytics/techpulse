@@ -1,22 +1,94 @@
 {
-  "updated_at": "2026-12-26T20:10:08.344322+00:00",
+  "updated_at": "2026-12-26T23:43:29.785167+00:00",
   "ranking_method": "freshness + topic matching + source signal; not verified popularity",
   "articles": [
     {
-      "title": "Why biology won't fall to AI the way math did",
+      "title": "The Art of the Holzhausen",
       "summary": "Comments",
-      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-26T19:49:28+00:00"
+      "published": "2026-12-26T23:19:56+00:00"
     },
     {
-      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-      "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to",
-      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
-      "source": "The Decoder",
+      "title": "Can AI Do Your Taxes? Not Quite Yet",
+      "summary": "Comments",
+      "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T22:49:13+00:00"
+    },
+    {
+      "title": "Ask HN: Is your 3D printer worth the time and money for you?",
+      "summary": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51067585",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T22:31:45+00:00"
+    },
+    {
+      "title": "State of Obsidian 2026",
+      "summary": "Comments",
+      "url": "https://obsidian.md/2026/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T21:54:54+00:00"
+    },
+    {
+      "title": "Reflections on Gandhi (1949)",
+      "summary": "Comments",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T21:38:21+00:00"
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-26T19:10:36+00:00"
+      "published": "2026-12-26T21:30:32+00:00"
+    },
+    {
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "summary": "Comments",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T21:18:28+00:00"
+    },
+    {
+      "title": "Embrace the suck",
+      "summary": "Comments",
+      "url": "https://arslan.io/2026/12/25/embrace-the-suck/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T21:16:53+00:00"
+    },
+    {
+      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+      "summary": "Comments",
+      "url": "https://github.com/RavenscarAI/WholeChip",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T21:03:07+00:00"
+    },
+    {
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "summary": "Comments",
+      "url": "https://ukpirateradio.co.uk/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T20:44:20+00:00"
+    },
+    {
+      "title": "C/C++: Faster Than Light Compiler",
+      "summary": "Comments",
+      "url": "https://rysana.com/ftlc",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T20:23:20+00:00"
     },
     {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -35,14 +107,6 @@
       "published": "2026-12-26T17:35:31+00:00"
     },
     {
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "summary": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-26T17:23:59+00:00"
-    },
-    {
       "title": "My blog does not have DNSSEC any more",
       "summary": "Comments",
       "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
@@ -51,44 +115,12 @@
       "published": "2026-12-26T16:48:44+00:00"
     },
     {
-      "title": "Ask HN: What is with the whole stop reading code posts?",
-      "summary": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51063238",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-26T16:42:17+00:00"
-    },
-    {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "summary": "Comments",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-26T16:19:19+00:00"
-    },
-    {
-      "title": "Global Blackboard service outage due to security incident",
-      "summary": "Comments",
-      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-26T16:09:16+00:00"
-    },
-    {
-      "title": "If using Opus 5.6, check your projects and skills with a different provider",
-      "summary": "Comments",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-26T15:33:02+00:00"
-    },
-    {
-      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "summary": "Comments",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-26T15:29:30+00:00"
     },
     {
       "title": "Tell HN: Everyone is building something and no one is using anything",
@@ -107,22 +139,6 @@
       "published": "2026-12-26T14:51:39+00:00"
     },
     {
-      "title": "We are investigating a security incident affecting the Gem platform",
-      "summary": "Comments",
-      "url": "https://status.gem.com",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-26T14:28:07+00:00"
-    },
-    {
-      "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
-      "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed ",
-      "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-26T13:36:24+00:00"
-    },
-    {
       "title": "Simpler, Faster, Alternative to Nix",
       "summary": "Comments",
       "url": "https://namios.dev/#",
@@ -139,22 +155,6 @@
       "published": "2026-12-26T12:00:09+00:00"
     },
     {
-      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-      "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in",
-      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-26T11:32:50+00:00"
-    },
-    {
-      "title": "London's facial recognition cameras blur the lines between security and privacy",
-      "summary": "Comments",
-      "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-26T11:10:31+00:00"
-    },
-    {
       "title": "Logic Theorist",
       "summary": "Comments",
       "url": "https://en.wikipedia.org/wiki/Logic_Theorist",
@@ -163,52 +163,12 @@
       "published": "2026-12-26T10:52:03+00:00"
     },
     {
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "summary": "Comments",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-26T10:26:18+00:00"
-    },
-    {
-      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-      "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a si",
-      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-26T10:19:36+00:00"
-    },
-    {
       "title": "You’ll Need to Update Your Phone More Often Now",
       "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
       "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
       "source": "Wired Security",
       "category": "Security",
       "published": "2026-12-26T10:00:00+00:00"
-    },
-    {
-      "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-      "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
-      "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-26T09:48:43+00:00"
-    },
-    {
-      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-      "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrail",
-      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-26T09:34:32+00:00"
-    },
-    {
-      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-      "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared firs",
-      "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-26T09:34:13+00:00"
     },
     {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -225,22 +185,6 @@
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-26T08:22:22+00:00"
-    },
-    {
-      "title": "Researchers test AI agents on cloning popular open-source software without source code",
-      "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol ",
-      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-26T08:12:33+00:00"
-    },
-    {
-      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-      "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could st",
-      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-26T08:00:06+00:00"
     },
     {
       "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
@@ -299,36 +243,12 @@
       "published": "2026-12-25T22:10:54+00:00"
     },
     {
-      "title": "End of an Era",
-      "summary": "Comments",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T21:29:57+00:00"
-    },
-    {
       "title": "Roughly Here: Finds where you are from network delay alone",
       "summary": "Comments",
       "url": "https://roughlyhere.com/",
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-25T20:55:43+00:00"
-    },
-    {
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "summary": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T19:53:20+00:00"
-    },
-    {
-      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-      "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B res",
-      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-25T19:35:47+00:00"
     },
     {
       "title": "CosyAI: Cooperative Self-Hosting",
@@ -353,14 +273,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-25T18:28:52+00:00"
-    },
-    {
-      "title": "Freenet 1.0",
-      "summary": "Comments",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T18:01:56+00:00"
     },
     {
       "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
@@ -441,14 +353,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-25T05:46:28+00:00"
-    },
-    {
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "summary": "Comments",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T05:34:38+00:00"
     },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -579,6 +483,14 @@
       "published": "2026-12-24T05:48:28+00:00"
     },
     {
+      "title": "Along the River Run",
+      "summary": "Comments",
+      "url": "https://theamericanscholar.org/along-the-river-run/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-24T04:28:16+00:00"
+    },
+    {
       "title": "We Built the Saturn V",
       "summary": "Comments",
       "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
@@ -617,6 +529,14 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-23T18:12:10+00:00"
+    },
+    {
+      "title": "Why milk comes in bags in parts of Canada (2020)",
+      "summary": "Comments",
+      "url": "https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-23T17:18:05+00:00"
     },
     {
       "title": "The problem with crop-based jet fuel",
@@ -673,6 +593,14 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-23T16:09:00+00:00"
+    },
+    {
+      "title": "Midnight in Hanoi",
+      "summary": "Comments",
+      "url": "https://vincecoppola.substack.com/p/midnight-in-hanoi",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-23T16:02:12+00:00"
     },
     {
       "title": "Mind the gap between rocket ships and reality",
@@ -1065,14 +993,6 @@
       "source": "Databricks",
       "category": "Analytics",
       "published": "2026-12-21T18:59:19+00:00"
-    },
-    {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-21T18:13:37+00:00"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
