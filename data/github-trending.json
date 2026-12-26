@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:08:46.448780+00:00",
+  "updated_at": "2026-12-26T06:01:56.979882+00:00",
   "method": "GitHub search: repositories created in last 21 days, sorted by total stars",
   "repositories": [
     {
@@ -7,7 +7,7 @@
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "url": "https://github.com/walidboulanouar/freefall",
       "language": "Python",
-      "stars": 43631,
+      "stars": 43816,
       "created_at": "2026-12-15T00:03:35Z"
     },
     {
@@ -15,7 +15,7 @@
       "description": "",
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
-      "stars": 33254,
+      "stars": 33314,
       "created_at": "2026-12-17T15:10:54Z"
     },
     {
@@ -23,7 +23,7 @@
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "url": "https://github.com/the-shop/mitnc",
       "language": "Open source",
-      "stars": 24697,
+      "stars": 24821,
       "created_at": "2026-12-19T13:24:49Z"
     },
     {
@@ -31,31 +31,31 @@
       "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
       "url": "https://github.com/tiann/iDroid",
       "language": "C++",
-      "stars": 21080,
+      "stars": 21195,
       "created_at": "2026-12-09T12:52:57Z"
-    },
-    {
-      "name": "jonathanmuller/NoModem",
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "language": "C",
-      "stars": 11677,
-      "created_at": "2026-12-17T08:51:46Z"
     },
     {
       "name": "anomalyco/blood",
       "description": "A stupidly fast language for building anything.",
       "url": "https://github.com/anomalyco/blood",
       "language": "C",
-      "stars": 11631,
+      "stars": 12097,
       "created_at": "2026-12-12T01:26:58Z"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "language": "C",
+      "stars": 11731,
+      "created_at": "2026-12-17T08:51:46Z"
     },
     {
       "name": "HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "language": "JavaScript",
-      "stars": 9427,
+      "stars": 9467,
       "created_at": "2026-12-06T05:12:35Z"
     },
     {
@@ -63,7 +63,7 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "language": "Python",
-      "stars": 8677,
+      "stars": 8713,
       "created_at": "2026-12-10T16:25:28Z"
     },
     {
@@ -71,7 +71,7 @@
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "url": "https://github.com/saadkamal/opensky",
       "language": "JavaScript",
-      "stars": 8509,
+      "stars": 8588,
       "created_at": "2026-12-14T22:23:08Z"
     },
     {
@@ -79,7 +79,7 @@
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "language": "Python",
-      "stars": 8097,
+      "stars": 8124,
       "created_at": "2026-12-11T04:21:45Z"
     },
     {
@@ -87,7 +87,7 @@
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "url": "https://github.com/azakhary/humanoit",
       "language": "JavaScript",
-      "stars": 7814,
+      "stars": 7869,
       "created_at": "2026-12-15T16:09:30Z"
     },
     {
@@ -95,7 +95,7 @@
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "url": "https://github.com/sai2fast/zword",
       "language": "Rust",
-      "stars": 6559,
+      "stars": 6597,
       "created_at": "2026-12-07T06:58:03Z"
     }
   ]

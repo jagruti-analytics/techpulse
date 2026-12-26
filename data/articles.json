@@ -1,7 +1,63 @@
 {
-  "updated_at": "2026-12-26T00:08:45.935060+00:00",
+  "updated_at": "2026-12-26T06:01:56.449228+00:00",
   "ranking_method": "freshness + topic matching + source signal; not verified popularity",
   "articles": [
+    {
+      "title": "Goodbye, Indie Hacking",
+      "summary": "Comments",
+      "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T04:40:48+00:00"
+    },
+    {
+      "title": "FTLC is a _fast_ C and C++ compiler",
+      "summary": "Comments",
+      "url": "https://github.com/rysana-os/ftlc",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T02:35:56+00:00"
+    },
+    {
+      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "summary": "Comments",
+      "url": "https://mindstalk.net/vinge/vinge-sing.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T02:23:44+00:00"
+    },
+    {
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "summary": "Comments",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T01:53:14+00:00"
+    },
+    {
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "summary": "Comments",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T00:39:14+00:00"
+    },
+    {
+      "title": "Dolphin Progress Release 2612",
+      "summary": "Comments",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T00:37:41+00:00"
+    },
+    {
+      "title": "Hardening Neural Networks for Space",
+      "summary": "Comments",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-26T00:19:57+00:00"
+    },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
       "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
@@ -9,6 +65,14 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-25T23:25:29+00:00"
+    },
+    {
+      "title": "Evil Attractor States in LLMs",
+      "summary": "Comments",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T23:17:07+00:00"
     },
     {
       "title": "150 Years of the Telephone",
@@ -33,22 +97,6 @@
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-25T21:29:57+00:00"
-    },
-    {
-      "title": "Show HN: Zr – Ruby compiler written in Ruby",
-      "summary": "Comments",
-      "url": "https://github.com/ryanseys/zr",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T21:17:37+00:00"
-    },
-    {
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "summary": "Comments",
-      "url": "https://heartofthelake.art/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T20:44:57+00:00"
     },
     {
       "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
@@ -83,28 +131,20 @@
       "published": "2026-12-25T19:53:20+00:00"
     },
     {
-      "title": "Hy4.1 Flash",
-      "summary": "Comments",
-      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T19:50:33+00:00"
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B res",
+      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-25T19:35:47+00:00"
     },
     {
-      "title": "Jev 1.16",
-      "summary": "Comments",
-      "url": "https://typesafe.ai/blog/jev-1-16",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T19:15:02+00:00"
-    },
-    {
-      "title": "Why does England have green belts?",
-      "summary": "Comments",
-      "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T18:49:05+00:00"
+      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+      "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produ",
+      "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-25T18:45:28+00:00"
     },
     {
       "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
@@ -139,28 +179,12 @@
       "published": "2026-12-25T18:01:56+00:00"
     },
     {
-      "title": "What makes a quantum programming language?",
-      "summary": "Comments",
-      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T17:59:16+00:00"
-    },
-    {
       "title": "World's largest telescope dome perform its first half-turn",
       "summary": "Comments",
       "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-25T17:57:49+00:00"
-    },
-    {
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "summary": "Comments",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T17:48:18+00:00"
     },
     {
       "title": "Leonard Bernstein – What is a Melody? [video]",
@@ -185,14 +209,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-25T17:19:21+00:00"
-    },
-    {
-      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-      "summary": "Comments",
-      "url": "https://rejigged.app/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-25T16:49:28+00:00"
     },
     {
       "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
@@ -225,6 +241,22 @@
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-25T14:59:10+00:00"
+    },
+    {
+      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+      "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people wi",
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-25T14:43:05+00:00"
+    },
+    {
+      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+      "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutra",
+      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-25T14:32:20+00:00"
     },
     {
       "title": "Post-Millennium Problem 1",
@@ -283,6 +315,14 @@
       "published": "2026-12-25T10:52:14+00:00"
     },
     {
+      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+      "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most",
+      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-25T10:15:53+00:00"
+    },
+    {
       "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
       "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It ke",
       "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
@@ -299,6 +339,14 @@
       "published": "2026-12-25T10:00:00+00:00"
     },
     {
+      "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+      "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's",
+      "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-25T09:20:41+00:00"
+    },
+    {
       "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
       "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by securi",
       "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
@@ -313,6 +361,14 @@
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-25T09:12:35+00:00"
+    },
+    {
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+      "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail ",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-25T08:00:10+00:00"
     },
     {
       "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
@@ -379,6 +435,14 @@
       "published": "2026-12-24T16:01:28+00:00"
     },
     {
+      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+      "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code re",
+      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-24T15:01:33+00:00"
+    },
+    {
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
       "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
@@ -427,12 +491,28 @@
       "published": "2026-12-24T12:34:55+00:00"
     },
     {
+      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-24T11:46:27+00:00"
+    },
+    {
       "title": "The FCC is retroactively banning ‘DJI white-label’ products",
       "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, ",
       "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
       "source": "The Verge",
       "category": "Emerging",
       "published": "2026-12-24T11:27:03+00:00"
+    },
+    {
+      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+      "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in a",
+      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-24T11:23:16+00:00"
     },
     {
       "title": "AI is giving people an extreme case of future shock",
