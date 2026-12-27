@@ -1,106 +1,114 @@
 {
-  "updated_at": "2026-12-27T15:24:46.752223+00:00",
+  "updated_at": "2026-12-27T20:42:56.703298+00:00",
   "trending": [
     {
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "summary": "Comments",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-27T04:46:00+00:00"
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When",
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-27T15:09:44+00:00"
     },
     {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "summary": "Comments",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-27T13:29:24+00:00"
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"he",
+      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-27T14:19:17+00:00"
     },
     {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "summary": "Comments",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-26T16:19:19+00:00"
-    },
-    {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "summary": "Comments",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-27T09:16:39+00:00"
-    },
-    {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-26T21:30:32+00:00"
+      "published": "2026-12-27T19:32:22+00:00"
     },
     {
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "title": "AI debt insurance cost surges to record level",
       "summary": "Comments",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-27T15:01:07+00:00"
+      "published": "2026-12-27T19:28:49+00:00"
+    },
+    {
+      "title": "Things AI won't do in 2027",
+      "summary": "Comments",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-27T19:18:59+00:00"
+    },
+    {
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "summary": "Comments",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-27T15:05:27+00:00"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-26T21:30:32+00:00"
+      "published": "2026-12-27T19:32:22+00:00"
     },
     {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch AI",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA an",
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-26T18:25:12+00:00"
+      "published": "2026-12-27T18:35:03+00:00"
     },
     {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "TechCrunch AI",
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When",
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-25T23:25:29+00:00"
+      "published": "2026-12-27T15:09:44+00:00"
     },
     {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch AI",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
       "category": "AI",
-      "published": "2026-12-24T22:32:42+00:00"
+      "published": "2026-12-27T14:50:31+00:00"
     },
     {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"he",
+      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-24T15:00:00+00:00"
+      "published": "2026-12-27T14:19:17+00:00"
     },
     {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch AI",
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"som",
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-23T22:19:38+00:00"
+      "published": "2026-12-27T10:45:24+00:00"
     }
   ],
   "technology_releases": [
+    {
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"som",
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-27T10:45:24+00:00"
+    },
     {
       "title": "You’ll Need to Update Your Phone More Often Now",
       "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
@@ -140,14 +148,6 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "url": "https://openai.com/index/voyager",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-12-21T14:00:00+00:00"
     }
   ]
 }
