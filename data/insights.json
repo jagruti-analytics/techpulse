@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T23:43:29.785167+00:00",
+  "updated_at": "2026-12-27T05:53:18.503888+00:00",
   "trending": [
     {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -10,44 +10,44 @@
       "published": "2026-12-26T16:19:19+00:00"
     },
     {
-      "title": "Can AI Do Your Taxes? Not Quite Yet",
+      "title": "New Model Decay",
       "summary": "Comments",
-      "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+      "url": "https://jeremycai.com/writing/new-model-decay",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-26T22:49:13+00:00"
+      "published": "2026-12-27T04:25:33+00:00"
     },
     {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source": "TechCrunch AI",
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "summary": "Comments",
+      "url": "https://osaidefense.org/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-27T04:16:32+00:00"
+    },
+    {
+      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+      "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a si",
+      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-26T21:30:32+00:00"
+      "published": "2026-12-26T10:19:36+00:00"
     },
     {
-      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+      "title": "Ask HN: How Would AI Smell?",
       "summary": "Comments",
-      "url": "https://github.com/RavenscarAI/WholeChip",
+      "url": "https://news.ycombinator.com/item?id=51069669",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-26T21:03:07+00:00"
+      "published": "2026-12-27T02:48:26+00:00"
     },
     {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch AI",
+      "title": "Researchers test AI agents on cloning popular open-source software without source code",
+      "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol ",
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-26T18:25:12+00:00"
-    },
-    {
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "summary": "Comments",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-26T17:35:31+00:00"
+      "published": "2026-12-26T08:12:33+00:00"
     }
   ],
   "ai_breakthroughs": [
@@ -60,6 +60,14 @@
       "published": "2026-12-26T21:30:32+00:00"
     },
     {
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to",
+      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-26T19:10:36+00:00"
+    },
+    {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
@@ -68,36 +76,28 @@
       "published": "2026-12-26T18:25:12+00:00"
     },
     {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "TechCrunch AI",
+      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in",
+      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-25T23:25:29+00:00"
+      "published": "2026-12-26T11:32:50+00:00"
     },
     {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch AI",
+      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+      "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a si",
+      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-24T22:32:42+00:00"
+      "published": "2026-12-26T10:19:36+00:00"
     },
     {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
+      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+      "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrail",
+      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-24T15:00:00+00:00"
-    },
-    {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-23T22:19:38+00:00"
+      "published": "2026-12-26T09:34:32+00:00"
     }
   ],
   "technology_releases": [
@@ -108,6 +108,14 @@
       "source": "Wired Security",
       "category": "Security",
       "published": "2026-12-26T10:00:00+00:00"
+    },
+    {
+      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+      "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared firs",
+      "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-26T09:34:13+00:00"
     },
     {
       "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
@@ -140,14 +148,6 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "url": "https://openai.com/index/voyager",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-12-21T14:00:00+00:00"
     }
   ]
 }
