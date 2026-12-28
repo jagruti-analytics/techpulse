@@ -1,53 +1,53 @@
 {
-  "updated_at": "2026-12-28T06:47:38.581160+00:00",
+  "updated_at": "2026-12-28T19:09:39.824166+00:00",
   "trending": [
     {
-      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-      "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When",
-      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-27T15:09:44+00:00"
-    },
-    {
-      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-      "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"he",
-      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-27T14:19:17+00:00"
-    },
-    {
-      "title": "Do we need a cloud for small software?",
-      "summary": "Comments",
-      "url": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-28T04:52:40+00:00"
-    },
-    {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assis",
-      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
       "source": "The Hacker News",
       "category": "Security",
-      "published": "2026-12-28T04:34:56+00:00"
+      "published": "2026-12-28T17:00:39+00:00"
     },
     {
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "title": "Plan your Fabric governance architecture with policies (Preview)",
+      "summary": "Co-author with Arunas Baubinas (Senior Consultant, Microsoft) Microsoft Fabric brings data teams and business users together on one platform. As teams adopt its capabilities, administrators need to decide which features and worklo",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
+      "source": "Microsoft Fabric",
+      "category": "Analytics",
+      "published": "2026-12-28T14:36:33+00:00"
+    },
+    {
+      "title": "US launches airstrikes on Cuba",
       "summary": "Comments",
-      "url": "https://it.arizona.edu/incident",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-28T03:45:35+00:00"
+      "published": "2026-12-28T07:39:31+00:00"
     },
     {
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline settin",
-      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "summary": "Comments",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-28T18:06:20+00:00"
+    },
+    {
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on Dec",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
       "source": "The Hacker News",
       "category": "Security",
-      "published": "2026-12-28T03:04:29+00:00"
+      "published": "2026-12-28T16:09:24+00:00"
+    },
+    {
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitH",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "source": "GitHub Blog",
+      "category": "Development",
+      "published": "2026-12-28T16:00:00+00:00"
     }
   ],
   "ai_breakthroughs": [
@@ -60,54 +60,54 @@
       "published": "2026-12-27T19:32:22+00:00"
     },
     {
-      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-      "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA an",
-      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-      "source": "The Decoder",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
       "category": "AI",
-      "published": "2026-12-27T18:35:03+00:00"
+      "published": "2026-12-27T14:50:31+00:00"
     },
     {
-      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-      "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When",
-      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-      "source": "The Decoder",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-27T15:09:44+00:00"
+      "published": "2026-12-26T21:30:32+00:00"
     },
     {
-      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-      "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"he",
-      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-      "source": "The Decoder",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-27T14:19:17+00:00"
+      "published": "2026-12-26T18:25:12+00:00"
     },
     {
-      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-      "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"som",
-      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-      "source": "The Decoder",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-27T10:45:24+00:00"
+      "published": "2026-12-25T23:25:29+00:00"
     },
     {
-      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
-      "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of ",
-      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-      "source": "The Decoder",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-27T09:50:42+00:00"
+      "published": "2026-12-24T22:32:42+00:00"
     }
   ],
   "technology_releases": [
     {
-      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-      "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"som",
-      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-27T10:45:24+00:00"
+      "title": "Plan your Fabric governance architecture with policies (Preview)",
+      "summary": "Co-author with Arunas Baubinas (Senior Consultant, Microsoft) Microsoft Fabric brings data teams and business users together on one platform. As teams adopt its capabilities, administrators need to decide which features and worklo",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
+      "source": "Microsoft Fabric",
+      "category": "Analytics",
+      "published": "2026-12-28T14:36:33+00:00"
     },
     {
       "title": "You’ll Need to Update Your Phone More Often Now",
