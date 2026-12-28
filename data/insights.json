@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:42:56.703298+00:00",
+  "updated_at": "2026-12-28T06:47:38.581160+00:00",
   "trending": [
     {
       "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
@@ -18,36 +18,36 @@
       "published": "2026-12-27T14:19:17+00:00"
     },
     {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-27T19:32:22+00:00"
-    },
-    {
-      "title": "AI debt insurance cost surges to record level",
+      "title": "Do we need a cloud for small software?",
       "summary": "Comments",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "url": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-27T19:28:49+00:00"
+      "published": "2026-12-28T04:52:40+00:00"
     },
     {
-      "title": "Things AI won't do in 2027",
-      "summary": "Comments",
-      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-27T19:18:59+00:00"
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assis",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-28T04:34:56+00:00"
     },
     {
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
       "summary": "Comments",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "url": "https://it.arizona.edu/incident",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-27T15:05:27+00:00"
+      "published": "2026-12-28T03:45:35+00:00"
+    },
+    {
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline settin",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-28T03:04:29+00:00"
     }
   ],
   "ai_breakthroughs": [
@@ -76,14 +76,6 @@
       "published": "2026-12-27T15:09:44+00:00"
     },
     {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "summary": "",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-12-27T14:50:31+00:00"
-    },
-    {
       "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
       "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"he",
       "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
@@ -98,6 +90,14 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-27T10:45:24+00:00"
+    },
+    {
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of ",
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-27T09:50:42+00:00"
     }
   ],
   "technology_releases": [
@@ -126,28 +126,28 @@
       "published": "2026-12-25T15:53:47+00:00"
     },
     {
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security,",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-22T14:53:38+00:00"
-    },
-    {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus ",
-      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-22T12:01:04+00:00"
-    },
-    {
       "title": "An update on OpenAI’s approach to safety cases",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "url": "https://openai.com/index/openai-safety-cases-update",
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-22T12:00:00+00:00"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-21T14:00:00+00:00"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-21T00:00:00+00:00"
     }
   ]
 }
