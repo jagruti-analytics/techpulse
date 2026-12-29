@@ -1,7 +1,191 @@
 {
-  "updated_at": "2026-12-29T03:00:42.763421+00:00",
+  "updated_at": "2026-12-29T12:41:02.098399+00:00",
   "ranking_method": "freshness + topic matching + source signal; not verified popularity",
   "articles": [
+    {
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "summary": "Comments",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-29T11:37:46+00:00"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "Comments",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-29T11:12:53+00:00"
+    },
+    {
+      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+      "summary": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, ",
+      "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-29T11:00:10+00:00"
+    },
+    {
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "summary": "Comments",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-29T10:54:19+00:00"
+    },
+    {
+      "title": "Weight-loss drugs could slow ageing process, say scientists",
+      "summary": "Comments",
+      "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-29T10:28:33+00:00"
+    },
+    {
+      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+      "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, com",
+      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-29T10:16:13+00:00"
+    },
+    {
+      "title": "Amazon's Health AI points out potential security flaws in its own code",
+      "summary": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The article Amazon's Health AI points out",
+      "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-29T10:01:39+00:00"
+    },
+    {
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stoo",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "source": "MIT Technology Review",
+      "category": "Emerging",
+      "published": "2026-12-29T10:00:00+00:00"
+    },
+    {
+      "title": "Four predictions for cybersecurity in 2027",
+      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in Novembe",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "source": "MIT Technology Review",
+      "category": "Emerging",
+      "published": "2026-12-29T10:00:00+00:00"
+    },
+    {
+      "title": "The Worst Hacks of 2026",
+      "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "source": "Wired Security",
+      "category": "Security",
+      "published": "2026-12-29T10:00:00+00:00"
+    },
+    {
+      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+      "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or A",
+      "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-29T09:35:14+00:00"
+    },
+    {
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-29T07:50:25+00:00"
+    },
+    {
+      "title": "rm -rf /usr (2011)",
+      "summary": "Comments",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-29T05:28:12+00:00"
+    },
+    {
+      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "summary": "Comments",
+      "url": "https://github.com/JacksonDam/32Silicon",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-29T05:21:30+00:00"
+    },
+    {
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability publishe",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-29T04:18:04+00:00"
+    },
+    {
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a ",
+      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-29T04:07:44+00:00"
+    },
+    {
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advi",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-29T03:48:40+00:00"
+    },
+    {
+      "title": "Gratitude in the Time of Private Equity",
+      "summary": "Comments",
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-29T03:48:08+00:00"
+    },
+    {
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 ",
+      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-29T03:36:54+00:00"
+    },
+    {
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on t",
+      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-29T03:18:00+00:00"
+    },
+    {
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterda",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-29T03:17:05+00:00"
+    },
+    {
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone rea",
+      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-29T03:01:25+00:00"
+    },
+    {
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "summary": "Comments",
+      "url": "https://facebookresearch.github.io/DeFormer/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-29T02:34:20+00:00"
+    },
     {
       "title": "OpenRouter for Uncensored Models",
       "summary": "Comments",
@@ -27,36 +211,12 @@
       "published": "2026-12-29T01:13:50+00:00"
     },
     {
-      "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
-      "summary": "Comments",
-      "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-29T01:12:08+00:00"
-    },
-    {
-      "title": "Springer Nature websites offline for days after cyberattack",
-      "summary": "Comments",
-      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-29T01:05:50+00:00"
-    },
-    {
       "title": "Inference Cooperative",
       "summary": "Comments",
       "url": "https://inference.coop/",
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-29T00:18:46+00:00"
-    },
-    {
-      "title": "Progress in the slow removal of high memory",
-      "summary": "Comments",
-      "url": "https://lwn.net/Articles/1111617/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-28T23:09:32+00:00"
     },
     {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -75,28 +235,12 @@
       "published": "2026-12-28T22:13:22+00:00"
     },
     {
-      "title": "Show HN: Stem Fission, a new music source separation model",
-      "summary": "Comments",
-      "url": "https://github.com/facebookresearch/stem-fission",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-28T21:28:47+00:00"
-    },
-    {
       "title": "Can a word-guessing game keep AI under control?",
       "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-28T21:27:00+00:00"
-    },
-    {
-      "title": "Fraude – Anthropic Wall of Shame",
-      "summary": "Comments",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-28T20:39:57+00:00"
     },
     {
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
@@ -107,28 +251,12 @@
       "published": "2026-12-28T20:36:56+00:00"
     },
     {
-      "title": "Beyond the Git bottleneck: scaling Git on any server",
-      "summary": "Comments",
-      "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-28T20:36:38+00:00"
-    },
-    {
       "title": "Time to DeClaude",
       "summary": "Comments",
       "url": "https://de-claude.net/",
       "source": "Hacker News",
       "category": "Development",
       "published": "2026-12-28T20:36:07+00:00"
-    },
-    {
-      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
-      "summary": "Comments",
-      "url": "https://yacht-simulator.up.railway.app",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-28T20:35:37+00:00"
     },
     {
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -163,14 +291,6 @@
       "published": "2026-12-28T19:51:59+00:00"
     },
     {
-      "title": "Old cRPGs on a Cheap Plastic Handheld",
-      "summary": "Comments",
-      "url": "https://max.engineer/miyoo-flip-crpgs",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-28T19:48:43+00:00"
-    },
-    {
       "title": "What will enter the public domain in 2027?",
       "summary": "Comments",
       "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
@@ -203,7 +323,7 @@
       "published": "2026-12-28T17:00:54+00:00"
     },
     {
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
       "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web",
       "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
       "source": "The Hacker News",
@@ -220,7 +340,7 @@
     },
     {
       "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and ",
+      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according",
       "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
       "source": "The Hacker News",
       "category": "Security",
@@ -323,20 +443,12 @@
       "published": "2026-12-28T14:00:00+00:00"
     },
     {
-      "title": "OpenSSH 10.7",
+      "title": "ESPC386: An ESP32-Powered PC Emulator",
       "summary": "Comments",
-      "url": "https://www.openssh.org/releasenotes.html",
+      "url": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-28T13:41:43+00:00"
-    },
-    {
-      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "summary": "Comments",
-      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-28T13:07:00+00:00"
+      "published": "2026-12-28T13:47:54+00:00"
     },
     {
       "title": "I’m ready to hand my inbox over to AI",
@@ -347,12 +459,12 @@
       "published": "2026-12-28T13:00:00+00:00"
     },
     {
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "title": "Sinclair's Mysterious Japanese Laptop",
       "summary": "Comments",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "url": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-28T12:36:17+00:00"
+      "published": "2026-12-28T12:41:24+00:00"
     },
     {
       "title": "The year AI broke our faith in the written world",
@@ -403,6 +515,14 @@
       "published": "2026-12-28T10:24:36+00:00"
     },
     {
+      "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+      "summary": "Comments",
+      "url": "https://iamtechartist.com/medical-imaging/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-28T10:18:12+00:00"
+    },
+    {
       "title": "This invisible light could make indoor air safer",
       "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new d",
       "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
@@ -427,20 +547,12 @@
       "published": "2026-12-28T10:00:00+00:00"
     },
     {
-      "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
-      "summary": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Tru",
-      "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-28T09:00:37+00:00"
-    },
-    {
-      "title": "US launches airstrikes on Cuba",
+      "title": "Milk and Cookies: An Abstract Algebra",
       "summary": "Comments",
-      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "url": "https://xorvoid.com/milk_and_cookies.html",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-28T07:39:31+00:00"
+      "published": "2026-12-28T09:13:51+00:00"
     },
     {
       "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
@@ -483,20 +595,20 @@
       "published": "2026-12-28T03:04:29+00:00"
     },
     {
+      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+      "summary": "Comments",
+      "url": "https://github.com/kklemon/gpucc",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-27T22:56:12+00:00"
+    },
+    {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-27T22:15:00+00:00"
-    },
-    {
-      "title": "DOS64SMP – x86-64 DOS Extender",
-      "summary": "Comments",
-      "url": "https://github.com/TheWhiteAmbit/dos64smp",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-27T21:19:58+00:00"
     },
     {
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -507,28 +619,12 @@
       "published": "2026-12-27T19:32:22+00:00"
     },
     {
-      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-      "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA an",
-      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-27T18:35:03+00:00"
-    },
-    {
       "title": "Asia-Pacific ends 2026 on high cyber alert",
       "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-27T17:00:00+00:00"
-    },
-    {
-      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-      "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When",
-      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-27T15:09:44+00:00"
     },
     {
       "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
@@ -547,14 +643,6 @@
       "published": "2026-12-27T14:50:31+00:00"
     },
     {
-      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-      "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"he",
-      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-27T14:19:17+00:00"
-    },
-    {
       "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
       "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest",
       "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
@@ -563,20 +651,20 @@
       "published": "2026-12-27T14:00:00+00:00"
     },
     {
-      "title": "Fingerprinting the Encoder – Part II",
-      "summary": "Comments",
-      "url": "https://hendrvx.bearblog.dev/fingerprinting-the-encoder-part-ii/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-27T12:39:33+00:00"
-    },
-    {
       "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
       "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
       "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
       "source": "Wired Security",
       "category": "Security",
       "published": "2026-12-27T11:00:00+00:00"
+    },
+    {
+      "title": "NetBSD: The operating system that refuses to retire",
+      "summary": "Comments",
+      "url": "https://yespress.io/netbsd",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-27T08:02:30+00:00"
     },
     {
       "title": "Lockfree Programming: A Mental Model",
@@ -723,6 +811,14 @@
       "published": "2026-12-25T06:53:34+00:00"
     },
     {
+      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "summary": "Comments",
+      "url": "https://github.com/ReBIOS-Project/ReBIOS",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-25T06:22:06+00:00"
+    },
+    {
       "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
       "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yest",
       "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
@@ -803,22 +899,6 @@
       "published": "2026-12-24T14:00:03+00:00"
     },
     {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're ben",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-24T13:08:03+00:00"
-    },
-    {
-      "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
-      "summary": "Comments",
-      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-24T12:23:51+00:00"
-    },
-    {
       "title": "AI is giving people an extreme case of future shock",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toi",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -851,28 +931,12 @@
       "published": "2026-12-24T06:32:03+00:00"
     },
     {
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing eviden",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-24T05:48:28+00:00"
-    },
-    {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-23T22:19:38+00:00"
-    },
-    {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total",
-      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-23T19:36:16+00:00"
     },
     {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -915,14 +979,6 @@
       "published": "2026-12-23T17:00:00+00:00"
     },
     {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single",
-      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-23T16:50:51+00:00"
-    },
-    {
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
@@ -931,36 +987,12 @@
       "published": "2026-12-23T16:43:29+00:00"
     },
     {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, trac",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-23T16:09:00+00:00"
-    },
-    {
       "title": "Mind the gap between rocket ships and reality",
       "summary": "Mina Alaghband, Field Chief Customer Officer at Databricks, has spoken with dozens...",
       "url": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
       "source": "Databricks",
       "category": "Analytics",
       "published": "2026-12-23T16:00:00+00:00"
-    },
-    {
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory y",
-      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-23T15:43:25+00:00"
-    },
-    {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and",
-      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-23T15:29:06+00:00"
     },
     {
       "title": "Guarding the Planet from Solar Storms",
@@ -979,14 +1011,6 @@
       "published": "2026-12-23T13:10:00+00:00"
     },
     {
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNS",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-23T12:56:04+00:00"
-    },
-    {
       "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
       "summary": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights",
       "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
@@ -995,28 +1019,12 @@
       "published": "2026-12-23T12:17:45+00:00"
     },
     {
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read ker",
-      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-23T12:16:48+00:00"
-    },
-    {
       "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
       "summary": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.",
       "url": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
       "source": "Wired Security",
       "category": "Security",
       "published": "2026-12-23T11:00:00+00:00"
-    },
-    {
-      "title": "This astrophysicist’s techniques could reveal the very first stars",
-      "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very s",
-      "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-      "source": "MIT Technology Review",
-      "category": "Emerging",
-      "published": "2026-12-23T10:00:00+00:00"
     },
     {
       "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
@@ -1113,14 +1121,6 @@
       "source": "IEEE Spectrum",
       "category": "Emerging",
       "published": "2026-12-22T14:00:01+00:00"
-    },
-    {
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top tec",
-      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "source": "MIT Technology Review",
-      "category": "Emerging",
-      "published": "2026-12-22T13:10:00+00:00"
     },
     {
       "title": "An update on OpenAI’s approach to safety cases",
@@ -2225,14 +2225,6 @@
       "source": "IEEE Spectrum",
       "category": "Emerging",
       "published": "2026-12-09T14:00:01+00:00"
-    },
-    {
-      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-      "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
-      "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-      "source": "Wired Security",
-      "category": "Security",
-      "published": "2026-12-09T13:00:00+00:00"
     },
     {
       "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
