@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-29T12:41:02.098399+00:00",
+  "updated_at": "2026-12-29T22:15:03.502206+00:00",
   "trending": [
+    {
+      "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+      "summary": "Migrating from a legacy data warehouse requires teams to navigate years of accumulated tables, views, stored procedures...",
+      "url": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-29T20:22:38+00:00"
+    },
+    {
+      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no",
+      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-29T17:35:23+00:00"
+    },
+    {
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-29T16:11:48+00:00"
+    },
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI age",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "source": "GitHub Blog",
+      "category": "Development",
+      "published": "2026-12-29T16:00:00+00:00"
+    },
     {
       "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
       "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, com",
@@ -16,98 +48,82 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-29T10:01:39+00:00"
-    },
-    {
-      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
-      "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or A",
-      "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-29T09:35:14+00:00"
-    },
-    {
-      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on t",
-      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-29T03:18:00+00:00"
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-28T22:30:28+00:00"
-    },
-    {
-      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-      "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code qual",
-      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-28T18:41:12+00:00"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
-      "summary": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, ",
-      "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+      "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behi",
+      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-29T11:00:10+00:00"
+      "published": "2026-12-29T19:06:07+00:00"
     },
     {
-      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-      "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, com",
-      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no",
+      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-29T10:16:13+00:00"
+      "published": "2026-12-29T17:35:23+00:00"
     },
     {
-      "title": "Amazon's Health AI points out potential security flaws in its own code",
-      "summary": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The article Amazon's Health AI points out",
-      "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-29T10:01:39+00:00"
-    },
-    {
-      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
-      "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or A",
-      "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-29T09:35:14+00:00"
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-28T22:30:28+00:00"
+      "published": "2026-12-29T16:05:00+00:00"
     },
     {
-      "title": "Can a word-guessing game keep AI under control?",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-28T21:27:00+00:00"
+      "published": "2026-12-29T15:45:00+00:00"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "category": "AI",
+      "published": "2026-12-29T15:00:00+00:00"
+    },
+    {
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 1",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-29T14:02:07+00:00"
     }
   ],
   "technology_releases": [
     {
+      "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+      "summary": "Migrating from a legacy data warehouse requires teams to navigate years of accumulated tables, views, stored procedures...",
+      "url": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+      "source": "Databricks",
+      "category": "Analytics",
+      "published": "2026-12-29T20:22:38+00:00"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "category": "AI",
+      "published": "2026-12-29T15:00:00+00:00"
+    },
+    {
       "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "Comments",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-29T11:12:53+00:00"
+      "source": "The Verge",
+      "category": "Emerging",
+      "published": "2026-12-29T11:11:29+00:00"
     },
     {
       "title": "Plan your Fabric governance architecture with policies (Preview)",
@@ -132,22 +148,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-25T15:53:47+00:00"
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "url": "https://openai.com/index/voyager",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-12-21T14:00:00+00:00"
     }
   ]
 }
