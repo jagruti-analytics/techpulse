@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T19:09:39.824166+00:00",
+  "updated_at": "2026-12-29T03:00:42.763421+00:00",
   "trending": [
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-28T22:30:28+00:00"
+    },
+    {
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code qual",
+      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-28T18:41:12+00:00"
+    },
     {
       "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
       "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web",
@@ -8,6 +24,14 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-28T17:00:39+00:00"
+    },
+    {
+      "title": "Users could be liable for what AI agents do, even when they have little control over them",
+      "summary": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed cont",
+      "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-28T15:14:57+00:00"
     },
     {
       "title": "Plan your Fabric governance architecture with policies (Preview)",
@@ -18,86 +42,62 @@
       "published": "2026-12-28T14:36:33+00:00"
     },
     {
-      "title": "US launches airstrikes on Cuba",
-      "summary": "Comments",
-      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-28T07:39:31+00:00"
-    },
-    {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "summary": "Comments",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-28T18:06:20+00:00"
-    },
-    {
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on Dec",
-      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-28T16:09:24+00:00"
-    },
-    {
-      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitH",
-      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
-      "source": "GitHub Blog",
-      "category": "Development",
-      "published": "2026-12-28T16:00:00+00:00"
+      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+      "summary": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The article Google w",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-28T11:45:23+00:00"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-27T19:32:22+00:00"
+      "published": "2026-12-28T22:30:28+00:00"
     },
     {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "summary": "",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "published": "2026-12-27T14:50:31+00:00"
-    },
-    {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-26T21:30:32+00:00"
+      "published": "2026-12-28T21:27:00+00:00"
     },
     {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-26T18:25:12+00:00"
+      "published": "2026-12-28T20:33:01+00:00"
     },
     {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "TechCrunch AI",
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code qual",
+      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-25T23:25:29+00:00"
+      "published": "2026-12-28T18:41:12+00:00"
     },
     {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch AI",
+      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "summary": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani s",
+      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-24T22:32:42+00:00"
+      "published": "2026-12-28T15:38:17+00:00"
+    },
+    {
+      "title": "Users could be liable for what AI agents do, even when they have little control over them",
+      "summary": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed cont",
+      "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-28T15:14:57+00:00"
     }
   ],
   "technology_releases": [
