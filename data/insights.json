@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:15:03.502206+00:00",
+  "updated_at": "2026-12-30T06:40:05.056884+00:00",
   "trending": [
     {
       "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
@@ -34,23 +34,31 @@
       "published": "2026-12-29T16:00:00+00:00"
     },
     {
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "summary": "Comments",
+      "url": "https://github.com/colombo-77/trapman",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-29T11:30:35+00:00"
+    },
+    {
       "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
       "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, com",
       "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-29T10:16:13+00:00"
-    },
-    {
-      "title": "Amazon's Health AI points out potential security flaws in its own code",
-      "summary": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The article Amazon's Health AI points out",
-      "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-29T10:01:39+00:00"
     }
   ],
   "ai_breakthroughs": [
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-30T00:02:26+00:00"
+    },
     {
       "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
       "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behi",
@@ -90,14 +98,6 @@
       "source": "Google AI",
       "category": "AI",
       "published": "2026-12-29T15:00:00+00:00"
-    },
-    {
-      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-      "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 1",
-      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-29T14:02:07+00:00"
     }
   ],
   "technology_releases": [
