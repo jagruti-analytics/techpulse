@@ -1,56 +1,72 @@
 {
-  "updated_at": "2026-12-31T06:35:32.229389+00:00",
+  "updated_at": "2026-12-31T16:28:50.733561+00:00",
   "trending": [
     {
-      "title": "When AI agents call, South Korea says it's OK to hang up",
-      "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million",
-      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-30T16:38:56+00:00"
-    },
-    {
-      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
-      "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. ",
-      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-30T14:46:24+00:00"
-    },
-    {
-      "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
-      "summary": "Migrating from a legacy data warehouse requires teams to navigate years of accumulated tables, views, stored procedures...",
-      "url": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
-      "source": "Databricks",
-      "category": "Analytics",
-      "published": "2026-12-29T20:22:38+00:00"
-    },
-    {
-      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
       "summary": "Comments",
-      "url": "https://www.hallattorneys.com/dockets/anthropic",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-31T05:56:02+00:00"
+      "published": "2026-12-31T15:09:24+00:00"
     },
     {
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically rem",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2026-12-30T11:00:48+00:00"
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "summary": "Comments",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-31T15:01:25+00:00"
     },
     {
-      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "source": "Wired Security",
+      "title": "Niri 26.12 Released",
+      "summary": "Comments",
+      "url": "https://lwn.net/Articles/1117144/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-31T14:58:42+00:00"
+    },
+    {
+      "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+      "summary": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. T",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-31T12:33:29+00:00"
+    },
+    {
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security iss",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "source": "The Hacker News",
       "category": "Security",
-      "published": "2026-12-30T11:00:00+00:00"
+      "published": "2026-12-31T11:54:01+00:00"
+    },
+    {
+      "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+      "summary": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Am",
+      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-31T11:07:55+00:00"
     }
   ],
   "ai_breakthroughs": [
+    {
+      "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+      "summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogie",
+      "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-31T13:31:12+00:00"
+    },
+    {
+      "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+      "summary": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. T",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2026-12-31T12:33:29+00:00"
+    },
     {
       "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
       "summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with",
@@ -82,32 +98,16 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-30T15:27:00+00:00"
-    },
-    {
-      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
-      "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. ",
-      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-30T14:46:24+00:00"
-    },
-    {
-      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
-      "summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponso",
-      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-30T11:21:33+00:00"
     }
   ],
   "technology_releases": [
     {
-      "title": "Ladybird is now available for Windows",
+      "title": "Niri 26.12 Released",
       "summary": "Comments",
-      "url": "https://ladybird.org/posts/windows-alpha/",
+      "url": "https://lwn.net/Articles/1117144/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-30T16:50:14+00:00"
+      "published": "2026-12-31T14:58:42+00:00"
     },
     {
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
