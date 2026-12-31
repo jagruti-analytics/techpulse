@@ -1,33 +1,105 @@
 {
-  "updated_at": "2026-12-30T22:12:33.077667+00:00",
+  "updated_at": "2026-12-31T06:35:32.229389+00:00",
   "ranking_method": "freshness + topic matching + source signal; not verified popularity",
   "articles": [
     {
-      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
       "summary": "Comments",
-      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "url": "https://www.hallattorneys.com/dockets/anthropic",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-30T21:55:29+00:00"
+      "published": "2026-12-31T05:56:02+00:00"
     },
     {
-      "title": "Grace: a systems language that proves its own code",
+      "title": "Request Your Claude Data",
       "summary": "Comments",
-      "url": "https://grace.egoist.dev/",
+      "url": "https://declauding.org/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-30T21:11:31+00:00"
+      "published": "2026-12-31T04:22:03+00:00"
     },
     {
-      "title": "Nobody asked for this AI future",
+      "title": "We live in a poorly written sci-fi movie",
       "summary": "Comments",
-      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "url": "https://galshaya.com/sci-fi",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-30T20:14:05+00:00"
+      "published": "2026-12-31T04:10:11+00:00"
     },
     {
-      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment afte",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-31T02:17:50+00:00"
+    },
+    {
+      "title": "Computer, Please",
+      "summary": "Comments",
+      "url": "https://computerplease.dev/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-31T01:19:32+00:00"
+    },
+    {
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this we",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-31T01:18:44+00:00"
+    },
+    {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "summary": "Comments",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-31T01:14:32+00:00"
+    },
+    {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assess",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2026-12-31T01:14:13+00:00"
+    },
+    {
+      "title": "How to install Anubis on SteamOS",
+      "summary": "Comments",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-30T23:00:52+00:00"
+    },
+    {
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "summary": "Comments",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-30T22:47:32+00:00"
+    },
+    {
+      "title": "Running Windows NT on a PlayStation 2",
+      "summary": "Comments",
+      "url": "https://rgsilva.com/blog/ps2-nt/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-30T22:37:27+00:00"
+    },
+    {
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "summary": "Comments",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-30T22:09:49+00:00"
+    },
+    {
+      "title": "RSS is the modern web at a more sensible pace",
       "summary": "Comments",
       "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
       "source": "Hacker News",
@@ -35,44 +107,12 @@
       "published": "2026-12-30T20:12:23+00:00"
     },
     {
-      "title": "Terminal Graphics Kit",
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
       "summary": "Comments",
-      "url": "https://www.tgk.dev/",
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-30T19:51:05+00:00"
-    },
-    {
-      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-      "summary": "Comments",
-      "url": "https://massr.net/maths/two-synthetic-rh/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-30T19:38:51+00:00"
-    },
-    {
-      "title": "Past Imperfect: The art of telling the full story",
-      "summary": "Comments",
-      "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-30T19:22:42+00:00"
-    },
-    {
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "summary": "Comments",
-      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-30T19:16:35+00:00"
-    },
-    {
-      "title": "My Dinner with Rasputin (1924)",
-      "summary": "Comments",
-      "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-30T19:16:23+00:00"
+      "published": "2026-12-30T18:58:40+00:00"
     },
     {
       "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
@@ -83,36 +123,12 @@
       "published": "2026-12-30T18:17:47+00:00"
     },
     {
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "Comments",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-30T18:09:34+00:00"
-    },
-    {
-      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-      "summary": "Comments",
-      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-30T17:52:33+00:00"
-    },
-    {
       "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
       "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic c",
       "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-30T17:35:15+00:00"
-    },
-    {
-      "title": "Withings' reverses banning GrapheneOS after pressure",
-      "summary": "Comments",
-      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-30T17:30:17+00:00"
     },
     {
       "title": "Down the USB-C rabbit hole",
@@ -137,6 +153,14 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-30T16:38:56+00:00"
+    },
+    {
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "summary": "Comments",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-30T16:38:42+00:00"
     },
     {
       "title": "How LLMs work, an intuitive and visual guide",
@@ -195,7 +219,7 @@
       "published": "2026-12-30T15:07:26+00:00"
     },
     {
-      "title": "Who Gets the Moon's Radio Spectrum?",
+      "title": "Who gets the moon's radio spectrum?",
       "summary": "Comments",
       "url": "https://spectrum.ieee.org/moon-radio-spectrum",
       "source": "Hacker News",
@@ -225,14 +249,6 @@
       "source": "The Verge",
       "category": "Emerging",
       "published": "2026-12-30T14:28:47+00:00"
-    },
-    {
-      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-      "summary": "Comments",
-      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-30T14:15:09+00:00"
     },
     {
       "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
@@ -307,14 +323,6 @@
       "published": "2026-12-30T11:00:00+00:00"
     },
     {
-      "title": "A list of websites that are closed for the holidays",
-      "summary": "Comments",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-30T10:37:45+00:00"
-    },
-    {
       "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
       "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no",
       "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
@@ -355,20 +363,20 @@
       "published": "2026-12-30T09:41:34+00:00"
     },
     {
+      "title": "Why I love Julia",
+      "summary": "Comments",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-30T09:22:20+00:00"
+    },
+    {
       "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
       "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in",
       "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-30T07:57:59+00:00"
-    },
-    {
-      "title": "Beating Neural Nets with Code",
-      "summary": "Comments",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-30T06:35:19+00:00"
     },
     {
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
@@ -385,6 +393,14 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-30T02:38:42+00:00"
+    },
+    {
+      "title": "Oooops they did it again [video]",
+      "summary": "Comments",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-30T00:04:58+00:00"
     },
     {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -433,6 +449,14 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-29T20:15:00+00:00"
+    },
+    {
+      "title": "Rig the Slot Machine",
+      "summary": "Comments",
+      "url": "https://michaelshi.me/blog/rig-the-slot-machine",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-29T20:11:55+00:00"
     },
     {
       "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
@@ -523,20 +547,20 @@
       "published": "2026-12-29T15:00:00+00:00"
     },
     {
-      "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
-      "summary": "Comments",
-      "url": "https://github.com/xorvoid/sectorc",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-29T14:48:19+00:00"
-    },
-    {
       "title": "How a global trading firm runs real-time dashboards on 100x more data",
       "summary": "For a proprietary trading firm, dashboards are the main way to see, minute by minute,...",
       "url": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
       "source": "Databricks",
       "category": "Analytics",
       "published": "2026-12-29T14:33:44+00:00"
+    },
+    {
+      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
+      "summary": "Comments",
+      "url": "https://github.com/dndx/phantun",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-29T14:27:01+00:00"
     },
     {
       "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
@@ -571,6 +595,14 @@
       "published": "2026-12-29T13:57:14+00:00"
     },
     {
+      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+      "summary": "Comments",
+      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-29T13:00:09+00:00"
+    },
+    {
       "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
       "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called Bu",
       "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
@@ -593,14 +625,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-29T12:15:11+00:00"
-    },
-    {
-      "title": "Why Copenhagen is the coolest place to knit",
-      "summary": "Comments",
-      "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-29T12:12:20+00:00"
     },
     {
       "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
@@ -641,14 +665,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-29T07:50:25+00:00"
-    },
-    {
-      "title": "An Iron Will: The Hidden Risks of Cast Iron Beams (2005)",
-      "summary": "Comments",
-      "url": "https://buildingconservation.com/articles/anironwill/anironwill.htm",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-29T05:21:22+00:00"
     },
     {
       "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
@@ -707,22 +723,6 @@
       "published": "2026-12-29T03:01:25+00:00"
     },
     {
-      "title": "Marjorie Rice’s Secret Pentagons (2017)",
-      "summary": "Comments",
-      "url": "https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-29T01:40:34+00:00"
-    },
-    {
-      "title": "Why you can't have more than 2,322,868 similarly‐named files in a Windows dir",
-      "summary": "Comments",
-      "url": "https://dreamstation.systems/personal/win83names.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-29T01:24:31+00:00"
-    },
-    {
       "title": "Deconstructing Lakebase",
       "summary": "This post is adapted from this talk at PGConf.EU 2026. Databricks Lakebase is a fully...",
       "url": "https://www.databricks.com/blog/deconstructing-lakebase",
@@ -737,6 +737,14 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-28T22:30:28+00:00"
+    },
+    {
+      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+      "summary": "Comments",
+      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-28T22:04:32+00:00"
     },
     {
       "title": "Can a word-guessing game keep AI under control?",
@@ -761,6 +769,14 @@
       "source": "Wired Security",
       "category": "Security",
       "published": "2026-12-28T20:11:43+00:00"
+    },
+    {
+      "title": "The stubborn genius of Theodore Major",
+      "summary": "Comments",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-28T18:11:00+00:00"
     },
     {
       "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
@@ -891,6 +907,14 @@
       "published": "2026-12-28T04:16:20+00:00"
     },
     {
+      "title": "What's Under VLC's Santa Hat?",
+      "summary": "Comments",
+      "url": "https://priyavr.at/blog/vlc-santa-hat/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-28T04:06:03+00:00"
+    },
+    {
       "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
       "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that r",
       "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
@@ -931,14 +955,6 @@
       "published": "2026-12-27T19:32:22+00:00"
     },
     {
-      "title": "Spooky False Sharing at a Distance",
-      "summary": "Comments",
-      "url": "https://orlp.net/blog/spooky-false-sharing/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-27T18:05:04+00:00"
-    },
-    {
       "title": "ARMing Java: digging into an obscure hardware JVM",
       "summary": "Comments",
       "url": "https://fractalfir.github.io/generated_html/jazelle.html",
@@ -955,12 +971,28 @@
       "published": "2026-12-27T17:00:00+00:00"
     },
     {
+      "title": "Thirteen Waters: Tasting Notes from a Sommelier",
+      "summary": "Comments",
+      "url": "https://www.theparisreview.org/blog/2026/01/06/thirteen-waters-tasting-notes-from-a-sommelier/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-27T15:50:30+00:00"
+    },
+    {
       "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
       "summary": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero , a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half",
       "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
       "source": "IEEE Spectrum",
       "category": "Emerging",
       "published": "2026-12-27T15:00:02+00:00"
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-27T14:50:31+00:00"
     },
     {
       "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
@@ -1011,36 +1043,12 @@
       "published": "2026-12-26T08:47:44+00:00"
     },
     {
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, th",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-26T06:46:11+00:00"
-    },
-    {
       "title": "2026 was the year AI pace-quitting became a thing",
       "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-25T23:25:29+00:00"
-    },
-    {
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dub",
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-25T22:10:54+00:00"
-    },
-    {
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The address",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-25T18:28:52+00:00"
     },
     {
       "title": "Tiny trackers are unlocking the lives of insects",
@@ -1201,6 +1209,14 @@
       "source": "GitHub Blog",
       "category": "Development",
       "published": "2026-12-22T16:00:00+00:00"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-22T14:02:46+00:00"
     },
     {
       "title": "AI’s Next New Thing Could Be an Old Idea",
@@ -1635,6 +1651,14 @@
       "published": "2026-12-16T22:00:00+00:00"
     },
     {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-16T20:03:38+00:00"
+    },
+    {
       "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
       "summary": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world problems? Hold a challenge to soli",
       "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
@@ -1684,11 +1708,11 @@
     },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google AI",
+      "summary": "",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
       "category": "AI",
-      "published": "2026-12-16T16:00:00+00:00"
+      "published": "2026-12-16T16:00:35+00:00"
     },
     {
       "title": "Hugging Face Memo Series",
@@ -1763,6 +1787,14 @@
       "published": "2026-12-15T18:50:48+00:00"
     },
     {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "summary": "",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-15T18:01:30+00:00"
+    },
+    {
       "title": "The judgement bubble",
       "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "url": "https://openai.com/index/the-judgement-bubble",
@@ -1804,11 +1836,11 @@
     },
     {
       "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "source": "Google AI",
+      "summary": "",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind",
       "category": "AI",
-      "published": "2026-12-15T17:30:00+00:00"
+      "published": "2026-12-15T17:53:30+00:00"
     },
     {
       "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
@@ -1865,6 +1897,14 @@
       "source": "Google AI",
       "category": "AI",
       "published": "2026-12-15T14:00:00+00:00"
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "summary": "",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-15T09:55:26+00:00"
     },
     {
       "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
@@ -2043,6 +2083,14 @@
       "published": "2026-12-11T19:00:00+00:00"
     },
     {
+      "title": "Easing power grid congestion",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-11T14:59:34+00:00"
+    },
+    {
       "title": "Humans Have Rights. Machines Do Not.",
       "summary": "This story was originally published by Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a 14-year-old boy who had killed himself after months o",
       "url": "https://spectrum.ieee.org/human-vs-machine-rights",
@@ -2091,6 +2139,14 @@
       "published": "2026-12-10T21:04:47+00:00"
     },
     {
+      "title": "Accurate, robust transcription for real-world audio",
+      "summary": "",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-10T17:06:40+00:00"
+    },
+    {
       "title": "New updates to SynthID Detector",
       "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
@@ -2129,6 +2185,14 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-10T15:00:00+00:00"
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-10T13:59:25+00:00"
     },
     {
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -2251,6 +2315,22 @@
       "published": "2026-12-08T17:00:00+00:00"
     },
     {
+      "title": "Introducing Gemini Helium",
+      "summary": "",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-08T14:20:38+00:00"
+    },
+    {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "summary": "",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-08T14:20:38+00:00"
+    },
+    {
       "title": "Post-quantum SSH on the Hub",
       "summary": "",
       "url": "https://huggingface.co/blog/ssh-post-quantum",
@@ -2337,6 +2417,22 @@
       "source": "AWS News",
       "category": "Cloud",
       "published": "2026-12-01T17:52:24+00:00"
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "summary": "",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-01T17:01:46+00:00"
+    },
+    {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-01T16:58:29+00:00"
     },
     {
       "title": "AWS is making a higher standard of security possible",
@@ -2443,12 +2539,28 @@
       "published": "2026-11-24T15:39:59+00:00"
     },
     {
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-24T13:07:53+00:00"
+    },
+    {
       "title": "Power BI November 2026 Feature Summary",
       "summary": "If you haven’t already, read Arun Ulag’s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. ________________________________ Welcome t",
       "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-November-2026-Feature-Summary/ba-p/5414287",
       "source": "Microsoft Power BI",
       "category": "Analytics",
       "published": "2026-11-23T20:38:13+00:00"
+    },
+    {
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-23T16:59:40+00:00"
     },
     {
       "title": "How to build and maintain an agentic evaluation",
@@ -2459,12 +2571,36 @@
       "published": "2026-11-23T00:00:00+00:00"
     },
     {
+      "title": "Introducing Gemini 4 Neon",
+      "summary": "",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-18T21:35:43+00:00"
+    },
+    {
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "summary": "",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-18T21:35:43+00:00"
+    },
+    {
       "title": "AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances",
       "summary": "AWS Lambda now supports GPU instances (G-series) for Event Functions running on Lambda Managed Instances, enabling serverless GPU workloads like machine learning inference, media processing, and rendering. Lambda handles all infra",
       "url": "https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/",
       "source": "AWS News",
       "category": "Cloud",
       "published": "2026-11-18T19:39:07+00:00"
+    },
+    {
+      "title": "Genie 4 is now available",
+      "summary": "",
+      "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-18T18:13:42+00:00"
     },
     {
       "title": "Power BI at Ignite: Building on the momentum",
@@ -2491,12 +2627,60 @@
       "published": "2026-11-16T17:55:46+00:00"
     },
     {
+      "title": "Introducing Gemini 4 Hydrogen",
+      "summary": "",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-12T18:00:50+00:00"
+    },
+    {
       "title": "Test your applications against AWS locally with AWS Emulator",
       "summary": "AWS Emulator is a free, open-source local emulator in Rust that lets developers test applications against nearly every AWS service on their own machine using the same CLI and SDK commands, with fidelity measured against real AWS b",
       "url": "https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/",
       "source": "AWS News",
       "category": "Cloud",
       "published": "2026-11-11T19:00:44+00:00"
+    },
+    {
+      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+      "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-11T15:00:15+00:00"
+    },
+    {
+      "title": "Gemini 4 Carbon is now available",
+      "summary": "",
+      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-10T16:03:47+00:00"
+    },
+    {
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-10T12:02:28+00:00"
+    },
+    {
+      "title": "Opening the datasets behind our AI weather models",
+      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-10T11:13:04+00:00"
+    },
+    {
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-09T19:51:47+00:00"
     },
     {
       "title": "Announcing the retirement of R and Python visuals in Power BI",
@@ -2523,6 +2707,14 @@
       "published": "2026-11-05T22:00:00+00:00"
     },
     {
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "summary": "",
+      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-05T17:05:16+00:00"
+    },
+    {
       "title": "Power Query Corner: Finding and connecting to data in the new experience (Preview)",
       "summary": "About this series This is the first in a six-part Power Query Corner series exploring the new Power Query experience. Each post takes a closer look at a different part of the experience, including what’s changing, why it matters, ",
       "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-Query-Corner-Finding-and-connecting-to-data-in-the-new/ba-p/5382053",
@@ -2539,12 +2731,44 @@
       "published": "2026-11-04T23:34:52+00:00"
     },
     {
+      "title": "Agentic cheminformatics with Google Antigravity",
+      "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-03T17:01:49+00:00"
+    },
+    {
       "title": "AWS Weekly Roundup: GPT-6.1 Terra on Bedrock, Step Functions as agent tools, and more (November 2, 2026)",
       "summary": "The agentic launches that stayed with me last week had nothing to do with how capable a model is. They were about reach. AWS Step Functions, which already orchestrates over 220 AWS services, can now be handed to an agent as a tool",
       "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026/",
       "source": "AWS News",
       "category": "Cloud",
       "published": "2026-11-02T16:45:48+00:00"
+    },
+    {
+      "title": "Speeding up planning decisions with AI",
+      "summary": "Google DeepMind and UK government work together to reduce planning assessment times",
+      "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-10-30T14:18:30+00:00"
+    },
+    {
+      "title": "Gemini 4 Carbon: Our next frontier model",
+      "summary": "",
+      "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-10-28T17:00:58+00:00"
+    },
+    {
+      "title": "Genie 4: A new generation of world simulation",
+      "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
+      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-10-27T16:01:38+00:00"
     },
     {
       "title": "Microsoft & Snowflake’s Commitment to Apache Ossie",
@@ -2569,6 +2793,14 @@
       "source": "AWS News",
       "category": "Cloud",
       "published": "2026-10-22T20:33:10+00:00"
+    },
+    {
+      "title": "Beyond tree cover: mapping the world’s forest types",
+      "summary": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
+      "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-10-22T14:30:24+00:00"
     },
     {
       "title": "Introducing Amazon ECS Gateway: A fully-managed ingress solution for ECS services",
@@ -2603,12 +2835,44 @@
       "published": "2026-10-15T17:00:00+00:00"
     },
     {
+      "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+      "summary": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
+      "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-10-15T16:08:03+00:00"
+    },
+    {
       "title": "Amazon S3 is now available on the Vercel Marketplace and v0 by Vercel",
       "summary": "Amazon Simple Storage Service (Amazon S3), including Amazon S3 Tables and Amazon S3 Vectors, is natively available on the Vercel Marketplace and v0 by Vercel.",
       "url": "https://aws.amazon.com/blogs/aws/amazon-s3-vercel-marketplace-v0/",
       "source": "AWS News",
       "category": "Cloud",
       "published": "2026-10-14T19:30:48+00:00"
+    },
+    {
+      "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+      "summary": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
+      "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-10-14T02:00:14+00:00"
+    },
+    {
+      "title": "Developing Gemini 4 Argon responsibly and safely",
+      "summary": "",
+      "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-10-13T19:43:07+00:00"
+    },
+    {
+      "title": "Gemini 4 Argon for Robotics",
+      "summary": "",
+      "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-10-13T16:01:58+00:00"
     },
     {
       "title": "AWS Weekly Roundup: Prime Day 2026 by the numbers, Claude Haiku 5.5, Amazon Nova 2.5 Sonic, and more (October 13, 2026)",
