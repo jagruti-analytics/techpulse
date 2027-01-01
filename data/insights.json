@@ -1,29 +1,45 @@
 {
-  "updated_at": "2027-01-01T01:25:55.720963+00:00",
+  "updated_at": "2027-01-01T12:53:27.460668+00:00",
   "trending": [
     {
-      "title": "Plaud – Cybersecurity Incident",
-      "summary": "Comments",
-      "url": "https://security.plaud.ai/notice",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-31T23:32:05+00:00"
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2027-01-01T11:20:28+00:00"
     },
     {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "title": "Tell HN: You can't ever change your Anthropic email",
       "summary": "Comments",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "url": "https://news.ycombinator.com/item?id=51145835",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-31T22:05:10+00:00"
+      "published": "2027-01-01T12:02:37+00:00"
     },
     {
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-      "summary": "Comments",
-      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-31T20:11:10+00:00"
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security str",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2027-01-01T11:30:00+00:00"
+    },
+    {
+      "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted co",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2027-01-01T09:01:47+00:00"
+    },
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant ",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2027-01-01T02:03:26+00:00"
     },
     {
       "title": "AI is coming up with math that even experts find strange",
@@ -32,25 +48,25 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-31T19:27:58+00:00"
-    },
-    {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "Comments",
-      "url": "https://river.ai/river-1-base",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-31T18:35:42+00:00"
-    },
-    {
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-31T18:30:00+00:00"
     }
   ],
   "ai_breakthroughs": [
+    {
+      "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted co",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2027-01-01T09:01:47+00:00"
+    },
+    {
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic acci",
+      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2027-01-01T08:01:11+00:00"
+    },
     {
       "title": "AI is coming up with math that even experts find strange",
       "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
@@ -82,41 +98,9 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-31T12:33:29+00:00"
-    },
-    {
-      "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
-      "summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with",
-      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-30T18:17:47+00:00"
-    },
-    {
-      "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
-      "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic c",
-      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-30T17:35:15+00:00"
     }
   ],
   "technology_releases": [
-    {
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-      "summary": "Comments",
-      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-31T20:11:10+00:00"
-    },
-    {
-      "title": "Niri 26.12 Released",
-      "summary": "Comments",
-      "url": "https://lwn.net/Articles/1117144/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-31T14:58:42+00:00"
-    },
     {
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
       "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the ",
@@ -148,6 +132,22 @@
       "source": "Google AI",
       "category": "AI",
       "published": "2026-12-29T15:00:00+00:00"
+    },
+    {
+      "title": "Plan your Fabric governance architecture with policies (Preview)",
+      "summary": "Co-author with Arunas Baubinas (Senior Consultant, Microsoft) Microsoft Fabric brings data teams and business users together on one platform. As teams adopt its capabilities, administrators need to decide which features and worklo",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
+      "source": "Microsoft Fabric",
+      "category": "Analytics",
+      "published": "2026-12-28T14:36:33+00:00"
+    },
+    {
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "source": "Wired Security",
+      "category": "Security",
+      "published": "2026-12-26T10:00:00+00:00"
     }
   ]
 }
