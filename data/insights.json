@@ -1,56 +1,72 @@
 {
-  "updated_at": "2026-12-31T16:28:50.733561+00:00",
+  "updated_at": "2027-01-01T01:25:55.720963+00:00",
   "trending": [
     {
-      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "title": "Plaud – Cybersecurity Incident",
       "summary": "Comments",
-      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "url": "https://security.plaud.ai/notice",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-31T15:09:24+00:00"
+      "published": "2026-12-31T23:32:05+00:00"
     },
     {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
       "summary": "Comments",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-31T15:01:25+00:00"
+      "published": "2026-12-31T22:05:10+00:00"
     },
     {
-      "title": "Niri 26.12 Released",
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
       "summary": "Comments",
-      "url": "https://lwn.net/Articles/1117144/",
+      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-31T14:58:42+00:00"
+      "published": "2026-12-31T20:11:10+00:00"
     },
     {
-      "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-      "summary": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. T",
-      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-      "source": "The Decoder",
+      "title": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-31T12:33:29+00:00"
+      "published": "2026-12-31T19:27:58+00:00"
     },
     {
-      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security iss",
-      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-31T11:54:01+00:00"
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "summary": "Comments",
+      "url": "https://river.ai/river-1-base",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-31T18:35:42+00:00"
     },
     {
-      "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
-      "summary": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Am",
-      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
-      "source": "The Decoder",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
       "category": "AI",
-      "published": "2026-12-31T11:07:55+00:00"
+      "published": "2026-12-31T18:30:00+00:00"
     }
   ],
   "ai_breakthroughs": [
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-31T19:27:58+00:00"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2026-12-31T18:30:00+00:00"
+    },
     {
       "title": "Claude made a biology problem more complicated than it needed to be, critics say",
       "summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogie",
@@ -82,25 +98,17 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2026-12-30T17:35:15+00:00"
-    },
-    {
-      "title": "When AI agents call, South Korea says it's OK to hang up",
-      "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million",
-      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2026-12-30T16:38:56+00:00"
-    },
-    {
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-30T15:27:00+00:00"
     }
   ],
   "technology_releases": [
+    {
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+      "summary": "Comments",
+      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-31T20:11:10+00:00"
+    },
     {
       "title": "Niri 26.12 Released",
       "summary": "Comments",
@@ -140,14 +148,6 @@
       "source": "Google AI",
       "category": "AI",
       "published": "2026-12-29T15:00:00+00:00"
-    },
-    {
-      "title": "Plan your Fabric governance architecture with policies (Preview)",
-      "summary": "Co-author with Arunas Baubinas (Senior Consultant, Microsoft) Microsoft Fabric brings data teams and business users together on one platform. As teams adopt its capabilities, administrators need to decide which features and worklo",
-      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
-      "source": "Microsoft Fabric",
-      "category": "Analytics",
-      "published": "2026-12-28T14:36:33+00:00"
     }
   ]
 }
