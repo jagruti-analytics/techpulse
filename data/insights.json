@@ -1,106 +1,114 @@
 {
-  "updated_at": "2027-01-02T06:34:48.264262+00:00",
+  "updated_at": "2027-01-02T15:24:21.648718+00:00",
   "trending": [
     {
-      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
-      "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceX",
-      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
+      "summary": "OpenAI is letting its AI agents decide which problems to tackle in math and computer science, according to The New York Times. The agents used a method called \"Tensor Geometry\" to solve both \"VP versus VNP\" and the Riemann hypothe",
+      "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2027-01-01T16:01:51+00:00"
+      "published": "2027-01-02T14:12:20+00:00"
     },
     {
-      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
-      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform",
-      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2027-01-01T11:20:28+00:00"
+      "title": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks",
+      "summary": "Google Deepmind's new Security Oversight Agent combines fixed rules with a language model to review potentially risky actions before AI agents take them. In one week at Google, it reviewed more than 30 million actions. Rules alone",
+      "url": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2027-01-02T13:14:11+00:00"
     },
     {
-      "title": "Detecting speech without AI in just 18 KiB of C",
+      "title": "Letting AI suggest research topics could narrow the scope of science",
+      "summary": "Vanderbilt University researchers warn of an \"epistemic collapse\" after analyzing 496,000 AI-generated research ideas. In the first round alone, proposals from GPT-4o-mini and Claude Fable 5.2 scored about half as high as publishe",
+      "url": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2027-01-02T15:11:00+00:00"
+    },
+    {
+      "title": "New US limits on China's access to advanced AI chip technology take effect",
+      "summary": "Donald Trump let a new US law restricting China's access to advanced AI chip technology take effect without signing or vetoing it. Companies will have to track chips to prevent smuggling. Beijing has announced plans to retaliate, ",
+      "url": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2027-01-02T14:26:49+00:00"
+    },
+    {
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
       "summary": "Comments",
-      "url": "https://arxiv.org/abs/2612.49265",
+      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2027-01-01T20:54:03+00:00"
+      "published": "2027-01-02T13:29:44+00:00"
     },
     {
-      "title": "Google raises Pixel 11 prices by up to $350",
-      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of ",
-      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
-      "source": "The Verge",
-      "category": "Emerging",
-      "published": "2027-01-01T18:03:32+00:00"
-    },
-    {
-      "title": "How to regain control of your feed if you’re sticking with social media",
-      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
-      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2027-01-01T18:00:00+00:00"
-    },
-    {
-      "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
-      "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a s",
-      "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2027-01-01T17:12:50+00:00"
+      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "summary": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a prec",
+      "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2027-01-02T12:30:52+00:00"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
-      "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a s",
-      "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+      "title": "Letting AI suggest research topics could narrow the scope of science",
+      "summary": "Vanderbilt University researchers warn of an \"epistemic collapse\" after analyzing 496,000 AI-generated research ideas. In the first round alone, proposals from GPT-4o-mini and Claude Fable 5.2 scored about half as high as publishe",
+      "url": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2027-01-01T17:12:50+00:00"
+      "published": "2027-01-02T15:11:00+00:00"
     },
     {
-      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
-      "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceX",
-      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "title": "New US limits on China's access to advanced AI chip technology take effect",
+      "summary": "Donald Trump let a new US law restricting China's access to advanced AI chip technology take effect without signing or vetoing it. Companies will have to track chips to prevent smuggling. Beijing has announced plans to retaliate, ",
+      "url": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2027-01-01T16:01:51+00:00"
+      "published": "2027-01-02T14:26:49+00:00"
     },
     {
-      "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
-      "summary": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The ",
-      "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+      "title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
+      "summary": "OpenAI is letting its AI agents decide which problems to tackle in math and computer science, according to The New York Times. The agents used a method called \"Tensor Geometry\" to solve both \"VP versus VNP\" and the Riemann hypothe",
+      "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2027-01-01T14:58:32+00:00"
+      "published": "2027-01-02T14:12:20+00:00"
     },
     {
-      "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
-      "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted co",
-      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "title": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks",
+      "summary": "Google Deepmind's new Security Oversight Agent combines fixed rules with a language model to review potentially risky actions before AI agents take them. In one week at Google, it reviewed more than 30 million actions. Rules alone",
+      "url": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2027-01-01T09:01:47+00:00"
+      "published": "2027-01-02T13:14:11+00:00"
     },
     {
-      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
-      "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic acci",
-      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+      "title": "China's proposed AI law would protect open-source developers from liability",
+      "summary": "China's sweeping AI bill aims to bolster the country's AI industry, shield open-source developers from some liability, and give authorities the power to shut down AI systems in an emergency. It leaves key questions about copyright",
+      "url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
       "source": "The Decoder",
       "category": "AI",
-      "published": "2027-01-01T08:01:11+00:00"
+      "published": "2027-01-02T11:21:22+00:00"
     },
     {
-      "title": "AI is coming up with math that even experts find strange",
-      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "source": "TechCrunch AI",
+      "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+      "summary": "Google Deepmind's Sébastien Krier argues that we should treat AI as a resource we can control rather than a rival species. Instead of trying to read a black box's \"mind,\" we could manage AI risks by applying familiar engineering p",
+      "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+      "source": "The Decoder",
       "category": "AI",
-      "published": "2026-12-31T19:27:58+00:00"
+      "published": "2027-01-02T09:46:41+00:00"
     }
   ],
   "technology_releases": [
+    {
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "summary": "Comments",
+      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-02T13:29:44+00:00"
+    },
     {
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
       "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the ",
@@ -140,14 +148,6 @@
       "source": "Wired Security",
       "category": "Security",
       "published": "2026-12-26T10:00:00+00:00"
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "2026-12-22T12:00:00+00:00"
     }
   ]
 }
