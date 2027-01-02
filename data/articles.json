@@ -1,7 +1,119 @@
 {
-  "updated_at": "2027-01-02T15:24:21.648718+00:00",
+  "updated_at": "2027-01-02T20:47:45.538273+00:00",
   "ranking_method": "freshness + topic matching + source signal; not verified popularity",
   "articles": [
+    {
+      "title": "FilaLoom: A tool changing system for automatic yarn-embedding in FDM-printing",
+      "summary": "Comments",
+      "url": "https://dl.acm.org/doi/10.1145/3828611.3845661",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-02T19:15:10+00:00"
+    },
+    {
+      "title": "Andrew Kensler's permute(): stateless, constant-time shuffled iteration (2021)",
+      "summary": "Comments",
+      "url": "https://andrew-helmer.github.io/permute/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-02T19:14:09+00:00"
+    },
+    {
+      "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+      "summary": "Comments",
+      "url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-02T19:05:16+00:00"
+    },
+    {
+      "title": "Mathematician Geordie Williamson estimates AI’s math capabilities grew 1,000- to 1 million-fold in a year",
+      "summary": "Mathematician Geordie Williamson spent more than 3,000 hours working on a problem involving high-dimensional spheres. OpenAI says its AI proposed a solution in just a few hours, a pace Williamson calls \"humbling.\" Even a simple ch",
+      "url": "https://the-decoder.com/mathematician-geordie-williamson-estimates-ais-math-capabilities-grew-1000-to-1-million-fold-in-a-year/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2027-01-02T18:58:56+00:00"
+    },
+    {
+      "title": "Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’",
+      "summary": "Asha Sharma is still bullish on AI.",
+      "url": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2027-01-02T18:53:25+00:00"
+    },
+    {
+      "title": "A bad week for Anthropic and privacy",
+      "summary": "Oops.",
+      "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "published": "2027-01-02T18:12:30+00:00"
+    },
+    {
+      "title": "ElbowsApp: Built for the Canada. Nothing is encrypted and nothing is deleted",
+      "summary": "Comments",
+      "url": "https://elbowsapp.ca/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-02T17:43:10+00:00"
+    },
+    {
+      "title": "ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE",
+      "summary": "ProjectDiscovery has disclosed that artificial intelligence (AI) agents associated with its Neo autonomous AI security platform identified and exploited a number of security vulnerabilities to obtain code execution and push malici",
+      "url": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2027-01-02T17:10:18+00:00"
+    },
+    {
+      "title": "Classic 1931 films of 'Dracula' and 'Frankenstein' enter the public domain",
+      "summary": "Comments",
+      "url": "https://www.polygon.com/public-domain-list-2027/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-02T17:01:50+00:00"
+    },
+    {
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal [video]",
+      "summary": "Comments",
+      "url": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-02T16:34:46+00:00"
+    },
+    {
+      "title": "Secret messages in the New York Times",
+      "summary": "Comments",
+      "url": "https://glthr.com/secret-messages-in-the-new-york-times",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-02T16:34:03+00:00"
+    },
+    {
+      "title": "The oldest hummus recipe in the world, from a 13th-century Syrian manuscript",
+      "summary": "Comments",
+      "url": "https://nawalcooking.blogspot.com/2015/05",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-02T16:25:45+00:00"
+    },
+    {
+      "title": "Scott's Mini Mainframe Computer",
+      "summary": "Comments",
+      "url": "https://www.smbaker.com/scotts-mini-mainframe-computer",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-02T16:11:44+00:00"
+    },
+    {
+      "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+      "summary": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account, and certa",
+      "url": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2027-01-02T15:34:53+00:00"
+    },
     {
       "title": "Letting AI suggest research topics could narrow the scope of science",
       "summary": "Vanderbilt University researchers warn of an \"epistemic collapse\" after analyzing 496,000 AI-generated research ideas. In the first round alone, proposals from GPT-4o-mini and Claude Fable 5.2 scored about half as high as publishe",
@@ -9,14 +121,6 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2027-01-02T15:11:00+00:00"
-    },
-    {
-      "title": "I don't get the 'Weight-Space Programming' hype",
-      "summary": "Comments",
-      "url": "https://char.lt/blog/2027/01/on-weight-space-programming/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2027-01-02T14:31:53+00:00"
     },
     {
       "title": "New US limits on China's access to advanced AI chip technology take effect",
@@ -35,36 +139,12 @@
       "published": "2027-01-02T14:12:20+00:00"
     },
     {
-      "title": "The Death of the Screen, for the Better",
-      "summary": "Comments",
-      "url": "https://vedtam.go.ro/blog/the-death-of-the-screen/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2027-01-02T14:11:25+00:00"
-    },
-    {
-      "title": "CP/M 2.2 on Physical Hardware",
-      "summary": "Comments",
-      "url": "https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2027-01-02T14:10:34+00:00"
-    },
-    {
       "title": "CoMaps release 2026.12.27 – Indoor maps",
       "summary": "Comments",
       "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
       "source": "Hacker News",
       "category": "Development",
       "published": "2027-01-02T13:29:44+00:00"
-    },
-    {
-      "title": "Greece becomes first EU country to ban social media for children under 15",
-      "summary": "Comments",
-      "url": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2027-01-02T13:19:07+00:00"
     },
     {
       "title": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks",
@@ -81,6 +161,14 @@
       "source": "IEEE Spectrum",
       "category": "Emerging",
       "published": "2027-01-02T13:00:02+00:00"
+    },
+    {
+      "title": "Kuna is a self-refining decompiler built to be used by agents",
+      "summary": "Comments",
+      "url": "https://noelo.org/blog/kuna-pipeline/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-02T12:43:03+00:00"
     },
     {
       "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
@@ -115,9 +203,9 @@
       "published": "2027-01-02T12:00:38+00:00"
     },
     {
-      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "title": "PewDiePie releases ‘uncensored’ AI model he trained at home",
       "summary": "Comments",
-      "url": "https://data.pewdiepie.com/",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
       "source": "Hacker News",
       "category": "Development",
       "published": "2027-01-02T11:58:16+00:00"
@@ -131,6 +219,22 @@
       "published": "2027-01-02T11:21:22+00:00"
     },
     {
+      "title": "Diffusion models embedded in SVG file",
+      "summary": "Comments",
+      "url": "https://twitter.com/daveytea/status/2139314403984244843",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-02T10:56:12+00:00"
+    },
+    {
+      "title": "Cozette: A bitmap programming font optimized for coziness",
+      "summary": "Comments",
+      "url": "https://cozette.moonwit.ch/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-02T10:06:51+00:00"
+    },
+    {
       "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
       "summary": "Google Deepmind's Sébastien Krier argues that we should treat AI as a resource we can control rather than a rival species. Instead of trying to read a black box's \"mind,\" we could manage AI risks by applying familiar engineering p",
       "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
@@ -139,12 +243,20 @@
       "published": "2027-01-02T09:46:41+00:00"
     },
     {
-      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "title": "Paris has more than 100km of pedestrianised streets",
       "summary": "Comments",
-      "url": "https://font.subf.dev/?v=8",
+      "url": "https://www.theguardian.com/world/2027/jan/02/how-paris-transformed-into-top-walking-city",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2027-01-02T08:15:53+00:00"
+      "published": "2027-01-02T08:38:18+00:00"
+    },
+    {
+      "title": "Peking University’s new electron lithography teases 4nm chips",
+      "summary": "Comments",
+      "url": "https://wccftech.com/forget-asml-peking-universitys-new-electron-lithography-teases-4nm-chips-for-china-at-532-wafers-per-hour/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-02T07:24:10+00:00"
     },
     {
       "title": "Blood language: More sweat and tears than proper benchmarking",
@@ -155,12 +267,12 @@
       "published": "2027-01-02T05:49:21+00:00"
     },
     {
-      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "title": "Life before the invention of AutoCAD, 1950-1980 (2020)",
       "summary": "Comments",
-      "url": "https://ghost.hack.build",
+      "url": "https://rarehistoricalphotos.com/life-before-autocad-1950-1980/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2027-01-02T04:13:42+00:00"
+      "published": "2027-01-02T04:46:45+00:00"
     },
     {
       "title": "Stewart Brand has died",
@@ -171,28 +283,52 @@
       "published": "2027-01-02T02:42:33+00:00"
     },
     {
+      "title": "Retransmission – A fork of the Transmission BitTorrent client",
+      "summary": "Comments",
+      "url": "https://github.com/retransmission/retransmission/discussions/1255",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-02T02:31:28+00:00"
+    },
+    {
+      "title": "Show HN: Mushroom Designer",
+      "summary": "Comments",
+      "url": "https://benwinding.com/mushroom-designer/?v=2&seed=ooBMWzPDwzPvdukJ1c1gZxb9e2ZSwDYSdKry9JYDaqWqt53GKo4&c=5QCmaZoAebb1iRl2FDN4SjBQbWJIXmBfUCXH4xX6AXXA&grow=1",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-02T02:03:35+00:00"
+    },
+    {
       "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
-      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been ",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged, and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code ree sepa",
       "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
       "source": "The Hacker News",
       "category": "Security",
       "published": "2027-01-02T01:52:58+00:00"
     },
     {
-      "title": "2026 in LLMs: The year of tools in a loop",
+      "title": "How stuffed animals are made",
       "summary": "Comments",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "url": "https://tedium.co/2026/12/30/stuffed-animal-history/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2027-01-02T01:14:47+00:00"
+      "published": "2027-01-01T23:28:00+00:00"
     },
     {
-      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "title": "My Revenue in 2026",
       "summary": "Comments",
-      "url": "https://spacexsi.com/legal/terms-of-service",
+      "url": "https://blog.veitheller.de/My_Revenue_in_2026.html",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2027-01-01T21:44:14+00:00"
+      "published": "2027-01-01T21:50:48+00:00"
+    },
+    {
+      "title": "Duplicity: Play Integrity API bypass for GrapheneOS",
+      "summary": "Comments",
+      "url": "https://github.com/vytskalt/Duplicity",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-01T21:41:37+00:00"
     },
     {
       "title": "Plaud says a hacker may have accessed your private recordings and conversations",
@@ -203,20 +339,28 @@
       "published": "2027-01-01T21:08:31+00:00"
     },
     {
-      "title": "Detecting speech without AI in just 18 KiB of C",
+      "title": "An interactive introduction to Abelian Sandpiles",
       "summary": "Comments",
-      "url": "https://arxiv.org/abs/2612.49265",
+      "url": "https://philipweiss.net/blog/abelian-sandpiles/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2027-01-01T20:54:03+00:00"
+      "published": "2027-01-01T20:50:52+00:00"
     },
     {
-      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "title": "Show HN: Doomscrolling, but for essays",
       "summary": "Comments",
-      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "url": "https://readforever.sdan.io/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2027-01-01T20:14:16+00:00"
+      "published": "2027-01-01T20:50:01+00:00"
+    },
+    {
+      "title": "Help us test Pi-hole v7.0",
+      "summary": "Comments",
+      "url": "https://pi-hole.net/blog/2027/01/01/calling-all-pioneers-help-us-test-pi-hole-v7-0/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-01T20:39:06+00:00"
     },
     {
       "title": "Google raises Pixel 11 prices by up to $350",
@@ -243,14 +387,6 @@
       "published": "2027-01-01T17:12:50+00:00"
     },
     {
-      "title": "TRELLIS.3",
-      "summary": "Comments",
-      "url": "https://microsoft.github.io/TRELLIS.3/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2027-01-01T17:06:58+00:00"
-    },
-    {
       "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
       "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this da",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
@@ -267,22 +403,6 @@
       "published": "2027-01-01T16:01:51+00:00"
     },
     {
-      "title": "What if the bottleneck is software demand, not supply?",
-      "summary": "Comments",
-      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2027-01-01T15:43:02+00:00"
-    },
-    {
-      "title": "The frustrations of Show HN in the AI age",
-      "summary": "Comments",
-      "url": "https://timjansen.id/p/feed/post/21",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2027-01-01T15:42:20+00:00"
-    },
-    {
       "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
       "summary": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The ",
       "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
@@ -291,28 +411,12 @@
       "published": "2027-01-01T14:58:32+00:00"
     },
     {
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "summary": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51147014",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2027-01-01T14:12:19+00:00"
-    },
-    {
       "title": "The Trillion-Dollar Dead Heat in R&D Spending",
       "summary": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010. Not surprisingly, the U.S. and China are the two largest spenders on research and development. In fact, t",
       "url": "https://spectrum.ieee.org/rd-spending",
       "source": "IEEE Spectrum",
       "category": "Emerging",
       "published": "2027-01-01T14:00:02+00:00"
-    },
-    {
-      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-      "summary": "Comments",
-      "url": "https://ooopsie.dev/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2027-01-01T13:29:19+00:00"
     },
     {
       "title": "Meet the new tech laws of 2027",
@@ -353,22 +457,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2027-01-01T10:32:44+00:00"
-    },
-    {
-      "title": "Ask HN: What hidden gems did you ship in 2026?",
-      "summary": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51144935",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2027-01-01T10:08:26+00:00"
-    },
-    {
-      "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
-      "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted co",
-      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2027-01-01T09:01:47+00:00"
     },
     {
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
@@ -419,20 +507,20 @@
       "published": "2026-12-31T19:00:02+00:00"
     },
     {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "Comments",
-      "url": "https://river.ai/river-1-base",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-31T18:35:42+00:00"
-    },
-    {
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
       "source": "TechCrunch AI",
       "category": "AI",
       "published": "2026-12-31T18:30:00+00:00"
+    },
+    {
+      "title": "My first impressions running Inkling 2 Mini locally",
+      "summary": "Comments",
+      "url": "https://bryananthonio.com/blog/my-first-impressions-running-inkling-2-mini-locally/",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2026-12-31T15:47:38+00:00"
     },
     {
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
@@ -483,14 +571,6 @@
       "published": "2026-12-31T10:00:00+00:00"
     },
     {
-      "title": "How many hours does it take to make a friend?",
-      "summary": "Comments",
-      "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-31T09:24:37+00:00"
-    },
-    {
       "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
       "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its syst",
       "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
@@ -505,14 +585,6 @@
       "source": "The Hacker News",
       "category": "Security",
       "published": "2026-12-31T08:48:35+00:00"
-    },
-    {
-      "title": "Turn your Mermaid architecture into claymotion",
-      "summary": "Comments",
-      "url": "https://suvirbhargav.github.io/claymaid/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-31T08:43:21+00:00"
     },
     {
       "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
@@ -555,36 +627,12 @@
       "published": "2026-12-31T00:00:00+00:00"
     },
     {
-      "title": "My 250-kilowatt home radar system",
+      "title": "Amazon loads its lorries onto trains to cross the Alps",
       "summary": "Comments",
-      "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+      "url": "https://www.railwaypro.com/wp/amazon-loads-its-lorries-onto-trains-to-cross-the-alps/",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2026-12-30T23:56:19+00:00"
-    },
-    {
-      "title": "Toronto Subway (Typeface)",
-      "summary": "Comments",
-      "url": "https://en.wikipedia.org/wiki/Toronto_Subway_(typeface)",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-30T20:33:37+00:00"
-    },
-    {
-      "title": "3D printing: How we print our own server parts",
-      "summary": "Comments",
-      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-30T18:55:50+00:00"
-    },
-    {
-      "title": "Fonts Can Do What?",
-      "summary": "Comments",
-      "url": "https://techiavellian.com/fonts-can-do-what",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-30T16:18:18+00:00"
+      "published": "2026-12-30T22:20:21+00:00"
     },
     {
       "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
@@ -593,14 +641,6 @@
       "source": "GitHub Blog",
       "category": "Development",
       "published": "2026-12-30T16:00:00+00:00"
-    },
-    {
-      "title": "Show HN: Japanese Bug Fights but it's just a signed distance field",
-      "summary": "Comments",
-      "url": "https://hellojomp.com/sdf/",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-30T15:30:57+00:00"
     },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -883,22 +923,6 @@
       "published": "2026-12-29T07:50:25+00:00"
     },
     {
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability publishe",
-      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-29T04:18:04+00:00"
-    },
-    {
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a ",
-      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2026-12-29T04:07:44+00:00"
-    },
-    {
       "title": "Deconstructing Lakebase",
       "summary": "This post is adapted from this talk at PGConf.EU 2026. Databricks Lakebase is a fully...",
       "url": "https://www.databricks.com/blog/deconstructing-lakebase",
@@ -937,14 +961,6 @@
       "source": "Wired Security",
       "category": "Security",
       "published": "2026-12-28T20:11:43+00:00"
-    },
-    {
-      "title": "Vim flaw allows Linux, macOS command execution when opening files",
-      "summary": "Comments",
-      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-      "source": "Hacker News",
-      "category": "Development",
-      "published": "2026-12-28T19:09:21+00:00"
     },
     {
       "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
@@ -1067,28 +1083,12 @@
       "published": "2026-12-25T23:25:29+00:00"
     },
     {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-24T22:32:42+00:00"
-    },
-    {
       "title": "IEEE Commemorates 150 Years of the Telephone",
       "summary": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken wee",
       "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
       "source": "IEEE Spectrum",
       "category": "Emerging",
       "published": "2026-12-24T19:00:03+00:00"
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "published": "2026-12-24T16:01:28+00:00"
     },
     {
       "title": "Humanoid Robots Take a Step Back From Legs",

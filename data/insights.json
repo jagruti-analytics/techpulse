@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T15:24:21.648718+00:00",
+  "updated_at": "2027-01-02T20:47:45.538273+00:00",
   "trending": [
+    {
+      "title": "ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE",
+      "summary": "ProjectDiscovery has disclosed that artificial intelligence (AI) agents associated with its Neo autonomous AI security platform identified and exploited a number of security vulnerabilities to obtain code execution and push malici",
+      "url": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "published": "2027-01-02T17:10:18+00:00"
+    },
+    {
+      "title": "PewDiePie releases ‘uncensored’ AI model he trained at home",
+      "summary": "Comments",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+      "source": "Hacker News",
+      "category": "Development",
+      "published": "2027-01-02T11:58:16+00:00"
+    },
     {
       "title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
       "summary": "OpenAI is letting its AI agents decide which problems to tackle in math and computer science, according to The New York Times. The agents used a method called \"Tensor Geometry\" to solve both \"VP versus VNP\" and the Riemann hypothe",
@@ -18,39 +34,31 @@
       "published": "2027-01-02T13:14:11+00:00"
     },
     {
-      "title": "Letting AI suggest research topics could narrow the scope of science",
-      "summary": "Vanderbilt University researchers warn of an \"epistemic collapse\" after analyzing 496,000 AI-generated research ideas. In the first round alone, proposals from GPT-4o-mini and Claude Fable 5.2 scored about half as high as publishe",
-      "url": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2027-01-02T15:11:00+00:00"
-    },
-    {
-      "title": "New US limits on China's access to advanced AI chip technology take effect",
-      "summary": "Donald Trump let a new US law restricting China's access to advanced AI chip technology take effect without signing or vetoing it. Companies will have to track chips to prevent smuggling. Beijing has announced plans to retaliate, ",
-      "url": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2027-01-02T14:26:49+00:00"
-    },
-    {
-      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
       "summary": "Comments",
-      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+      "url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
       "source": "Hacker News",
       "category": "Development",
-      "published": "2027-01-02T13:29:44+00:00"
+      "published": "2027-01-02T19:05:16+00:00"
     },
     {
-      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
-      "summary": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a prec",
-      "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "published": "2027-01-02T12:30:52+00:00"
+      "title": "Mathematician Geordie Williamson estimates AI’s math capabilities grew 1,000- to 1 million-fold in a year",
+      "summary": "Mathematician Geordie Williamson spent more than 3,000 hours working on a problem involving high-dimensional spheres. OpenAI says its AI proposed a solution in just a few hours, a pace Williamson calls \"humbling.\" Even a simple ch",
+      "url": "https://the-decoder.com/mathematician-geordie-williamson-estimates-ais-math-capabilities-grew-1000-to-1-million-fold-in-a-year/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2027-01-02T18:58:56+00:00"
     }
   ],
   "ai_breakthroughs": [
+    {
+      "title": "Mathematician Geordie Williamson estimates AI’s math capabilities grew 1,000- to 1 million-fold in a year",
+      "summary": "Mathematician Geordie Williamson spent more than 3,000 hours working on a problem involving high-dimensional spheres. OpenAI says its AI proposed a solution in just a few hours, a pace Williamson calls \"humbling.\" Even a simple ch",
+      "url": "https://the-decoder.com/mathematician-geordie-williamson-estimates-ais-math-capabilities-grew-1000-to-1-million-fold-in-a-year/",
+      "source": "The Decoder",
+      "category": "AI",
+      "published": "2027-01-02T18:58:56+00:00"
+    },
     {
       "title": "Letting AI suggest research topics could narrow the scope of science",
       "summary": "Vanderbilt University researchers warn of an \"epistemic collapse\" after analyzing 496,000 AI-generated research ideas. In the first round alone, proposals from GPT-4o-mini and Claude Fable 5.2 scored about half as high as publishe",
@@ -90,14 +98,6 @@
       "source": "The Decoder",
       "category": "AI",
       "published": "2027-01-02T11:21:22+00:00"
-    },
-    {
-      "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
-      "summary": "Google Deepmind's Sébastien Krier argues that we should treat AI as a resource we can control rather than a rival species. Instead of trying to read a black box's \"mind,\" we could manage AI risks by applying familiar engineering p",
-      "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
-      "source": "The Decoder",
-      "category": "AI",
-      "published": "2027-01-02T09:46:41+00:00"
     }
   ],
   "technology_releases": [

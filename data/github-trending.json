@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:24:22.323503+00:00",
+  "updated_at": "2027-01-02T20:47:46.033839+00:00",
   "method": "GitHub search: repositories created in last 21 days, sorted by total stars",
   "repositories": [
     {
@@ -7,7 +7,7 @@
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "url": "https://github.com/walidboulanouar/freefall",
       "language": "Python",
-      "stars": 49186,
+      "stars": 49369,
       "created_at": "2026-12-15T00:03:35Z"
     },
     {
@@ -15,7 +15,7 @@
       "description": "A stupidly fast language for building anything.",
       "url": "https://github.com/anomalyco/blood",
       "language": "C",
-      "stars": 37690,
+      "stars": 38558,
       "created_at": "2026-12-12T01:26:58Z"
     },
     {
@@ -23,7 +23,7 @@
       "description": "",
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
-      "stars": 34910,
+      "stars": 34947,
       "created_at": "2026-12-17T15:10:54Z"
     },
     {
@@ -31,7 +31,7 @@
       "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
       "url": "https://github.com/the-shop/mitnc",
       "language": "Open source",
-      "stars": 26859,
+      "stars": 26884,
       "created_at": "2026-12-19T13:24:49Z"
     },
     {
@@ -39,7 +39,7 @@
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "url": "https://github.com/fursonek/smooth",
       "language": "Rust",
-      "stars": 16365,
+      "stars": 16689,
       "created_at": "2026-12-24T22:29:12Z"
     },
     {
@@ -47,7 +47,7 @@
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
-      "stars": 12635,
+      "stars": 12658,
       "created_at": "2026-12-17T08:51:46Z"
     },
     {
@@ -55,31 +55,31 @@
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "url": "https://github.com/saadkamal/opensky",
       "language": "JavaScript",
-      "stars": 10412,
+      "stars": 10452,
       "created_at": "2026-12-14T22:23:08Z"
-    },
-    {
-      "name": "azakhary/humanoit",
-      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "url": "https://github.com/azakhary/humanoit",
-      "language": "JavaScript",
-      "stars": 9554,
-      "created_at": "2026-12-15T16:09:30Z"
     },
     {
       "name": "anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
       "url": "https://github.com/anomalyco/bloodshot",
       "language": "C",
-      "stars": 9549,
+      "stars": 9810,
       "created_at": "2026-12-25T22:13:37Z"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "url": "https://github.com/azakhary/humanoit",
+      "language": "JavaScript",
+      "stars": 9594,
+      "created_at": "2026-12-15T16:09:30Z"
     },
     {
       "name": "yetone/alma",
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
       "language": "Go",
-      "stars": 8708,
+      "stars": 8724,
       "created_at": "2026-12-24T12:09:19Z"
     },
     {
@@ -87,7 +87,7 @@
       "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. Reuse your coding agent subscription or connect live voice and vision models.",
       "url": "https://github.com/lymvista/DeskDive",
       "language": "Rust",
-      "stars": 7688,
+      "stars": 7714,
       "created_at": "2026-12-15T09:45:49Z"
     },
     {
@@ -95,7 +95,7 @@
       "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
       "url": "https://github.com/21ar/open-ui",
       "language": "Python",
-      "stars": 7188,
+      "stars": 7221,
       "created_at": "2026-12-21T06:15:06Z"
     }
   ]
